@@ -6,11 +6,11 @@ This specification outlines the necessary interface for implementing and registe
 Over all Design 
 Work flow diagram of a service based app. Green bordered boxes are client side functions.
 
-Over all Design 
+# Over all Design 
 Work flow diagram of a service based app. Green bordered boxes are client side functions.
 
 
-Client side
+## Client side
 
 On the client side, Cytoscape Web utilizes an apps attribute to determine the apps to be loaded.For service-based apps, entries in this object are used to generate new menu items linked to registered services.
 
@@ -51,7 +51,9 @@ rootMenu: (Optional) The name of the root menu item to which the app is register
 
 Reference interface: 
 https://github.com/cytoscape/cytoscape-web/blob/app-menu/src/components/ToolBar/AppMenu/AppDefinition.ts
-Service side
+
+
+## Service side
 
 A service may have any number of endpoints. To register with the Cytoscape Web, it must implement the endpoints outlined in this spec. Each endpoint must include the specified data field in its response, with additional attributes permissible but ignored by Cytoscape Web. 
 
