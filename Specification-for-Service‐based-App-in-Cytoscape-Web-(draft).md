@@ -1,0 +1,122 @@
+Jan 18, 2024
+
+# Motivation
+
+This specification outlines the necessary interface for implementing and registering a service-based app within Cytoscape Web. It enables users to integrate new functions, such as new layout methods, into the Cytoscape ecosystem and activate these services in Cytoscape Web.
+Over all Design 
+Work flow diagram of a service based app. Green bordered boxes are client side functions.
+
+Over all Design 
+Work flow diagram of a service based app. Green bordered boxes are client side functions.
+
+
+Client side
+
+On the client side, Cytoscape Web utilizes an apps attribute to determine the apps to be loaded.For service-based apps, entries in this object are used to generate new menu items linked to registered services.
+
+The configuration object is located in: 
+
+The configuration file of Cytoscape Web.
+The user's account profile.
+The workspace profile.
+
+Configurations lower in this list override those higher up.  
+
+ The value of apps is a list of AppDefinition objects, each containing:
+
+ type: The app's type (remote service-based or client app). Its value can be
+service
+client
+ url: The app's URL (Service location or path to the client app bundle)
+ selectedData: (Optional) Data type that the app processes as input (Service apps only). Currently we can support these selections:
+nodes: The app processes the selected nodes as input data. The selected nodes table will be serialized to a json object in this form:
+{
+   Id: nodes,
+   columns: [{id: attribute_name, type: attribute_datatype}],
+   rows: {node_id: node_record }
+}
+edges: The app processes the selected edges as input data
+networks: The app processes the entire network (current network) as input data. The network will be serialized to cx2 or edge list depending on what data type the service supports. 
+
+ action: (Optional) The action that the app reacts to the return values (Service apps only). Supported values are:
+ *  - AddNetworks: Add the given networks to the current workspace
+ *  - UpdateNetwork: Update the current network in the current workspace
+ *  - AddTables: Add new tables to the current workspace
+ *  - UpdateTables: Update the existing tables in the current workspace
+ *  - UpdateLayouts: Update the layouts of the networks in the current workspace
+ *  - UpdateSelection: Update the selection states of nodes and edges
+
+rootMenu: (Optional) The name of the root menu item to which the app is registered under. Default is under the App menu.
+
+
+Reference interface: 
+https://github.com/cytoscape/cytoscape-web/blob/app-menu/src/components/ToolBar/AppMenu/AppDefinition.ts
+Service side
+
+A service may have any number of endpoints. To register with the Cytoscape Web, it must implement the endpoints outlined in this spec. Each endpoint must include the specified data field in its response, with additional attributes permissible but ignored by Cytoscape Web. 
+
+Metadata. Provides service name, description, parameters and validation methods.
+Method: GET
+Path: /
+Return code: 
+Success: 200 (OK)
+Error: 400(Bad Request) or 500 (Internal server Error)
+Response data:
+
+Data structure of parameters:
+           displayName": "Algorithm",  // key of the parameter, used to display as the label
+          "description": "Choose to use Louvain or newer Leiden algorithm",   // used as tooltip
+          "type": "value", // text box. Other values can be "dropdown", "nodeColumn" or "edgeColumn"
+          "dropdownlist": ["value1", "value2".. ]   // only applicable when type=dropdown. The attribute will be used to populate the dropdown. 
+          "defaultValue": "louvain",
+          "validationType": "string",
+          "validationHelp": "Must be set to louvain or leiden",
+          "validationRegex": "louvain|leiden",
+          "minValue": null,
+          "maxValue": null
+
+
+Service status. Indicates service running status. 
+Method: GET
+Path: /status
+Return code: 
+Success: 200 (OK)
+Error: 503(Service Unavailable) or 500 (Internal server Error)
+Response data: A JSON object which includes "status" (ok/error) and "version", plus optional runtime information.
+
+Task submission. For client request submission
+Method: POST
+Path: /
+Return code:
+Success: 201 (Created)
+Error:400 (Bad Request) or 500 (Internal server Error)
+Response: A JSON object with "id" attribute for task ID.
+
+Task status returns status of a specific task.
+Method: GET
+Path: /<taskID>/status
+Return code:
+Success: 200 (OK)
+Error: 404(Not found) or 500 (Internal server Error)
+Response:
+	Need to have a progress attribute in the status object.
+
+Task result:  Provides status and result of a specific task.
+Method: GET
+Path: /<taskID>/
+Return code:
+Success: 200 (OK)
+Error: 404(Not found) or 500 (Internal server Error)
+Response:
+
+Task deletion: Delete the specified task
+Method: Delete
+Path /<taskID>/
+Return code:
+Success: 204 (No Content)
+Error: 404(Not found) or 500 (Internal server Error)
+Response:
+
+
+
+Prototype service up at: http://cd.ndexbio.org/cd/ 
