@@ -9,6 +9,8 @@ Work flow diagram of a service based app. Green bordered boxes are client side f
 # Over all Design 
 Work flow diagram of a service based app. Green bordered boxes are client side functions.
 
+![Cytoscape Web Application Overall Design](images/CyWebAppSpec.png)
+
 
 ## Client side
 
