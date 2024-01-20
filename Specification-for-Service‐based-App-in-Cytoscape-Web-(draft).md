@@ -14,33 +14,33 @@ Work flow diagram of a service based app. Green bordered boxes are client side f
 
 ## Client side
 
-On the client side, Cytoscape Web utilizes an apps attribute to determine the apps to be loaded.For service-based apps, entries in this object are used to generate new menu items linked to registered services.
+On the client side, Cytoscape Web utilizes an **apps** attribute to determine the apps to be loaded.For service-based apps, entries in this object are used to generate new menu items linked to registered services.
 
 The configuration object is located in: 
 
-The configuration file of Cytoscape Web.
-The user's account profile.
-The workspace profile.
+1. The configuration file of Cytoscape Web.
+2. The user's account profile.
+3. The workspace profile.
 
 Configurations lower in this list override those higher up.  
 
- The value of apps is a list of AppDefinition objects, each containing:
+ The value of **apps** is a list of **AppDefinition** objects, each containing:
 
- type: The app's type (remote service-based or client app). Its value can be
+ - type: The app's type (remote service-based or client app). Its value can be
 service
 client
- url: The app's URL (Service location or path to the client app bundle)
- selectedData: (Optional) Data type that the app processes as input (Service apps only). Currently we can support these selections:
-nodes: The app processes the selected nodes as input data. The selected nodes table will be serialized to a json object in this form:
-{
-   Id: nodes,
-   columns: [{id: attribute_name, type: attribute_datatype}],
-   rows: {node_id: node_record }
-}
-edges: The app processes the selected edges as input data
+ - url: The app's URL (Service location or path to the client app bundle)
+ - selectedData: (Optional) Data type that the app processes as input (Service apps only). Currently we can support these selections:
+ - nodes: The app processes the selected nodes as input data. The selected nodes table will be serialized to a json object in this form:
+`{`
+   `Id: nodes,`
+   `columns: [{id: attribute_name, type: attribute_datatype}],`
+   `rows: {node_id: node_record }`
+`}`
+ - edges: The app processes the selected edges as input data
 networks: The app processes the entire network (current network) as input data. The network will be serialized to cx2 or edge list depending on what data type the service supports. 
 
- action: (Optional) The action that the app reacts to the return values (Service apps only). Supported values are:
+ - action: (Optional) The action that the app reacts to the return values (Service apps only). Supported values are:
  *  - AddNetworks: Add the given networks to the current workspace
  *  - UpdateNetwork: Update the current network in the current workspace
  *  - AddTables: Add new tables to the current workspace
