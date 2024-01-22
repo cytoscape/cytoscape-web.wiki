@@ -64,7 +64,7 @@ A service may have any number of endpoints. To register with the Cytoscape Web, 
    | &nbsp; | &nbsp; |
    |--------|--------|
    | Method | GET |    
-   | Path | / |
+   | Path | `/` |
    | Return code |  Success: 200 (OK) <br> Error: 400(Bad Request) or 500 (Internal server Error)  |
   
     Response: Data structure of parameters: <br>
@@ -85,7 +85,7 @@ A service may have any number of endpoints. To register with the Cytoscape Web, 
    | &nbsp; | &nbsp; |
    |--------|--------|
    | Method | GET |
-   | Path | /status |
+   | Path | `/status` |
    | Return code | Success: 200 (OK) <br> Error: 503(Service Unavailable) or 500 (Internal Server Error) |
 
     Response: A JSON object which includes "status" (ok/error) and "version", plus optional runtime information.
@@ -95,7 +95,7 @@ A service may have any number of endpoints. To register with the Cytoscape Web, 
     | &nbsp; | &nbsp; |
     |--------|--------|
     | Method | POST |
-    | Path | / |
+    | Path | `/` |
     | Return code | Success: 201 (Created) <br> Error:400 (Bad Request) or 500 (Internal Server Error) |
 
     Response: A JSON object with "id" attribute for task ID.
@@ -105,7 +105,7 @@ A service may have any number of endpoints. To register with the Cytoscape Web, 
     | &nbsp; | &nbsp; |
     |--------|--------|
     | Method | GET |
-    | Path | /<taskID>/status |
+    | Path | / `<taskID>/status` |
     | Return code | Success: 200 (OK) <br> Error: 404(Not Found) or 500 (Internal Server Error) |
 
     Response:
@@ -116,7 +116,7 @@ A service may have any number of endpoints. To register with the Cytoscape Web, 
     | &nbsp; | &nbsp; |
     |--------|--------|
     | Method | GET |
-    | Path   | /<taskID> |
+    | Path   | `/<taskID>` |
     | Return code | Success: 200 (OK) <br>Error: 404(Not Found) or 500 (Internal Server Error) |
 
     Response:
@@ -126,7 +126,7 @@ A service may have any number of endpoints. To register with the Cytoscape Web, 
     | &nbsp; | &nbsp; |
     |--------|--------|
     | Method | DELETE |
-    | Path  | /<taskID> |
+    | Path  | `/<taskID>` |
     | Return code: | Success: 204 (No Content) <br> Error: 404(Not Found) or 500 (Internal Server Error) |
 
 
