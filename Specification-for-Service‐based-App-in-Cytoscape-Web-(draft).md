@@ -6,13 +6,13 @@ This specification outlines the necessary interface for implementing and registe
 Over all Design 
 Work flow diagram of a service based app. Green bordered boxes are client side functions.
 
-# Design overview 
+# Design Overview 
 Work flow diagram of a service based app. Green bordered boxes are client side functions.
 
 ![Cytoscape Web Application Overall Design](images/CyWebAppSpec.png)
 
 
-## Client side
+## Client Side
 
 On the client side, Cytoscape Web utilizes an **apps** attribute to determine the apps to be loaded.For service-based apps, entries in this object are used to generate new menu items linked to registered services.
 
@@ -55,7 +55,7 @@ networks: The app processes the entire network (current network) as input data. 
 https://github.com/cytoscape/cytoscape-web/blob/app-menu/src/components/ToolBar/AppMenu/AppDefinition.ts
 
 
-## Service side
+## Service Side
 
 A service may have any number of endpoints. To register with the Cytoscape Web, it must implement the endpoints outlined in this spec. Each endpoint must include the specified data field in its response, with additional attributes permissible but ignored by Cytoscape Web. 
 
@@ -81,45 +81,53 @@ A service may have any number of endpoints. To register with the Cytoscape Web, 
 
 
 2. **Service status**. Indicates service running status. 
-Method: GET
-Path: /status
-Return code: 
-Success: 200 (OK)
-Error: 503(Service Unavailable) or 500 (Internal server Error)
-Response data: A JSON object which includes "status" (ok/error) and "version", plus optional runtime information.
+
+   | &nbsp; | &nbsp; |
+   |--------|--------|
+   | Method | GET |
+   | Path | /status |
+   | Return code | Success: 200 (OK) <br> Error: 503(Service Unavailable) or 500 (Internal Server Error) |
+
+    Response: A JSON object which includes "status" (ok/error) and "version", plus optional runtime information.
 
 3. **Task submission**. For client request submission
-Method: POST
-Path: /
-Return code:
-Success: 201 (Created)
-Error:400 (Bad Request) or 500 (Internal server Error)
-Response: A JSON object with "id" attribute for task ID.
+
+    | &nbsp; | &nbsp; |
+    |--------|--------|
+    | Method | POST |
+    | Path | / |
+    | Return code | Success: 201 (Created) <br> Error:400 (Bad Request) or 500 (Internal Server Error) |
+
+    Response: A JSON object with "id" attribute for task ID.
 
 4. **Task status**. returns status of a specific task.
-Method: GET
-Path: /<taskID>/status
-Return code:
-Success: 200 (OK)
-Error: 404(Not found) or 500 (Internal server Error)
-Response:
+
+    | &nbsp; | &nbsp; |
+    |--------|--------|
+    | Method | GET |
+    | Path | /<taskID>/status |
+    | Return code | Success: 200 (OK) <br> Error: 404(Not Found) or 500 (Internal Server Error) |
+
+    Response:
 	Need to have a progress attribute in the status object.
 
 5. **Task result**.  Provides status and result of a specific task.
-Method: GET
-Path: /<taskID>/
-Return code:
-Success: 200 (OK)
-Error: 404(Not found) or 500 (Internal server Error)
-Response:
+
+    | &nbsp; | &nbsp; |
+    |--------|--------|
+    | Method | GET |
+    | Path   | /<taskID> |
+    | Return code | Success: 200 (OK) <br>Error: 404(Not Found) or 500 (Internal Server Error) |
+
+    Response:
 
 6. **Task deletion**. Delete the specified task
-Method: Delete
-Path /<taskID>/
-Return code:
-Success: 204 (No Content)
-Error: 404(Not found) or 500 (Internal server Error)
-Response:
+
+    | &nbsp; | &nbsp; |
+    |--------|--------|
+    | Method | DELETE |
+    | Path  | /<taskID> |
+    | Return code: | Success: 204 (No Content) <br> Error: 404(Not Found) or 500 (Internal Server Error) |
 
 
 
