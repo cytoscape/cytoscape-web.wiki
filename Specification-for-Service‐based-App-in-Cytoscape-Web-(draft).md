@@ -60,24 +60,24 @@ https://github.com/cytoscape/cytoscape-web/blob/app-menu/src/components/ToolBar/
 A service may have any number of endpoints. To register with the Cytoscape Web, it must implement the endpoints outlined in this spec. Each endpoint must include the specified data field in its response, with additional attributes permissible but ignored by Cytoscape Web. 
 
 1. **Metadata**. Provides service name, description, parameters and validation methods.
-Method: GET
-Path: /
-Return code: 
-Success: 200 (OK)
-Error: 400(Bad Request) or 500 (Internal server Error)
-Response data:
 
-Data structure of parameters:
-           displayName": "Algorithm",  // key of the parameter, used to display as the label
-          "description": "Choose to use Louvain or newer Leiden algorithm",   // used as tooltip
-          "type": "value", // text box. Other values can be "dropdown", "nodeColumn" or "edgeColumn"
-          "dropdownlist": ["value1", "value2".. ]   // only applicable when type=dropdown. The attribute will be used to populate the dropdown. 
-          "defaultValue": "louvain",
-          "validationType": "string",
-          "validationHelp": "Must be set to louvain or leiden",
-          "validationRegex": "louvain|leiden",
-          "minValue": null,
-          "maxValue": null
+   | &nbsp; | &nbsp; |
+   |--------|--------|
+   | Method | GET |    
+   | Path | / |
+   | Return code |  Success: 200 (OK) <br> Error: 400(Bad Request) or 500 (Internal server Error)  |
+  
+  Response data: Data structure of parameters: <br>
+           displayName": "Algorithm",  // key of the parameter, used to display as the label`
+          `"description": "Choose to use Louvain or newer Leiden algorithm",   // used as tooltip`
+          `"type": "value", // text box. Other values can be "dropdown", "nodeColumn" or "edgeColumn"`
+          `"dropdownlist": ["value1", "value2".. ]   // only applicable when type=dropdown. The attribute will be used to populate the dropdown. `
+          `"defaultValue": "louvain",`
+          `"validationType": "string",`
+          `"validationHelp": "Must be set to louvain or leiden",`
+          `"validationRegex": "louvain|leiden",`
+          `"minValue": null,`
+          `"maxValue": null` |
 
 
 2. **Service status**. Indicates service running status. 
