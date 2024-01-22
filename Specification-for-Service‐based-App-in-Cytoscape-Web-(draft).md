@@ -67,7 +67,7 @@ A service may have any number of endpoints. To register with the Cytoscape Web, 
    | Path | / |
    | Return code |  Success: 200 (OK) <br> Error: 400(Bad Request) or 500 (Internal server Error)  |
   
-  Response data: Data structure of parameters: <br>
+    Response: Data structure of parameters: <br>
            displayName": "Algorithm",  // key of the parameter, used to display as the label`
           `"description": "Choose to use Louvain or newer Leiden algorithm",   // used as tooltip`
           `"type": "value", // text box. Other values can be "dropdown", "nodeColumn" or "edgeColumn"`
