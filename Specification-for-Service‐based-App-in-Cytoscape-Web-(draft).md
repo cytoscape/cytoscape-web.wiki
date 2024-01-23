@@ -68,16 +68,21 @@ A service may have any number of endpoints. To register with the Cytoscape Web, 
    | Return code |  Success: 200 (OK) <br> Error: 400(Bad Request) or 500 (Internal server Error)  |
   
     Response: Data structure of parameters: <br>
-           displayName": "Algorithm",  // key of the parameter, used to display as the label`
-          `"description": "Choose to use Louvain or newer Leiden algorithm",   // used as tooltip`
-          `"type": "value", // text box. Other values can be "dropdown", "nodeColumn" or "edgeColumn"`
-          `"dropdownlist": ["value1", "value2".. ]   // only applicable when type=dropdown. The attribute will be used to populate the dropdown. `
-          `"defaultValue": "louvain",`
-          `"validationType": "string",`
-          `"validationHelp": "Must be set to louvain or leiden",`
-          `"validationRegex": "louvain|leiden",`
-          `"minValue": null,`
-          `"maxValue": null` |
+ 
+    ``` 
+       {
+          "displayName": "Algorithm",  // key of the parameter, used to display as the label
+          "description": "Choose to use Louvain or newer Leiden algorithm",   // used as tooltip
+          "type": "value", // text box. Other values can be "dropdown", "checkbox", "nodeColumn" or "edgeColumn"
+          "dropdownlist": ["value1", "value2".. ]   // only applicable when type=dropdown. It will be used to populate the dropdown. 
+          "defaultValue": "louvain",
+          "validationType": "string",
+          "validationHelp": "Must be set to louvain or leiden",
+          "validationRegex": "louvain|leiden",
+          "minValue": null,
+          "maxValue": null
+      }
+    ```
 
 
 2. **Service status**. Indicates service running status. 
@@ -96,9 +101,25 @@ A service may have any number of endpoints. To register with the Cytoscape Web, 
     |--------|--------|
     | Method | POST |
     | Path | `/` |
+    | Request Header | content-type: application/json |
     | Return code | Success: 201 (Created) <br> Error:400 (Bad Request) or 500 (Internal Server Error) |
 
-    Response: A JSON object with "id" attribute for task ID.
+    Request Body: 
+     ```
+    {
+      "algorithm": "louvain", // name of the algorithm
+      "customParameters": { "additionalProp1": "string", "additionalProp2": "string"}   // additional parameters for the algorithm
+      "data":  cx2,    // data object constructed according to the selectedData attribute.
+    }
+    ```
+
+    Response: A JSON object with "id" attribute for task ID. For example:
+ 
+    ```
+    {
+      "id": "261fb9b7-75af-4f1a-9caa-e57a4b5fc349"
+    }
+    ```
 
 4. **Task status**. returns status of a specific task.
 
