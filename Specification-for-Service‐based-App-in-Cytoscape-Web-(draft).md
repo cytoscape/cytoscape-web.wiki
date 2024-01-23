@@ -40,8 +40,8 @@ client
        rows: {node_id: node_record }
      }
     ```
-   - edges: The app processes the selected edges as input data
-networks: The app processes the entire network (current network) as input data. The network will be serialized to cx2 or edge list depending on what data type the service supports. 
+    - edges: The app processes the selected edges as input data
+    - networks: The app processes the entire network (current network) as input data. The network will be serialized to cx2 or edge list depending on what data type the service supports. 
 
  - action: (Optional) The action that the app reacts to the return values (Service apps only). Supported values are:
   - AddNetworks: Add the given networks to the current workspace
