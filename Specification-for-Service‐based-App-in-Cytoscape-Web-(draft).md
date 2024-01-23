@@ -31,13 +31,16 @@ service
 client
  - url: The app's URL (Service location or path to the client app bundle)
  - selectedData: (Optional) Data type that the app processes as input (Service apps only). Currently we can support these selections:
- - nodes: The app processes the selected nodes as input data. The selected nodes table will be serialized to a json object in this form:
-`{`
-   `Id: nodes,`
-   `columns: [{id: attribute_name, type: attribute_datatype}],`
-   `rows: {node_id: node_record }`
-`}`
- - edges: The app processes the selected edges as input data
+   - nodes: The app processes the selected nodes as input data. The selected nodes table will be serialized to a json object in this form:
+  
+    ```
+     {
+       Id: nodes,
+       columns: [{id: attribute_name, type: attribute_datatype}],
+       rows: {node_id: node_record }
+     }
+    ```
+   - edges: The app processes the selected edges as input data
 networks: The app processes the entire network (current network) as input data. The network will be serialized to cx2 or edge list depending on what data type the service supports. 
 
  - action: (Optional) The action that the app reacts to the return values (Service apps only). Supported values are:
