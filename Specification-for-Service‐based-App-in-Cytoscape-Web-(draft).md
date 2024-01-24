@@ -9,6 +9,11 @@ Work flow diagram of a service based app. Green bordered boxes are client side f
 
 ![Cytoscape Web Application Overall Design](images/CyWebAppSpec.png)
 
+When Cytoscape Web sends the task request to the backend service, the request body should have this data structure:
+
+```
+
+``` 
 
 ## Client Side
 
@@ -22,13 +27,25 @@ The configuration object is located in:
 
 Configurations lower in this list override those higher up.  
 
- The value of **apps** is a list of **AppDefinition** objects, each containing:
+The value of **apps** is a list of **AppDefinition** objects, each AppDefinition object has the following structure:
 
- - type: The app's type (remote service-based or client app). Its value can be
-service
-client
- - url: The app's URL (Service location or path to the client app bundle)
- - selectedData: (Optional) Data type that the app processes as input (Service apps only). Currently we can support these selections:
+```
+  {
+    "type": string,
+    "url": string,
+    "selectedData": Object (SelectionMethod)
+    "action": string,
+    "rootMenu": string
+  }
+```
+
+The Definition of the fields are:
+
+ - type: The app's type (remote service-based or client app). Its value can be one of these strings
+     - `service`
+     - `client`
+ - url: The app's URL (Service location or path to the client app bundle). For example: `"https://cd.ndexbio.org/cd/communitydetection/v1"`
+ - selectedData: (Optional) Data type that the app processes as input of the service(Service apps only). This attribute describes how to assemble the **data** attribute in the request body of when creating a task on the backend service. Currently we can support these selections:
    - nodes: The app processes the selected nodes as input data. The selected nodes table will be serialized to a json object in this form:
   
     ```
