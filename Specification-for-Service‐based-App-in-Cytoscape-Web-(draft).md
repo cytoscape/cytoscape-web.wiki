@@ -3,8 +3,6 @@ Jan 18, 2024
 # Motivation
 
 This specification outlines the necessary interface for implementing and registering a service-based app within Cytoscape Web. It enables users to integrate new functions, such as new layout methods, into the Cytoscape ecosystem and activate these services in Cytoscape Web.
-Over all Design 
-Work flow diagram of a service based app. Green bordered boxes are client side functions.
 
 # Design Overview 
 Work flow diagram of a service based app. Green bordered boxes are client side functions.
@@ -44,12 +42,12 @@ client
     - networks: The app processes the entire network (current network) as input data. The network will be serialized to cx2 or edge list depending on what data type the service supports. 
 
  - action: (Optional) The action that the app reacts to the return values (Service apps only). Supported values are:
-  - AddNetworks: Add the given networks to the current workspace
-  - UpdateNetwork: Update the current network in the current workspace
-  - AddTables: Add new tables to the current workspace
-  - UpdateTables: Update the existing tables in the current workspace
-  - UpdateLayouts: Update the layouts of the networks in the current workspace
-  - UpdateSelection: Update the selection states of nodes and edges
+   - AddNetworks: Add the given networks to the current workspace
+   - UpdateNetwork: Update the current network in the current workspace
+   - AddTables: Add new tables to the current workspace
+   - UpdateTables: Update the existing tables in the current workspace
+   - UpdateLayouts: Update the layouts of the networks in the current workspace
+   - UpdateSelection: Update the selection states of nodes and edges
 
  - rootMenu: (Optional) The name of the root menu item to which the app is registered under. Default is under the App menu.
 
