@@ -5,15 +5,49 @@ Jan 18, 2024
 This specification outlines the necessary interface for implementing and registering a service-based app within Cytoscape Web. It enables users to integrate new functions, such as new layout methods, into the Cytoscape ecosystem and activate these services in Cytoscape Web.
 
 # Design Overview 
-Work flow diagram of a service based app. Green bordered boxes are client side functions.
+Work flow diagram of a service based app. Green bordered boxes are client side functions in Cytoscape Web.
 
 ![Cytoscape Web Application Overall Design](images/CyWebAppSpec.png)
 
-When Cytoscape Web sends the task request to the backend service, the request body should have this data structure:
+When Cytoscape Web sends a task request to the backend service, the request body should have this data structure:
 
 ```
-
+ {
+   "algorithm": string,
+   "data": object,
+   "customParameters": object
+ }
 ``` 
+
+**Flields**
+
+ - algorithm: name of the algorithm, based on user's selection in UI.
+ - data: an object created using the instruction defined in the "selectedData" attribute in the app definition.
+ - customParameters: an object that stores the user input data from the UI. It structure is derived from the service metadata declaration.
+
+The result of a request should have this data structure:
+
+```
+{
+  "id": string,
+  "status": string,
+  "message": string,
+  "progress": number,
+  "result": object
+}
+```
+
+**Fields**
+
+ - id: task identifier.
+ - status: the current status of the specified task. Its value should be one of this:
+    - submitted
+    - processing
+    - complete
+    - failed
+  - message: holds the error message when task is failed.
+  - progress: a floating number between 0 and 100 denoting the progress of the task in percentage. 
+  - result: result of the request. Its format varies depend on the action attribute defined in the app definition.  
 
 ## Client Side
 
@@ -120,7 +154,7 @@ A service may have any number of endpoints. To register with the Cytoscape Web, 
     | Method | POST |
     | Path | `/` |
     | Request Header | content-type: application/json |
-    | Return code | Success: 201 (Created) <br> Error:400 (Bad Request) or 500 (Internal Server Error) |
+    | Return code | Success: 202 (Accepted) <br> Error:400 (Bad Request) or 500 (Internal Server Error) |
 
     Request Body: 
      ```
