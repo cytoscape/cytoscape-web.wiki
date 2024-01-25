@@ -96,6 +96,7 @@ The Definition of the fields are:
     - scope: One of these values: selected (default) or all.
 
     - parameters: Additional parameters for each source type. 
+
       For nodes and edges, they are:
         - columns: list of columns needs to be created. For each element in this list has this an object like this:
            ```
@@ -118,14 +119,15 @@ The Definition of the fields are:
          }
         ```
      
-     For network, they are
-       - model: One of these values:
-          - network: full cx2 network
-          - graph: graph in cx2 format ( ids only)
-       - format: one of these value:
-          - cx2
-          - edge list. The format of edge list. (not sure this should be a list or tsv) Each element is a tab delimited string which has this format: 
-          `source_id target_id edge_id interaction`
+      For network, they are
+        - model: One of these values:
+           - network: full cx2 network
+           - graph: graph in cx2 format ( ids only)
+        - format: one of these value:
+           - cx2
+           - edge list. The format of edge list. (not sure this should be a list or tsv) Each element is a tab delimited string which has this format:
+ 
+             `source_id target_id edge_id interaction`
 
  - action: (Optional) The action that the app reacts to the return values (Service apps only). Supported values are:
    - AddNetworks: Add the given networks to the current workspace
