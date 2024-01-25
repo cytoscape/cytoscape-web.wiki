@@ -130,13 +130,46 @@ The Definition of the fields are:
              `source_id target_id edge_id interaction`
 
  - action: (Optional) The action that the app reacts to the return values (Service apps only). Supported values are:
-   - AddNetworks: Add the given networks to the current workspace
-   - UpdateNetwork: Update the current network in the current workspace
-   - AddTables: Add new tables to the current workspace
-   - UpdateTables: Update the existing tables in the current workspace
-   - UpdateLayouts: Update the layouts of the networks in the current workspace
-   - UpdateSelection: Update the selection states of nodes and edges
-
+   - AddNetworks: Add the given networks to the current workspace. The "result" attribute in the response body from the server side task should be a list of cx2 networks.
+     
+   - UpdateNetwork: Update the current network in the current workspace. The "result" attribute in the response body from the server side task should be a single cx2 networks.
+   - AddTables: Add new tables to the current workspace. The "result" attribute in the response body from the server side task should be a 
+JSON object with this structure:
+     ```
+       {
+           "id": string,   // table name, for example, "enrichment", ...
+           columns: [{id: attribute_name, type: attribute_datatype}],
+           rows: {node_id: node_record }
+       }
+     ``` 
+   - UpdateTables: Update the existing tables in the current workspace. The "result" attribute in the response body from the server side task should be a list of JSON object with this structure:
+     ```
+      [ 
+       {
+           "id": string,   // table name, for example, "nodes","edges","enrichment", ...
+           columns: [{id: attribute_name, type: attribute_datatype}],
+           rows: {row_id: table_record }.  // row_id should be node_id for node table and edge_id for edge_table
+       } 
+      ] 
+     ``` 
+   - UpdateLayouts: Update the layouts of the networks in the current workspace. The "result" attribute in the response body from the server side task should be a JSON list with structure:
+     ```
+     [ 
+       {
+          "id": number,
+          "x": number,
+          "y": number,
+          "z": number // optional  
+       }
+      ]
+     ```
+   - UpdateSelection: Update the selection states of nodes and edges. The "result" attribute in the response body from the server side task should be a JSON list with structure:
+     ```
+      {
+        "nodes":  [ number ] // node ids
+        "edges":  [ number ] // edge ids
+      }
+     ```
  - rootMenu: (Optional) The name of the root menu item to which the app is registered under. Default is under the App menu.
 
 
