@@ -161,13 +161,14 @@ A service may have any number of endpoints. To register with the Cytoscape Web, 
     ``` 
        {
           "displayName": "Algorithm",  // key of the parameter, used to display as the label
-          "description": "Choose to use Louvain or newer Leiden algorithm",   // used as tooltip
+          "description": "Choose to use Louvain or newer Leiden algorithm",   // used as tooltip or hint.
           "type": "value", // text box. Other values can be "dropdown", "checkbox", "nodeColumn" or "edgeColumn"
-          "dropdownlist": ["value1", "value2".. ]   // only applicable when type=dropdown. It will be used to populate the dropdown. 
+          "valueList": ["value1", "value2".. ]   // only applicable when type=dropdown. It will be used to populate the dropdown. 
+          "valueDataType": "string"    // cx data type. Can be omitted if the type can be inferred. check box will be inferred to boolean. "nodeColumn" and "edgeColumn" will be inferred to string.  
           "defaultValue": "louvain",
           "validationType": "string",
           "validationHelp": "Must be set to louvain or leiden",
-          "validationRegex": "louvain|leiden",
+          "validationRegex": "louvain|leiden",    // will be ignored for dropdown, checkbox, nodeColumn and edgeColumn.
           "minValue": null,
           "maxValue": null
       }
