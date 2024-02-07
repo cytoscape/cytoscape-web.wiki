@@ -57,24 +57,31 @@
 2. Verify the installation: 
 * Same as in the Linux case.
 
-### c. Run Cytoscape-web on your local machine
-To get Cytoscape-web up and running locally, follow these steps to clone the repository, install dependencies, and start the development server.
-1. Prepare Your Workspace:
+### c. Run Cytoscape-Web on your local machine
+To get Cytoscape-web up and running locally, please follow these steps:
+
+**1. Prepare Your Workspace:**
 * Choose a directory where you want to store the Cytoscape-web codebase. Navigate to this directory in your terminal or command prompt.
 
-2. Clone the Repository:
-* Use Git to clone the Cytoscape-web repository into your chosen directory:
-`git clone https://github.com/cytoscape/cytoscape-web`.
+**2. Clone the Repository:**
+* Run the following command in the terminal: `git clone https://github.com/cytoscape/cytoscape-web`.
 * The above command creates a new folder named `cytoscape-web` containing the project files. Now you need to change into the newly cloned repository's directory by running `cd cytoscape-web`.
 
-3. Install dependencies
+**3. Install dependencies**
 * Install the project's dependencies using Yarn `yarn install`.
-4. Start the Development Server
-* Once the dependencies are installed, you can start the development server with `yarn dev`.
-5. Access the application
-* Open your web browser and navigate to **`localhost:5500`**. This address connects to the development server running on your machine.
 
-## Get familier with the Cytoscape Web
+**4. Start the Development Server**
+* Once the dependencies are installed, you can start the development server with `yarn dev`.
+
+**5. Access the application**
+* Open your web browser and navigate to `localhost:5500`. This address connects to the development server running on your machine.
+
+## Get familier with the Cytoscape-Web
+### Introduction to the code base
+
+
 
 ## Examples of extending the features
-### 
+### Add a new menu item
+
+### Using that new menu item to create a network
