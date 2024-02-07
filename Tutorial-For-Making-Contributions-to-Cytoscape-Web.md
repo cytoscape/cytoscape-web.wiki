@@ -1,3 +1,20 @@
+<!----------------------------------------------------- TABLE OF CONTENTS ---------------------------------------------------------->
+<details open="open">
+  <summary><h2 style="display: inline-block"> Table of Contents </h2></summary>
+  <ol>
+    <li>
+      <a href="#set-up-the-development-environment"> Set up the Development environment </a>
+      <ul>
+        <li><a href="#datasets"> Install node and npm </a></li>
+        <li><a href="#install-yarn"> Install Yarn </a></li>
+        <li><a href="#run-cytoscape-web-on-your-local-machine">  Run Cytoscape-Web on your local machine </a></li>
+      </ul>
+    </li>
+  </ol>
+</details>
+
+<!--------------------------------------------- Set up the Development environment ------------------------------------------------------>
+
 ## Set up the Development environment
 ### a. Install node and npm
 **For Linux**
