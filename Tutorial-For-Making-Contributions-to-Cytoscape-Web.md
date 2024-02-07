@@ -5,9 +5,9 @@
     <li>
       <a href="#set-up-the-development-environment"> Set up the Development environment </a>
       <ul>
-        <li><a href="#datasets"> Install node and npm </a></li>
-        <li><a href="#install-yarn"> Install Yarn </a></li>
-        <li><a href="#run-cytoscape-web-on-your-local-machine">  Run Cytoscape-Web on your local machine </a></li>
+        <li><a href="#a.-install-node-and-npm"> Install node and npm </a></li>
+        <li><a href="#b.-install-yarn"> Install Yarn </a></li>
+        <li><a href="#c.-run-cytoscape-web-on-your-local-machine">  Run Cytoscape-Web on your local machine </a></li>
       </ul>
     </li>
   </ol>
