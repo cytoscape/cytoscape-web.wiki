@@ -78,7 +78,38 @@ To get Cytoscape-web up and running locally, please follow these steps:
 
 ## Get familier with the Cytoscape-Web
 ### Introduction to the code base
-
+```
+├─ 📁data
+    ├─ 📄Brown University.csv
+├─ 📁doc
+    ├─ 📁analysis_plots
+      ├─ 📄...
+    ├─ 📄presentation slides.pdf
+    ├─ 📄presentation_visualizations.ipynb
+├─ 📁model
+    ├─ 📄best_model.model
+    ├─ 📄best_model.sav
+    ├─ 📄LinearReg.pkl
+    ├─ 📄saved_model.pt
+    ├─ 📄XGBRegressorodel.pkl
+├─ 📁src
+    ├─ 📄ANN_class.py
+    ├─ 📄ANN_Kaggle_Prediction_Pytorch.py
+    ├─ 📄backup_code.py
+    ├─ 📄data_cleaning_wrangling.py
+    ├─ 📄Different_Regressors_on_Kaggle_data.py
+    ├─ 📄grad_cafe_analysis_visualization.py
+    ├─ 📄helper.py
+    ├─ 📄kaggle_analysis_visualization.py
+    ├─ 📄MapUni2Rank.py
+    ├─ 📄naive_Bayes.py
+    ├─ 📄prediction.py
+    ├─ 📄RecommenderSys.py
+├─ 📁testing
+    ├─ 📄...
+├─ 📄.gitignore
+├─ 📄README.md
+```
 
 
 ## Examples of extending the features
