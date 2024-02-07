@@ -10,6 +10,12 @@
         <li><a href="#run-cytoscape-web-on-your-local-machine">  Run Cytoscape-Web on your local machine </a></li>
       </ul>
     </li>
+    <li>
+      <a href="#get-familier-with-the-cytoscape-web"> Get familier with the Cytoscape-Web </a>
+      <ul>
+        <li><a href="#introduction-to-the-code-base"> Introduction to the code base </a></li>
+      </ul>
+    </li>
   </ol>
 </details>
 
@@ -85,10 +91,10 @@ To get Cytoscape-web up and running locally, please follow these steps:
 * The above command creates a new folder named `cytoscape-web` containing the project files. Now you need to change into the newly cloned repository's directory by running `cd cytoscape-web`.
 
 **3. Install dependencies**
-* Install the project's dependencies using Yarn `yarn install`.
+* Install the project's dependencies using Yarn: `yarn install`.
 
 **4. Start the Development Server**
-* Once the dependencies are installed, you can start the development server with `yarn dev`.
+* Once the dependencies are installed, you can start the development server with the command `yarn dev`.
 
 **5. Access the application**
 * Open your web browser and navigate to `localhost:5500`. This address connects to the development server running on your machine.
@@ -97,20 +103,26 @@ To get Cytoscape-web up and running locally, please follow these steps:
 ### Introduction to the code base
 ```
 ├─ 📁data
-    ├─ 📄empty-db.json
+    ├─ 📄empty-db.json                      # Empty database example
 ├─ 📁docs
     ├─ 📄testing.md
 ├─ 📁netlify
     ├─ 📄redirects
-├─ 📁node_modules
+├─ 📁node_modules                           # Dependencies and libraries
     ├─ 📄...
-├─ 📁src
-    ├─ 📁assests
+├─ 📁src                                    # Main code base
+    ├─ 📁assests                            # Static icons, images, color palettes are stored here
+        ├─ 📄...
     ├─ 📁components
+        ├─ 📄...
     ├─ 📁features
+        ├─ 📄...
     ├─ 📁models
+        ├─ 📄...
     ├─ 📁store
+        ├─ 📄...
     ├─ 📁utils
+        ├─ 📄...
     ├─ 📄...
 ├─ 📁test
     ├─ 📄...
