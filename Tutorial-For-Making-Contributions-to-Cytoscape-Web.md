@@ -5,9 +5,9 @@
     <li>
       <a href="#set-up-the-development-environment"> Set up the Development environment </a>
       <ul>
-        <li><a href="#a.-install-node-and-npm"> Install node and npm </a></li>
-        <li><a href="#b.-install-yarn"> Install Yarn </a></li>
-        <li><a href="#c.-run-cytoscape-web-on-your-local-machine">  Run Cytoscape-Web on your local machine </a></li>
+        <li><a href="#install-node-and-npm"> Install node and npm </a></li>
+        <li><a href="#install-yarn"> Install Yarn </a></li>
+        <li><a href="#run-cytoscape-web-on-your-local-machine">  Run Cytoscape-Web on your local machine </a></li>
       </ul>
     </li>
   </ol>
@@ -16,7 +16,7 @@
 <!--------------------------------------------- Set up the Development environment ------------------------------------------------------>
 
 ## Set up the Development environment
-### a. Install node and npm
+### Install node and npm
 **For Linux**
 1. Update your package repository: 
 * Run `sudo apt update`
@@ -49,7 +49,7 @@
 * Same as in the Linux case(Run the commands in a command prompt or PowerShell).
 
 
-### b. Install Yarn
+### Install Yarn
 **For Linux**
 1. Configure the Yarn repository: 
 
@@ -74,7 +74,7 @@
 2. Verify the installation: 
 * Same as in the Linux case.
 
-### c. Run Cytoscape-Web on your local machine
+### Run Cytoscape-Web on your local machine
 To get Cytoscape-web up and running locally, please follow these steps:
 
 **1. Prepare Your Workspace:**
