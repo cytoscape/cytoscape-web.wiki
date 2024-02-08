@@ -110,17 +110,33 @@ To get Cytoscape-web up and running locally, please follow these steps:
     ├─ 📄redirects
 ├─ 📁node_modules                           # Dependencies and libraries
     ├─ 📄...
-├─ 📁src                                    # Main code base
-    ├─ 📁assests                            # Static icons, images, color palettes are stored here--------------------
+├─ 📁src                                    # Main Code Base
+    ├─ 📁 assets                                # Static icons, images, and color palettes are stored here
+        ├─ 📄 BrBG.png                              - A color palette
+        ├─ 📄 cytoscape.svg                         - The cytoscpae icon 
+        ├─ 📄 config.json                           - Basic configurations of the website
         ├─ 📄...
-    ├─ 📁components
+    ├─ 📁components                             # Website components are stored here
+        ├─ 📁 Login                                 # User login panel
+        ├─ 📁 NetworkPanel                          # Network panel (upper-right side)
+            ├─ 📁 CyjsRenderer                          - Network Renderer
+        ├─ 📁 TableBrowser                          # The bottom table that contains information on nodes, edges, and networks
+        ├─ 📁 ToolBar                               # The top navigation bar
+            ├─ 📁 AnalysisMenu                          - Dropdown menu of 'Analysis'
+            ├─ 📁 DataMenu                              - Dropdown menu of 'Data'
+        ├─ 📁 Workspace                             # The upper-left-side workspace panel
+        ├─ 📄...    
+    ├─ 📁features                               # Website components are stored here
+        ├─ 📁 HierarchyViewer
+        ├─ 📁 LLMQuery
+    ├─ 📁models                                 # Models of data or UI components are stored here
+        ├─ 📁 Workspace 
         ├─ 📄...
-    ├─ 📁features
-        ├─ 📄...
-    ├─ 📁models
-        ├─ 📄...
-    ├─ 📁store
-        ├─ 📄...
+    ├─ 📁store                                  # Managing the state related to different objects
+        ├─ 📁 hooks
+        ├─ 📁 io
+        ├─ 📁 persist
+        ├─ 📄 NetworkStore.ts
     ├─ 📁utils
         ├─ 📄...
     ├─ 📄...
@@ -131,9 +147,10 @@ To get Cytoscape-web up and running locally, please follow these steps:
 ├─ 📄.gitignore
 ├─ 📄README.md
 ```
+### Basic design
 
 
 ## Examples of extending the features
 ### Add a new menu item
 
-### Using that new menu item to create a network
+### Use a menu item to create a network
