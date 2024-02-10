@@ -99,7 +99,22 @@ To get Cytoscape-web up and running locally, please follow these steps:
 **5. Access the application**
 * Open your web browser and navigate to `localhost:5500`. This address connects to the development server running on your machine.
 
-## Get familier with the Cytoscape-Web
+## Get familier with Cytoscape-Web
+### Basic Design Concept and Architecture
+Cytoscape-Web is a single-page web application, with Backend using REST API and Frontend using React. The main work data flow is shown in the following diagram:
+
+
+#### Workspace
+Workspace is the basic unit of user’s data, it represents the working status on a user's Cytoscape-Web. It includes:
+- name
+- id
+- metadata
+- networkIds
+- current network
+
+#### Network
+The network is a key object in Cytoscape-Web. It represents the topology of the graph, 
+
 ### Introduction to the code base
 ```
 ├─ 📁data
