@@ -13,6 +13,7 @@
     <li>
       <a href="#get-familier-with-the-cytoscape-web"> Get familier with the Cytoscape-Web </a>
       <ul>
+        <li><a href="#basic-architecture-and-concept"> Basic Architecture and Concept </a></li>
         <li><a href="#introduction-to-the-code-base"> Introduction to the code base </a></li>
       </ul>
     </li>
@@ -100,21 +101,28 @@ To get Cytoscape-web up and running locally, please follow these steps:
 * Open your web browser and navigate to `localhost:5500`. This address connects to the development server running on your machine.
 
 ## Get familier with Cytoscape-Web
-### Basic Design Concept and Architecture
+### Basic Architecture and Concept
 Cytoscape-Web is a single-page web application, with Backend using REST API and Frontend using React. The main work data flow is shown in the following diagram:
 
 
 #### Workspace
 Workspace is the basic unit of user’s data, it represents the working status on a user's Cytoscape-Web. It includes:
-- name
-- id
-- metadata
-- networkIds
-- current network
+- name: readable name of the Workspace
+- id: unique ID of the Workspace
+- metadata: `creationTime`, `localModificationTime`
+- networkIds: list of network IDs
+- current network: the network that is currently loaded in website
 
 #### Network
 The network is a key object in Cytoscape-Web. It represents the topology of the graph, 
+It includes:
+- Network Summary:
+- Visual Style
+- Network Topology:
+- View Model: the key-value pair storing what should be displayed in the actual visualizations.
+- Tables: a 2-D array where each column represents an attribute and each row represents a node/edge
 
+#### Visual Style
 ### Introduction to the code base
 ```
 ├─ 📁data
