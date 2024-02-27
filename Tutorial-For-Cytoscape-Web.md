@@ -1,6 +1,6 @@
 <!----------------------------------------------------- TABLE OF CONTENTS ---------------------------------------------------------->
 <details open="open">
-  <summary><h2 style="display: inline-block"> Table of Contents </h2></summary>
+<summary><h2 style="display: inline-block"> Table of Contents </h2></summary>
   <ol>
     <li>
       <a href="#set-up-the-development-environment"> Set up the Development environment </a>
@@ -113,14 +113,46 @@ Workspace is the basic unit of user’s data, it represents the working status o
 - networkIds: list of network IDs
 - current network: the network that is currently loaded in website
 
-#### Network
-The network is a key object in Cytoscape-Web. It represents the topology of the graph, 
-It includes:
-- Network Summary:
-- Visual Style
-- Network Topology:
+#### CyWebNetwork
+The CyWebNetwork is a key object in Cytoscape-Web. It contains every information in a network, which includes:
+<details open="open">
+<summary>Network Summary - includes metadata and network attributes</summary>
+<ul>
+  <li>UUID of network</li>
+  <li>Network Name</li>
+  <li>Network attributes</li>
+  <li>URL of a thumbnail image <optional></li>
+  <li>A Key to the data model persisted in the client side storage</li>
+</ul>
+</details>
+
+<details open="open">
+<summary>Visual Style - a reference to the vizmapper object</summary>
+<ul>
+  <li>Defaults</li>
+  <li>Mappings</li>
+  <li>Bypasses</li>
+</ul>
+</details>
+
+<details open="open">
+<summary>Network Topology </summary>
+<ul>
+  <li>Edges
+       <ul>
+       </ul>
+   </li>
+  <li>Nodes</li>
+</ul>
+
 - View Model: the key-value pair storing what should be displayed in the actual visualizations.
-- Tables: a 2-D array where each column represents an attribute and each row represents a node/edge
+
+<details open="open">
+<summary>Tables: a 2-D array where each column represents an attribute and each row represents a node/edge</summary>
+<ul>
+  <li>Node attribute table</li>
+  <li>Edge attribute table</li>
+</ul>
 
 #### Visual Style
 ### Introduction to the code base
