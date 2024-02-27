@@ -144,8 +144,14 @@ The CyWebNetwork is a key object in Cytoscape-Web. It contains every information
    </li>
   <li>Nodes</li>
 </ul>
-
-- View Model: the key-value pair storing what should be displayed in the actual visualizations.
+</details>
+<details open="open">
+<summary>View Model: the key-value pair storing what should be displayed in the actual visualizations</summary>
+<ul>
+  <li>Node attribute table</li>
+  <li>Edge attribute table</li>
+</ul>
+</details>
 
 <details open="open">
 <summary>Tables: a 2-D array where each column represents an attribute and each row represents a node/edge</summary>
@@ -153,6 +159,7 @@ The CyWebNetwork is a key object in Cytoscape-Web. It contains every information
   <li>Node attribute table</li>
   <li>Edge attribute table</li>
 </ul>
+</details>
 
 #### Visual Style
 ### Introduction to the code base
@@ -203,6 +210,34 @@ The CyWebNetwork is a key object in Cytoscape-Web. It contains every information
 ├─ 📄README.md
 ```
 ### Basic design
+The main workflow is: the **components** interact with **stores**, and **stores** interacts with **database**.
+
+Components <--> Stores <--> Database
+
+Currently, there are basically 
+WorkspaceStore
+Set new workspace
+Add/remove network(s) to the workspace
+Track modification
+Which networks are updated after loading from remote?
+NetworkSummaryStore
+Add/delete network summaries
+Update contents of a summary
+NetworkStore
+Add/delete network to the store
+Edit network structure
+add/delete nodes
+add/delete edges
+TableStore
+Add/delete tables
+Update a value in a table
+Utilities - get all column values
+ViewModelStore
+Add/delete view models
+Keep track of selection states
+VisualStyleStore
+
+Database:
 
 
 ## Examples of extending the features
