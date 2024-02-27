@@ -15,6 +15,7 @@
       <ul>
         <li><a href="#basic-architecture-and-concept"> Basic Architecture and Concept </a></li>
         <li><a href="#introduction-to-the-code-base"> Introduction to the code base </a></li>
+        <li><a href="#basic-design"> Basic Design </a></li>
       </ul>
     </li>
   </ol>
@@ -214,6 +215,14 @@ The main workflow is: the **components** interact with **stores**, and **stores*
 
 Components <--> Stores <--> Database
 
+| Store Name | Key | Value |
+|-|-|-|
+|workspace|Workspace ID | Workspace object|
+|cyNetworkWorks| Network ID |Network Oject|
+|cyTables| Network ID| Table Object|
+|cyNetworkViews| Network ID |View Model Object|
+|cyVisualStyles| Network ID |Visual Style object|
+|summaries| Network ID |summary object|
 Currently, there are basically 
 WorkspaceStore
 Set new workspace
@@ -237,8 +246,20 @@ Add/delete view models
 Keep track of selection states
 VisualStyleStore
 
-Database:
+#### Database:
+To avoid data loss caused by accidents, IndexedDB is employed in this project to persist data locally. However, it also brings some limitations:
+- There is always one Workspace database per domain (per browser)
+- This means even if a user opens multiple tabs, the same workspace will be used.
 
+The following tables are stored in the cached 
+| Table Name | Key | Value |
+|-|-|-|
+|workspace|Workspace ID | Workspace object|
+|cyNetworkWorks| Network ID |Network Oject|
+|cyTables| Network ID| Table Object|
+|cyNetworkViews| Network ID |View Model Object|
+|cyVisualStyles| Network ID |Visual Style object|
+|summaries| Network ID |summary object|
 
 ## Examples of extending the features
 ### Add a new menu item
