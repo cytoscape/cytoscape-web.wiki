@@ -18,6 +18,12 @@
         <li><a href="#basic-design"> Basic Design </a></li>
       </ul>
     </li>
+    <li>
+      <a href="#get-familier-with-the-cytoscape-web"> Example of Extending the features </a>
+      <ul>
+        <li><a href="#add-a-new-menu-item"> Add a new menu item </a></li>
+      </ul>
+    </li>
   </ol>
 </details>
 
