@@ -13,7 +13,13 @@
     <li>
       <a href="#get-familier-with-the-cytoscape-web"> Get familier with the Cytoscape-Web </a>
       <ul>
-        <li><a href="#basic-architecture-and-concept"> Basic Architecture and Concept </a></li>
+        <li><a href="#basic-architecture-and-concept"> Basic Architecture and Concept </a>
+            <ul>
+                <li><a href="#nav-bar-and-menu"> Nav bar and Menu </a></li>
+                <li><a href="#workspace"> Workspace </a></li>
+                <li><a href="#cywebnetwork"></a>CyWebNetwork</li>
+            </ul>
+        </li>
         <li><a href="#introduction-to-the-code-base"> Introduction to the code base </a></li>
         <li><a href="#basic-design"> Basic Design </a></li>
       </ul>
@@ -119,6 +125,7 @@ To get Cytoscape-web up and running locally, please follow these steps:
 ## Basic Architecture and Concept
 Cytoscape-Web is a single-page web application, with Backend using REST API and Frontend using React. The main work data flow is shown in the following diagram:
 
+### Nav bar and Menu
 
 ### Workspace
 Workspace is the basic unit of user’s data, it represents the working status on a user's Cytoscape-Web. It includes:
@@ -228,6 +235,7 @@ The CyWebNetwork is a key object in Cytoscape-Web. It contains every information
 The main workflow is: the **components** interact with **stores**, and **stores** interacts with **database**.
 
 Components <--> Stores <--> Database
+
 Currently, there are basically 
 WorkspaceStore
 | Store Name | Role |Operation |
