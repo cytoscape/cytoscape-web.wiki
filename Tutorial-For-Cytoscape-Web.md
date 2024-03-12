@@ -6,7 +6,6 @@
       <a href="#set-up-the-development-environment"> Set up the Development environment </a>
       <ul>
         <li><a href="#install-node-and-npm"> Install node and npm </a></li>
-        <li><a href="#install-yarn"> Install Yarn </a></li>
         <li><a href="#run-cytoscape-web-on-your-local-machine">  Run Cytoscape-Web on your local machine </a></li>
       </ul>
     </li>
@@ -17,7 +16,7 @@
             <ul>
                 <li><a href="#nav-bar-and-menu"> Nav bar and Menu </a></li>
                 <li><a href="#workspace"> Workspace </a></li>
-                <li><a href="#cywebnetwork"></a>CyWebNetwork</li>
+                <li><a href="#cywebnetwork">CyWebNetwork</a></li>
             </ul>
         </li>
         <li><a href="#introduction-to-the-code-base"> Introduction to the code base </a></li>
@@ -76,32 +75,6 @@
 2. Verify the installation: 
 * Same as in the Linux case(Run the commands in a command prompt or PowerShell).
 
-
-## Install Yarn
-**For Linux**
-1. Configure the Yarn repository: 
-
-* Run `curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -` AND 
-* Run `echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list`
-
-2. Verify the installation:
-* Run `yarn --version`(Must be **>=1.22.11**)
-
-**For Mac**
-1. Install Yarn: 
-* Via Homebrew: `brew install yarn` OR
-* Via npm: `npm install --global yarn`
-
-2. Verify the installation: 
-* Same as in the Linux case.
-
-**For Windows**
-1. Install Yarn via npm
-* Run `npm install --global yarn`
-
-2. Verify the installation: 
-* Same as in the Linux case.
-
 ## Run Cytoscape-Web on your local machine
 To get Cytoscape-web up and running locally, please follow these steps:
 
@@ -113,10 +86,10 @@ To get Cytoscape-web up and running locally, please follow these steps:
 * The above command creates a new folder named `cytoscape-web` containing the project files. Now you need to change into the newly cloned repository's directory by running `cd cytoscape-web`.
 
 **3. Install dependencies**
-* Install the project's dependencies using Yarn: `yarn install`.
+* Install the project's dependencies using npm: `npm install`.
 
 **4. Start the Development Server**
-* Once the dependencies are installed, you can start the development server with the command `yarn dev`.
+* Once the dependencies are installed, you can start the development server with the command `npm run dev`.
 
 **5. Access the application**
 * Open your web browser and navigate to `localhost:5500`. This address connects to the development server running on your machine.
