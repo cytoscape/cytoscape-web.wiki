@@ -22,7 +22,15 @@
       <a href="#get-familier-with-the-cytoscape-web"> Example of Extending the features </a>
       <ul>
         <li><a href="#add-a-new-menu-item"> Add a new menu item </a></li>
+        <li><a href="#create-a-simple-network"> Create a simple network </a></li>
+        <li><a href="#subtract-a-subnetwork-from-selection"> Subtract a subnetwork from selection </a></li>
       </ul>
+    </li>
+    <li>
+      <a href="#how-to-debug"> How to debug </a>
+    </li>
+    <li>
+      <a href="#how-to-add-a-test"> How to add a test </a>
     </li>
   </ol>
 </details>
