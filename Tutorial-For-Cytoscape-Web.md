@@ -29,8 +29,8 @@
 
 <!--------------------------------------------- Set up the Development environment ------------------------------------------------------>
 
-## Set up the Development environment
-### Install node and npm
+# Set up the Development environment
+## Install node and npm
 **For Linux**
 1. Update your package repository: 
 * Run `sudo apt update`
@@ -63,7 +63,7 @@
 * Same as in the Linux case(Run the commands in a command prompt or PowerShell).
 
 
-### Install Yarn
+## Install Yarn
 **For Linux**
 1. Configure the Yarn repository: 
 
@@ -88,7 +88,7 @@
 2. Verify the installation: 
 * Same as in the Linux case.
 
-### Run Cytoscape-Web on your local machine
+## Run Cytoscape-Web on your local machine
 To get Cytoscape-web up and running locally, please follow these steps:
 
 **1. Prepare Your Workspace:**
@@ -107,12 +107,12 @@ To get Cytoscape-web up and running locally, please follow these steps:
 **5. Access the application**
 * Open your web browser and navigate to `localhost:5500`. This address connects to the development server running on your machine.
 
-## Get familier with Cytoscape-Web
-### Basic Architecture and Concept
+# Get familier with Cytoscape-Web
+## Basic Architecture and Concept
 Cytoscape-Web is a single-page web application, with Backend using REST API and Frontend using React. The main work data flow is shown in the following diagram:
 
 
-#### Workspace
+### Workspace
 Workspace is the basic unit of user’s data, it represents the working status on a user's Cytoscape-Web. It includes:
 - name: readable name of the Workspace
 - id: unique ID of the Workspace
@@ -120,7 +120,7 @@ Workspace is the basic unit of user’s data, it represents the working status o
 - networkIds: list of network IDs
 - current network: the network that is currently loaded in website
 
-#### CyWebNetwork
+### CyWebNetwork
 The CyWebNetwork is a key object in Cytoscape-Web. It contains every information in a network, which includes:
 <details open="open">
 <summary>Network Summary - includes metadata and network attributes</summary>
@@ -168,8 +168,8 @@ The CyWebNetwork is a key object in Cytoscape-Web. It contains every information
 </ul>
 </details>
 
-#### Visual Style
-### Introduction to the code base
+### Visual Style
+## Introduction to the code base
 ```
 ├─ 📁data
     ├─ 📄empty-db.json                      # Empty database example
@@ -216,43 +216,22 @@ The CyWebNetwork is a key object in Cytoscape-Web. It contains every information
 ├─ 📄.gitignore
 ├─ 📄README.md
 ```
-### Basic design
+## Basic design
 The main workflow is: the **components** interact with **stores**, and **stores** interacts with **database**.
 
 Components <--> Stores <--> Database
-
-| Store Name | Key | Value |
-|-|-|-|
-|workspace|Workspace ID | Workspace object|
-|cyNetworkWorks| Network ID |Network Oject|
-|cyTables| Network ID| Table Object|
-|cyNetworkViews| Network ID |View Model Object|
-|cyVisualStyles| Network ID |Visual Style object|
-|summaries| Network ID |summary object|
 Currently, there are basically 
 WorkspaceStore
-Set new workspace
-Add/remove network(s) to the workspace
-Track modification
-Which networks are updated after loading from remote?
-NetworkSummaryStore
-Add/delete network summaries
-Update contents of a summary
-NetworkStore
-Add/delete network to the store
-Edit network structure
-add/delete nodes
-add/delete edges
-TableStore
-Add/delete tables
-Update a value in a table
-Utilities - get all column values
-ViewModelStore
-Add/delete view models
-Keep track of selection states
-VisualStyleStore
+| Store Name | Role |Operation |
+|-|-|-|
+|WorkspaceStore | |- Set new workspace - Add/remove network(s) to the workspace|
+|NetworkSummaryStore| | Add/delete network summaries-Update contents of a summary|
+|NetworkStore||Add/delete network to the store - Edit network structure - add/delete nodes-add/delete edges|
+|TableStore ||Add/delete tables -Update a value in a table -Utilities - get all column values|
+|ViewModelStore| | Add/delete view models - Keep track of selection states|
+|VisualStyleStore|||
 
-#### Database:
+### Database:
 To avoid data loss caused by accidents, IndexedDB is employed in this project to persist data locally. However, it also brings some limitations:
 - There is always one Workspace database per domain (per browser)
 - This means even if a user opens multiple tabs, the same workspace will be used.
@@ -267,7 +246,14 @@ The following tables are stored in the cached
 |cyVisualStyles| Network ID |Visual Style object|
 |summaries| Network ID |summary object|
 
-## Examples of extending the features
-### Add a new menu item
+# Examples of extending the features
+## Add a new menu item
+[Code](https://github.com/cytoscape/cytoscape-web/tree/tutorial/src/features/TutorialExampleOne/components)
+## Create a simple network
+[Code](https://github.com/cytoscape/cytoscape-web/tree/tutorial/src/features/TutorialExampleTwo)
+## Subtract a subnetwork from selection
+[Code](https://github.com/cytoscape/cytoscape-web/tree/tutorial/src/features/TutorialExampleThree)
 
-### Use a menu item to create a network
+# How to Debug
+
+# How to add a test
