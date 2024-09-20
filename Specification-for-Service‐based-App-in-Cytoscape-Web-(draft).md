@@ -188,8 +188,25 @@ A service may have any number of endpoints. To register with the Cytoscape Web, 
    | Method | GET |    
    | Path | `/` |
    | Return code |  Success: 200 (OK) <br> Error: 400(Bad Request) or 500 (Internal server Error)  |
+
+    Response Data structure: <br>
+
+    ```
+       NOTE: Work in progress
+       {
+         "selectedData": Object (SelectionMethod)
+         "action": string,
+         "rootMenu": string
+         "name": string,
+         "description": string,
+         "version": string,
+         "parameters": [
+            Object (Parameter)
+         ]
+       }
+    ```
   
-    Response: Data structure of parameters: <br>
+    Response: Data structure of **Parameter**: <br>
  
     ``` 
        {
