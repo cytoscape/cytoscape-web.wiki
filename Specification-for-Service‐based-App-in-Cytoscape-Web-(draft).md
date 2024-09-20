@@ -21,9 +21,9 @@ When Cytoscape Web sends a task request to the backend service, the request body
 
 **Flields**
 
- - algorithm: name of the algorithm, based on user's selection in UI.
- - data: an object created using the instruction defined in the "selectedData" attribute in the app definition.
- - customParameters: an object that stores the user input data from the UI. It structure is derived from the service metadata declaration.
+ - **algorithm**: name of the algorithm, based on user's selection in UI.
+ - **data**: an object created using the instruction defined in the "selectedData" attribute in the app definition.
+ - **customParameters**: an object that stores the user input data from the UI. It structure is derived from the service metadata declaration.
 
 The result of a request should have this data structure:
 
@@ -39,15 +39,15 @@ The result of a request should have this data structure:
 
 **Fields**
 
- - id: task identifier.
- - status: the current status of the specified task. Its value should be one of this:
-    - submitted
-    - processing
-    - complete
-    - failed
-  - message: holds the error message when task is failed.
-  - progress: a floating number between 0 and 100 denoting the progress of the task in percentage. 
-  - result: result of the request. Its format varies depend on the action attribute defined in the app definition.  
+ - **id**: task identifier.
+ - **status**: the current status of the specified task. Its value should be one of this:
+    - `submitted`
+    - `processing`
+    - `complete`
+    - `failed`
+  - **message**: holds the error message when task is failed.
+  - **progress**: a floating number between 0 and 100 denoting the progress of the task in percentage. 
+  - **result**: result of the request. Its format varies depend on the action attribute defined in the app definition.  
 
 ## Client Side
 
@@ -75,11 +75,11 @@ The value of **apps** is a list of **AppDefinition** objects, each AppDefinition
 
 The Definition of the fields are:
 
- - type: The app's type (remote service-based or client app). Its value can be one of these strings
+ - **type**: The app's type (remote service-based or client app). Its value can be one of these strings
      - `service`
      - `client`
- - url: The app's URL (Service location or path to the client app bundle). For example: `"https://cd.ndexbio.org/cd/communitydetection/v1"`
- - selectedData: (Optional) Data type that the app processes as input of the service(Service apps only). This attribute describes how to assemble the **data** attribute in the request body of when creating a task on the backend service. It should have this JSON structure:
+ - **url**: The app's URL (Service location or path to the client app bundle). For example: `"https://cd.ndexbio.org/cd/communitydetection/v1"`
+ - **selectedData**: (Optional) Data type that the app processes as input of the service(Service apps only). This attribute describes how to assemble the **data** attribute in the request body of when creating a task on the backend service. It should have this JSON structure:
 
     ```
       {
@@ -89,16 +89,16 @@ The Definition of the fields are:
     ``` 
     Fields:
     
-    - type: Denoting the source of the data. valid values are:
-      - nodes The app uses the node table as input data.
-      - edges The app uses the edge table as input data.
-      - network The app processes the entire network (current network) as input data.
-    - scope: One of these values: selected (default) or all.
+    - **type**: Denoting the source of the data. valid values are:
+      - ``nodes`` The app uses the node table as input data.
+      - ``edges`` The app uses the edge table as input data.
+      - ``network`` The app processes the entire network (current network) as input data.
+    - **scope**: One of these values: selected (default) or all.
 
-    - parameters: Additional parameters for each source type. 
+    - **parameters**: Additional parameters for each source type. 
 
-      For nodes and edges, they are:
-        - columns: list of columns needs to be created. For each element in this list has this an object like this:
+      For ``nodes`` and ``edges``, they are:
+        - **columns**: list of columns needs to be created. For each element in this list has this an object like this:
            ```
              {
                "name": string
@@ -107,9 +107,9 @@ The Definition of the fields are:
              }
            ```
           Cytoscape Web will create a dropdown list of the possible columns for users to pick from. The meaning of each attribute is:
-             - name: the label text of the dropdown list. It will also be used as the column name in the generated data block.
-             - description: A short description of the column. Will be used as the hint in the UI.
-             - dataType: data type of the attribute. When it is defined, Cytoscape Web will use it to filter the dropdown list. If this field is omitted, the dropdown will contain all columns. Based on the declaration in the parameters attribute, node or edge table will be serialized to a json object in this format and used as the value of "data" attribute in the request:
+             - **name**: the label text of the dropdown list. It will also be used as the column name in the generated data block.
+             - **description**: A short description of the column. Will be used as the hint in the UI.
+             - **dataType**: data type of the attribute. When it is defined, Cytoscape Web will use it to filter the dropdown list. If this field is omitted, the dropdown will contain all columns. Based on the declaration in the parameters attribute, node or edge table will be serialized to a json object in this format and used as the value of "data" attribute in the request:
   
         ```
          {
@@ -120,12 +120,12 @@ The Definition of the fields are:
         ```
      
       For network, they are
-        - model: One of these values:
-           - network: full cx2 network
-           - graph: graph in cx2 format ( ids only)
-        - format: one of these value:
-           - cx2
-           - edge list. The format of edge list. (not sure this should be a list or tsv) Each element is a tab delimited string which has this format:
+        - **model**: One of these values:
+           - ``network``: full cx2 network
+           - ``graph``: graph in cx2 format ( ids only)
+        - **format**: one of these value:
+           - ``cx2``
+           - ``edge list``. The format of edge list. (not sure this should be a list or tsv) Each element is a tab delimited string which has this format:
  
              `source_id target_id edge_id interaction`
 
