@@ -129,11 +129,11 @@ The Definition of the fields are:
  
              `source_id target_id edge_id interaction`
 
- - action: (Optional) The action that the app reacts to the return values (Service apps only). Supported values are:
-   - AddNetworks: Add the given networks to the current workspace. The "result" attribute in the response body from the server side task should be a list of cx2 networks.
+ - **action**: (Optional) The action that the app reacts to the return values (Service apps only). Supported values are:
+   - ``AddNetworks``: Add the given networks to the current workspace. The "result" attribute in the response body from the server side task should be a list of cx2 networks.
      
-   - UpdateNetwork: Update the current network in the current workspace. The "result" attribute in the response body from the server side task should be a single cx2 networks.
-   - AddTables: Add new tables to the current workspace. The "result" attribute in the response body from the server side task should be a 
+   - ``UpdateNetwork``: Update the current network in the current workspace. The "result" attribute in the response body from the server side task should be a single cx2 networks.
+   - ``AddTables``: Add new tables to the current workspace. The "result" attribute in the response body from the server side task should be a 
 JSON object with this structure:
      ```
        {
@@ -142,7 +142,7 @@ JSON object with this structure:
            rows: {node_id: node_record }
        }
      ``` 
-   - UpdateTables: Update the existing tables in the current workspace. The "result" attribute in the response body from the server side task should be a list of JSON object with this structure:
+   - ``UpdateTables``: Update the existing tables in the current workspace. The "result" attribute in the response body from the server side task should be a list of JSON object with this structure:
      ```
       [ 
        {
@@ -152,7 +152,7 @@ JSON object with this structure:
        } 
       ] 
      ``` 
-   - UpdateLayouts: Update the layouts of the networks in the current workspace. The "result" attribute in the response body from the server side task should be a JSON list with structure:
+   - ``UpdateLayouts``: Update the layouts of the networks in the current workspace. The "result" attribute in the response body from the server side task should be a JSON list with structure:
      ```
      [ 
        {
@@ -163,14 +163,14 @@ JSON object with this structure:
        }
       ]
      ```
-   - UpdateSelection: Update the selection states of nodes and edges. The "result" attribute in the response body from the server side task should be a JSON list with structure:
+   - ``UpdateSelection``: Update the selection states of nodes and edges. The "result" attribute in the response body from the server side task should be a JSON list with structure:
      ```
       {
         "nodes":  [ number ] // node ids
         "edges":  [ number ] // edge ids
       }
      ```
- - rootMenu: (Optional) The name of the root menu item to which the app is registered under. Default is under the App menu.
+ - ``rootMenu``: (Optional) The name of the root menu item to which the app is registered under. Default is under the App menu.
 
 
 **Reference interface**: 
