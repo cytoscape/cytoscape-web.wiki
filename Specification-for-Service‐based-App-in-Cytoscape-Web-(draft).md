@@ -206,7 +206,7 @@ A service may have any number of endpoints. To register with the Cytoscape Web, 
        }
     ```
   
-    Response: Data structure of **Parameter**: <br>
+    Response: Data structure of **Parameter** that is stored under ``parameters`` in a list above: <br>
  
     ``` 
        {
@@ -234,6 +234,14 @@ A service may have any number of endpoints. To register with the Cytoscape Web, 
    | Return code | Success: 200 (OK) <br> Error: 503(Service Unavailable) or 500 (Internal Server Error) |
 
     Response: A JSON object which includes "status" (ok/error) and "version", plus optional runtime information.
+
+    ```
+    {
+        "status": "ok",
+        "version": "1.0.0",
+        "numberOfRunningTasks": 6,
+    }
+    ```
 
 3. **Task submission**. For client request submission
 
