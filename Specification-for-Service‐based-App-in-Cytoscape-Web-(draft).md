@@ -98,7 +98,7 @@ The Definition of the fields are:
     - **parameters**: Additional parameters for each source type. 
 
       For ``nodes`` and ``edges``, they are:
-        - **columns**: list of columns needs to be created. For each element in this list has this an object like this:
+        - **columns**: list of columns that need to be created. For each element in this list has this an object like this:
            ```
              {
                "name": string
