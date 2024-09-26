@@ -23,7 +23,7 @@ When Cytoscape Web sends a task request to the backend service, the request body
 
  - **algorithm**: name of the algorithm, based on user's selection in UI.
  - **data**: an object created using the instruction defined in the "selectedData" attribute in the app definition.
- - **customParameters**: an object that stores the user input data from the UI. It structure is derived from the service metadata declaration.
+ - **customParameters**: an object that stores the user input data from the UI. Its structure is derived from the service metadata declaration.
 
 The result of a request should have this data structure:
 
