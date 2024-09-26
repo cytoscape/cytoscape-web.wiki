@@ -79,7 +79,7 @@ The Definition of the fields are:
      - `service`
      - `client`
  - **url**: The app's URL (Service location or path to the client app bundle). For example: `"https://cd.ndexbio.org/cd/communitydetection/v1"`
- - **selectedData**: (Optional) Data type that the app processes as input of the service(Service apps only). This attribute describes how to assemble the **data** attribute in the request body of when creating a task on the backend service. It should have this JSON structure:
+ - **selectedData**: (Optional) Data type that the app processes as input of the service(Service apps only). This attribute describes how to assemble the **data** attribute in the request body when creating a task on the backend service. It should have this JSON structure:
 
     ```
       {
