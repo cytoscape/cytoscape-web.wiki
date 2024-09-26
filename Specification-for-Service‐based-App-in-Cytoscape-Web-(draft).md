@@ -15,7 +15,7 @@ When Cytoscape Web sends a task request to the backend service, the request body
  {
    "algorithm": string,
    "data": object,
-   "customParameters": object
+   "parameters": object
  }
 ``` 
 
@@ -23,7 +23,7 @@ When Cytoscape Web sends a task request to the backend service, the request body
 
  - **algorithm**: name of the algorithm, based on user's selection in UI.
  - **data**: an object created using the instruction defined in the "selectedData" attribute in the app definition.
- - **customParameters**: an object that stores the user input data from the UI. Its structure is derived from the service metadata declaration.
+ - **parameters**: an object that stores the user input data from the UI. Its structure is derived from the service metadata declaration.
 
 The result of a request should have this data structure:
 
@@ -258,7 +258,7 @@ A service may have any number of endpoints. To register with the Cytoscape Web, 
      ```
     {
       "algorithm": "louvain", // name of the algorithm
-      "customParameters": { "additionalProp1": "string", "additionalProp2": "string"}   // additional parameters for the algorithm
+      "parameters": { "additionalProp1": "string", "additionalProp2": "string"}   // additional parameters for the algorithm
       "data":  cx2,    // data object constructed according to the selectedData attribute.
     }
     ```
