@@ -84,6 +84,7 @@ The Definition of the fields are:
     ```
       {
         "type": string,
+        "scope": string,
         "parameters": object
       }
     ``` 
