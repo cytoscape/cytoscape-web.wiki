@@ -116,7 +116,7 @@ The Definition of the fields are:
   
         ```
          {
-           id: nodes,
+           id: "nodes|edges",
            columns: [{id: attribute_name, type: attribute_datatype}],
            rows: {node_id: node_record }
          }
