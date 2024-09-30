@@ -107,13 +107,15 @@ The Definition of the fields are:
              {
                "name": string
                "description": string,
-               "dataType": string
+               "dataType": string, 
+               "columnName": string 
              }
            ```
           Cytoscape Web will create a dropdown list of the possible columns for users to pick from. The meaning of each attribute is:
              - **name**: the label text of the dropdown list. It will also be used as the column name in the generated data block.
              - **description**: A short description of the column. Will be used as the hint in the UI.
              - **dataType**: data type of the attribute. When it is defined, Cytoscape Web will use it to filter the dropdown list. If this field is omitted, the dropdown will contain all columns. 
+             - ** columnName **: name of the column that should automatically included. No UI control will be generated for this column.
 
           Based on the declaration in the parameters attribute, node or edge table will be serialized to a json object in this format and used as the value of "data" attribute in the request:
   
