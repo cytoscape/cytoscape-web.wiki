@@ -94,7 +94,10 @@ The Definition of the fields are:
       - ``nodes`` The app uses the node table as input data.
       - ``edges`` The app uses the edge table as input data.
       - ``network`` The app processes the entire network (current network) as input data.
-    - **scope**: One of these values: selected (default) or all.
+    - **scope**: One of these values: 
+      - ``dynamic`` (default) If there selected elements use selected elements. Otherwise use all elements.
+      - ``selected`` Only send the selected elements to the service. If there is no selection, menu item for this app will be gried out.
+      -  ``all`` Always send all elements to the service.
 
     - **parameters**: Additional parameters for each source type. 
 
