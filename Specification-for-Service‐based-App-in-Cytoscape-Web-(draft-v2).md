@@ -15,7 +15,6 @@ When Cytoscape Web sends a task request to the backend service, the request body
 
 ```json
 {
-  "algorithm": string,
   "data": object,
   "parameters": object
 }
@@ -161,7 +160,6 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
        ```json
        {
-         "id": "nodes|edges",
          "columns": [{ "id": attribute_name, "type": attribute_datatype }],
          "rows": { "node_id": node_record }
        }
@@ -169,7 +167,6 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
       Example columns and node_record
       ```json
       {
-        "id": "nodes",
         "columns": [{"id": "col1", "type": "integer" }],
         "rows": {
             "1": { "col1": 10}
