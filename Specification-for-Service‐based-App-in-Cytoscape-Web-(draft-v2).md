@@ -164,6 +164,16 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
          "rows": { "node_id": node_record }
        }
        ```
+      Example columns and node_record
+      ```json
+      {
+        "id": "nodes",
+        "columns": [{"id": "col1", "type": "integer" }],
+        "rows": {
+            "1": { "col1": 10}
+        }
+      }
+      ```
 
        For `network`, they are:
 
