@@ -154,7 +154,8 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
          - **description**: A short description of the column. Used as a hint in the UI.
          - **dataType**: Data type of the attribute. When defined, Cytoscape Web uses it to filter the dropdown list. If omitted, the dropdown will contain all columns.
          - **allowMultipleSelection**: Defaults to `false`, meaning only one column can be picked for each parameter. When set to `true`, all selected columns in the dropdown will be used to serialize the data.
-         - **columnName**: Name of the column that should be automatically included. No UI control will be generated for this column. Treated like a preselected value for **name** attribute. The value can be a list if **allowMultipleSelection** is `true`.
+         - **defaultColumnName**: (Optional) The default selection in the column name dropdown. If the column specified in field doesn't exist in node or edge table, no selection will be make. 
+         - **columnName**: Name of the column that should be automatically included. No UI control will be generated for this column. Treated like a preselected value for **name** attribute. The value can be a list if **allowMultipleSelection** is `true`. If this column doesn't exist in the network, when a use run the app, Cytoscape Web will give an error tell this column is missing from the network. When **columnName** is defined, **name**, **description**, **dataType** and **defaultColumnName** will be ignored by Cytoscape Web.
 
        Based on the declaration in the `parameters` attribute, the node or edge table will be serialized to a JSON object in this format and used as the value of the `data` attribute in the request:
 
@@ -238,7 +239,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
        }
        ```
 
-   - **rootMenu** *(Optional)*: The name of the root menu item under which the app is registered. Default is under the App menu.
+   - **rootMenu** *(Optional)*: The name of the root menu item under which the app is registered. Default is under the App menu. User can use the dot notation to specify the submenu items. The top level root menu can only be one of these values: `Layout`, `Analysis`, `Tools` or `Apps`. Default value is `Apps`. For example, if the value is "My Wonderful App", Cytoscape Web will create a menu item "My Wonderful App" under `Apps` for this service. If the value is "Apps.CommunityDetection.HiDef", Cytoscape Web will create a MenuItem "CommunityDetection" under "Apps" if it doesn't exist, and then a sub menu item "HiDef" under "CommunityDetection" for this service. 
 
    **Response:** Data structure of **Parameter** stored under `parameters`:
 
