@@ -143,6 +143,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
            "description": string,
            "dataType": string,
            "allowMultipleSelection": boolean,
+           "defaultColumnName": string,
            "columnName": string
          }
          ```
