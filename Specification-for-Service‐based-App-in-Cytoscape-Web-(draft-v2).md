@@ -245,11 +245,10 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
    {
      "displayName": "Algorithm", // Key of the parameter, used as the label
      "description": "Choose to use Louvain or newer Leiden algorithm", // Tooltip or hint
-     "type": "value", // Other values: "dropDown", "radio", "checkBox", "nodeColumn", "edgeColumn"
+     "type": "text", // Other values: "dropDown", "radio", "checkBox", "nodeColumn", "edgeColumn"
      "valueList": ["louvain", "leiden"], // Applicable when type="dropDown"
      "defaultValue": "louvain", // Default or selected value
-     "validationType": "string|number|digits", // validates value field. If "string" expect a string and verify it matches validationRegex
-                                               // If "number"
+     "validationType": "string|number|digits", // Data type for text field or data type to filter node or edge columns                        
      "validationHelp": "Must be set to louvain or leiden",
      "validationRegex": "louvain|leiden", // Ignored for certain types
      "minValue": null, // Applies to numeric textBox
@@ -264,6 +263,20 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
          * ``string`` Allow ASCI characters. Can be limited by validationRegex
 
+         ```json
+         {
+           "displayName": "Configuration Model",
+           "description": "Configuration model which must be one of following:: RB, RBER, CPM, Suprise, Significance, Default",
+           "type": "text",
+           "valueList": null,
+           "defaultValue": "Default",
+           "validationType": "string",
+           "validationHelp": "Must be one of following: RB, RBER, CPM, Suprise, Significance, Default",
+           "validationRegex": "RB|RBER|CPM|Suprise|Significance|Default",
+           "minValue": null,
+           "maxValue": null
+         }
+         ```
 
 
 
