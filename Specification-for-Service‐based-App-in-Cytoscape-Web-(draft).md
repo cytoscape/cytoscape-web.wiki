@@ -106,58 +106,61 @@ A service may have any number of endpoints. To register with the Cytoscape Web, 
          ]
        }
     ```
-The Definition of the fields are:
-
-
- - **selectedData**: (Optional) Data type that the app processes as input of the service(Service apps only). This attribute describes how to assemble the **data** attribute in the request body when creating a task on the backend service. It should have this JSON structure:
-
-    ```
-      {
-        "type": string,
-        "scope": string,
-        "parameters": object
-      }
-    ``` 
-    Fields:
     
-    - **type**: Denoting the source of the data. valid values are:
-      - ``nodes`` The app uses the node table as input data.
-      - ``edges`` The app uses the edge table as input data.
-      - ``network`` The app processes the entire network (current network) as input data.
-    - **scope**: One of these values: 
-      - ``dynamic`` (default) If there selected elements use selected elements. Otherwise use all elements.
-      - ``selected`` Only send the selected elements to the service. If there is no selection, menu item for this app will be gried out.
-      -  ``all`` Always send all elements to the service.
+    The Definition of the fields are:
 
-    - **parameters**: Additional parameters for each source type. 
+      - **selectedData**: (Optional) Data type that the app processes as input of the service(Service apps only). This attribute describes how to assemble the **data** attribute in the request body when creating a task on the backend service. It should have this JSON structure:
 
-      For ``nodes`` and ``edges``, they are:
-        - **columns**: list of columns that need to be created. Each element in this list is an object like this:
+       ```
+       {
+         "type": string,
+         "scope": string,
+         "parameters": object
+       }
+       ```
+
+       Fields:
+
+        - **type**: Denoting the source of the data. valid values are:
+          - ``nodes`` The app uses the node table as input data.
+          - ``edges`` The app uses the edge table as input data.
+          - ``network`` The app processes the entire network (current network) as input data.
+        - **scope**: One of these values: 
+          - ``dynamic`` (default) If there selected elements use selected elements. Otherwise use all elements.
+          - ``selected`` Only send the selected elements to the service. If there is no selection, menu item for this app will be gried out.
+          -  ``all`` Always send all elements to the service.
+
+        - **parameters**: Additional parameters for each source type. 
+
+          For ``nodes`` and ``edges``, they are:
+          - **columns**: list of columns that need to be created. Each element in this list is an object like this:
+ 
            ```
-             {
+           {
                "name": string
                "description": string,
                "dataType": string, 
                "allowMultipleSelection": boolean
                "columnName": string 
-             }
+            }
            ```
-          Cytoscape Web will create a dropdown list of the possible columns for users to pick from. The meaning of each attribute is:
+
+           Cytoscape Web will create a dropdown list of the possible columns for users to pick from. The meaning of each attribute is:
              - **name**: the label text of the dropdown list. It will also be used as the column name in the generated data block.
              - **description**: A short description of the column. Will be used as the hint in the UI.
              - **dataType**: data type of the attribute. When it is defined, Cytoscape Web will use it to filter the dropdown list. If this field is omitted, the dropdown will contain all columns. 
              - **allowMultipleSelection**: default to **false**, which means only one column can be picked for each parameter. When set to **true**, all selected columns in the dropdown will be used to serialize the data. 
              - **columnName**: name of the column that should automatically included. No UI control will be generated for this column. It will be treated like a preselected value for **name** attribute. Value of this attribute can be a list if **allowMultipleSelection** is set to true.
 
-          Based on the declaration in the parameters attribute, node or edge table will be serialized to a json object in this format and used as the value of "data" attribute in the request:
+           Based on the declaration in the parameters attribute, node or edge table will be serialized to a json object in this format and used as the value of "data" attribute in the request:
   
-        ```
-         {
-           id: "nodes|edges",
-           columns: [{id: attribute_name, type: attribute_datatype}],
-           rows: {node_id: node_record }
-         }
-        ```
+           ```
+           {
+            id: "nodes|edges",
+            columns: [{id: attribute_name, type: attribute_datatype}],
+            rows: {node_id: node_record }
+           }
+           ```
      
       For network, they are
         - **model**: One of these values:
