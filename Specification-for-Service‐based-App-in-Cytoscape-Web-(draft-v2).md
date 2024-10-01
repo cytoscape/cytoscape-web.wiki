@@ -276,7 +276,12 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
            "maxValue": null
          }
          ```
+         
+         The client should pass parameters like so: 
 
+         ```json
+         "parameters" : { "<Parameter display Name>": <value>, }
+         ```
 
 
 2. **Service Status**: Indicates service running status.
