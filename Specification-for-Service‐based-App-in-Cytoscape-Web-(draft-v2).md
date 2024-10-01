@@ -16,7 +16,7 @@ When Cytoscape Web sends a task request to the backend service, the request body
 ```json
 {
   "data": object,
-  "parameters": object
+  "parameters": Object (Parameter)
 }
 ```
 
