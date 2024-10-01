@@ -126,10 +126,10 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
        - `edges`: The app uses the edge table as input data.
        - `network`: The app processes the entire network (current network) as input data.
 
-     - **scope**: One of these values:
+     - **scope**: One of these values and it only applies to the current network:
        - `dynamic` *(default)*: If there are selected elements, use selected elements. Otherwise, use all elements.
        - `selected`: Only send the selected elements to the service. If there is no selection, the menu item for this app will be grayed out.
-       - `all`: Always send all elements to the service.
+       - `all`: Always send all elements to the service. 
 
      - **parameters**: Additional parameters for each source type.
 
