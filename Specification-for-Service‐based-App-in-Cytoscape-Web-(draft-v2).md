@@ -248,13 +248,24 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
      "type": "value", // Other values: "dropDown", "radio", "checkBox", "nodeColumn", "edgeColumn"
      "valueList": ["louvain", "leiden"], // Applicable when type="dropDown"
      "defaultValue": "louvain", // Default or selected value
-     "validationType": "string", // Used for filtering "nodeColumn" or "edgeColumn"
+     "validationType": "string|number|digits", // validates value field. If "string" expect a string and verify it matches validationRegex
+                                               // If "number"
      "validationHelp": "Must be set to louvain or leiden",
      "validationRegex": "louvain|leiden", // Ignored for certain types
      "minValue": null, // Applies to numeric textBox
      "maxValue": null  // Applies to numeric textBox
    }
    ```
+    * **validationType**:
+ 
+        * ``number`` Allow only floating point numbers or numbers with decimals (24.5, 12, -1234.23433). Can be limited by maxValue and minValue
+
+         * ``digits`` Allow only digits that are wholenumbers ie (1,2,3,34,-1,-10). A (-) at the start is allowed to denote negative numbers. Can be limited by maxValue and minValue
+
+         * ``string`` Allow ASCI characters. Can be limited by validationRegex
+
+
+
 
 2. **Service Status**: Indicates service running status.
 
