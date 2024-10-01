@@ -282,6 +282,12 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
          ```json
          "parameters" : { "<Parameter display Name>": <value>, }
          ```
+ 
+         **Example:**
+
+         ```json
+         "parameters" : { "Configuration Model": "RBER", }
+         ```
 
 
 2. **Service Status**: Indicates service running status.
