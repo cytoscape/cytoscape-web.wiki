@@ -1,0 +1,332 @@
+
+September 30, 2024
+
+# Motivation
+
+This specification outlines the necessary interface for implementing and registering a service-based app within Cytoscape Web. It enables users to integrate new functions, such as new layout methods, into the Cytoscape ecosystem and activate these services in Cytoscape Web.
+
+# Design Overview
+
+Workflow diagram of a service-based app. Green bordered boxes are client-side functions in Cytoscape Web.
+
+![Cytoscape Web Application Overall Design](images/CyWebAppSpec.png)
+
+When Cytoscape Web sends a task request to the backend service, the request body should have this data structure:
+
+```json
+{
+  "algorithm": string,
+  "data": object,
+  "parameters": object
+}
+```
+
+**Fields**
+
+- **algorithm**: Name of the algorithm, based on the user's selection in the UI.
+- **data**: An object created using the instruction defined in the "selectedData" attribute in the app definition.
+- **parameters**: An object that stores the user input data from the UI. Its structure is derived from the service metadata declaration.
+
+The result of a request should have this data structure:
+
+```json
+{
+  "id": string,
+  "status": string,
+  "message": string,
+  "progress": number,
+  "result": object
+}
+```
+
+**Fields**
+
+- **id**: Task identifier.
+- **status**: The current status of the specified task. Its value should be one of these:
+  - `submitted`
+  - `processing`
+  - `complete`
+  - `failed`
+- **message**: Holds the error message when the task has failed.
+- **progress**: A floating number between 0 and 100 denoting the progress of the task in percentage.
+- **result**: Result of the request. Its format varies depending on the action attribute defined in the app definition.
+
+## Client Side
+
+On the client side, Cytoscape Web utilizes an **apps** attribute to determine the service-based apps to be loaded. Entries in this object are used to generate new menu items linked to registered services.
+
+The configuration object is located in:
+
+1. The configuration file of Cytoscape Web.
+2. The user's account profile.
+3. The workspace profile.
+
+Configurations lower in this list override those higher up.
+
+The value of **apps** is a list of **AppDefinition** objects. Each `AppDefinition` object has the following structure:
+
+```json
+{
+  "url": string
+}
+```
+
+**Definition of the Fields:**
+
+- **url**: The app's URL (service location or path to the client app bundle). For example: `"https://cd.ndexbio.org/cd/communitydetection/v1"`
+
+**Reference Interface:**  
+[AppDefinition.ts](https://github.com/cytoscape/cytoscape-web/blob/app-menu/src/components/ToolBar/AppMenu/AppDefinition.ts)
+
+## Service Side
+
+A service may have any number of endpoints. To register with Cytoscape Web, it must implement the endpoints outlined in this spec. Each endpoint must include the specified data field in its response, with additional attributes permissible but ignored by Cytoscape Web.
+
+1. **Metadata**: Provides service name, description, parameters, and validation methods.
+
+   |          |                                                         |
+   |----------|---------------------------------------------------------|
+   | **Method**      | GET                                                     |
+   | **Path**        | `/`                                                     |
+   | **Return Code** | Success: 200 (OK)  
+                      Error: 400 (Bad Request) or 500 (Internal Server Error)  |
+
+   **Response Data Structure:**
+
+   ```json
+   {
+     "selectedData": Object (SelectionMethod),
+     "action": string,
+     "rootMenu": string,
+     "name": string,
+     "description": string,
+     "version": string,
+     "parameters": [
+       Object (Parameter)
+     ]
+   }
+   ```
+
+   **Definition of the Fields:**
+
+   - **selectedData** *(Optional)*: Data type that the app processes as input of the service (Service apps only). This attribute describes how to assemble the `data` attribute in the request body when creating a task on the backend service. It should have this JSON structure:
+
+     ```json
+     {
+       "type": string,
+       "scope": string,
+       "parameters": object
+     }
+     ```
+
+     **Fields:**
+
+     - **type**: Denoting the source of the data. Valid values are:
+       - `nodes`: The app uses the node table as input data.
+       - `edges`: The app uses the edge table as input data.
+       - `network`: The app processes the entire network (current network) as input data.
+
+     - **scope**: One of these values:
+       - `dynamic` *(default)*: If there are selected elements, use selected elements. Otherwise, use all elements.
+       - `selected`: Only send the selected elements to the service. If there is no selection, the menu item for this app will be grayed out.
+       - `all`: Always send all elements to the service.
+
+     - **parameters**: Additional parameters for each source type.
+
+       For `nodes` and `edges`, they are:
+
+       - **columns**: List of columns that need to be created. Each element in this list is an object like this:
+
+         ```json
+         {
+           "name": string,
+           "description": string,
+           "dataType": string,
+           "allowMultipleSelection": boolean,
+           "columnName": string
+         }
+         ```
+
+         **Attributes:**
+
+         - **name**: The label text of the dropdown list. It will also be used as the column name in the generated data block.
+         - **description**: A short description of the column. Used as a hint in the UI.
+         - **dataType**: Data type of the attribute. When defined, Cytoscape Web uses it to filter the dropdown list. If omitted, the dropdown will contain all columns.
+         - **allowMultipleSelection**: Defaults to `false`, meaning only one column can be picked for each parameter. When set to `true`, all selected columns in the dropdown will be used to serialize the data.
+         - **columnName**: Name of the column that should be automatically included. No UI control will be generated for this column. Treated like a preselected value for **name** attribute. The value can be a list if **allowMultipleSelection** is `true`.
+
+       Based on the declaration in the `parameters` attribute, the node or edge table will be serialized to a JSON object in this format and used as the value of the `data` attribute in the request:
+
+       ```json
+       {
+         "id": "nodes|edges",
+         "columns": [{ "id": attribute_name, "type": attribute_datatype }],
+         "rows": { "node_id": node_record }
+       }
+       ```
+
+       For `network`, they are:
+
+       - **model**: One of these values:
+         - `network`: Full CX2 network.
+         - `graph`: Graph in CX2 format (IDs only).
+
+       - **format**: One of these values:
+         - `cx2`
+         - `edge list`: The format of the edge list. Each element is a tab-delimited string in the format:
+
+           ```
+           source_id    target_id    edge_id    interaction
+           ```
+
+   - **action** *(Optional)*: The action that the app reacts to the return values (Service apps only). Supported values are:
+
+     - `AddNetworks`: Add the given networks to the current workspace. The `result` attribute in the response body from the server-side task should be a list of CX2 networks.
+     - `UpdateNetwork`: Update the current network in the workspace. The `result` attribute should be a single CX2 network.
+     - `AddTables`: Add new tables to the workspace. The `result` attribute should be a JSON object:
+
+       ```json
+       {
+         "id": string, // Table name, e.g., "enrichment"
+         "columns": [{ "id": attribute_name, "type": attribute_datatype }],
+         "rows": { "node_id": node_record }
+       }
+       ```
+
+     - `UpdateTables`: Update existing tables in the workspace. The `result` attribute should be a list of JSON objects:
+
+       ```json
+       [
+         {
+           "id": string, // Table name, e.g., "nodes", "edges", "enrichment"
+           "columns": [{ "id": attribute_name, "type": attribute_datatype }],
+           "rows": { "row_id": table_record } // `row_id` should be `node_id` for node table and `edge_id` for edge table
+         }
+       ]
+       ```
+
+     - `UpdateLayouts`: Update the layouts of the networks in the workspace. The `result` attribute should be a JSON list:
+
+       ```json
+       [
+         {
+           "id": number,
+           "x": number,
+           "y": number,
+           "z": number // Optional
+         }
+       ]
+       ```
+
+     - `UpdateSelection`: Update the selection states of nodes and edges. The `result` attribute should be a JSON object:
+
+       ```json
+       {
+         "nodes": [number], // Node IDs
+         "edges": [number]  // Edge IDs
+       }
+       ```
+
+   - **rootMenu** *(Optional)*: The name of the root menu item under which the app is registered. Default is under the App menu.
+
+   **Response:** Data structure of **Parameter** stored under `parameters`:
+
+   ```json
+   {
+     "displayName": "Algorithm", // Key of the parameter, used as the label
+     "description": "Choose to use Louvain or newer Leiden algorithm", // Tooltip or hint
+     "type": "value", // Other values: "dropDown", "radio", "checkBox", "nodeColumn", "edgeColumn"
+     "valueList": ["louvain", "leiden"], // Applicable when type="dropDown"
+     "defaultValue": "louvain", // Default or selected value
+     "validationType": "string", // Used for filtering "nodeColumn" or "edgeColumn"
+     "validationHelp": "Must be set to louvain or leiden",
+     "validationRegex": "louvain|leiden", // Ignored for certain types
+     "minValue": null, // Applies to numeric textBox
+     "maxValue": null  // Applies to numeric textBox
+   }
+   ```
+
+2. **Service Status**: Indicates service running status.
+
+   |          |                                                         |
+   |----------|---------------------------------------------------------|
+   | **Method**      | GET                                                     |
+   | **Path**        | `/status`                                               |
+   | **Return Code** | Success: 200 (OK)  
+                      Error: 503 (Service Unavailable) or 500 (Internal Server Error) |
+
+   **Response:**
+
+   ```json
+   {
+     "status": "ok",
+     "version": "1.0.0",
+     "numberOfRunningTasks": 6
+   }
+   ```
+
+3. **Task Submission**: For client request submission.
+
+   |                  |                                                 |
+   |------------------|-------------------------------------------------|
+   | **Method**       | POST                                            |
+   | **Path**         | `/`                                             |
+   | **Request Header** | `Content-Type: application/json`               |
+   | **Return Code**  | Success: 202 (Accepted)  
+                       Error: 400 (Bad Request) or 500 (Internal Server Error) |
+
+   **Request Body:**
+
+   ```json
+   {
+     "algorithm": "louvain", // Name of the algorithm
+     "parameters": { "param1": "value1", "param2": "value2" }, // Additional parameters
+     "data": "cx2" // Data object constructed according to the selectedData attribute
+   }
+   ```
+
+   **Response:**
+
+   ```json
+   {
+     "id": "261fb9b7-75af-4f1a-9caa-e57a4b5fc349"
+   }
+   ```
+
+4. **Task Status**: Returns status of a specific task.
+
+   |          |                                                 |
+   |----------|-------------------------------------------------|
+   | **Method**       | GET                                            |
+   | **Path**         | `/<taskID>/status`                             |
+   | **Return Code**  | Success: 200 (OK)  
+                       Error: 404 (Not Found) or 500 (Internal Server Error) |
+
+   **Response:** Should include a `progress` attribute in the status object.
+
+5. **Task Result**: Provides status and result of a specific task.
+
+   |          |                                                 |
+   |----------|-------------------------------------------------|
+   | **Method**       | GET                                            |
+   | **Path**         | `/<taskID>`                                    |
+   | **Return Code**  | Success: 200 (OK)  
+                       Error: 404 (Not Found) or 500 (Internal Server Error) |
+
+   **Response:** Depends on the task's action and result.
+
+6. **Task Deletion**: Deletes the specified task.
+
+   |          |                                                 |
+   |----------|-------------------------------------------------|
+   | **Method**       | DELETE                                         |
+   | **Path**         | `/<taskID>`                                    |
+   | **Return Code**  | Success: 204 (No Content)  
+                       Error: 404 (Not Found) or 500 (Internal Server Error) |
+
+---
+
+**Prototype service up at:** [http://cd.ndexbio.org/cd/](http://cd.ndexbio.org/cd/)
+
+---
+
