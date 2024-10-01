@@ -51,7 +51,7 @@ The result of a request should have this data structure:
 
 ## Client Side
 
-On the client side, Cytoscape Web utilizes an **apps** attribute to determine the apps to be loaded.For service-based apps, entries in this object are used to generate new menu items linked to registered services.
+On the client side, Cytoscape Web utilizes an **apps** attribute to determine the service based apps to be loaded. Entries in this object are used to generate new menu items linked to registered services.
 
 The configuration object is located in: 
 
@@ -65,20 +65,50 @@ The value of **apps** is a list of **AppDefinition** objects, each AppDefinition
 
 ```
   {
-    "type": string,
-    "url": string,
-    "selectedData": Object (SelectionMethod)
-    "action": string,
-    "rootMenu": string
+    "url": string
   }
 ```
 
 The Definition of the fields are:
 
- - **type**: The app's type (remote service-based or client app). Its value can be one of these strings
-     - `service`
-     - `client`
  - **url**: The app's URL (Service location or path to the client app bundle). For example: `"https://cd.ndexbio.org/cd/communitydetection/v1"`
+
+
+**Reference interface**: 
+https://github.com/cytoscape/cytoscape-web/blob/app-menu/src/components/ToolBar/AppMenu/AppDefinition.ts
+
+
+## Service Side
+
+A service may have any number of endpoints. To register with the Cytoscape Web, it must implement the endpoints outlined in this spec. Each endpoint must include the specified data field in its response, with additional attributes permissible but ignored by Cytoscape Web. 
+
+1. **Metadata**. Provides service name, description, parameters and validation methods.
+
+   | &nbsp; | &nbsp; |
+   |--------|--------|
+   | Method | GET |    
+   | Path | `/` |
+   | Return code |  Success: 200 (OK) <br> Error: 400(Bad Request) or 500 (Internal server Error)  |
+
+    Response Data structure: <br>
+
+    ```
+       NOTE: Work in progress
+       {
+         "selectedData": Object (SelectionMethod)
+         "action": string,
+         "rootMenu": string
+         "name": string,
+         "description": string,
+         "version": string,
+         "parameters": [
+            Object (Parameter)
+         ]
+       }
+    ```
+The Definition of the fields are:
+
+
  - **selectedData**: (Optional) Data type that the app processes as input of the service(Service apps only). This attribute describes how to assemble the **data** attribute in the request body when creating a task on the backend service. It should have this JSON structure:
 
     ```
@@ -181,41 +211,11 @@ JSON object with this structure:
       }
      ```
  - ``rootMenu``: (Optional) The name of the root menu item to which the app is registered under. Default is under the App menu.
-
-
-**Reference interface**: 
-https://github.com/cytoscape/cytoscape-web/blob/app-menu/src/components/ToolBar/AppMenu/AppDefinition.ts
-
-
-## Service Side
-
-A service may have any number of endpoints. To register with the Cytoscape Web, it must implement the endpoints outlined in this spec. Each endpoint must include the specified data field in its response, with additional attributes permissible but ignored by Cytoscape Web. 
-
-1. **Metadata**. Provides service name, description, parameters and validation methods.
-
-   | &nbsp; | &nbsp; |
-   |--------|--------|
-   | Method | GET |    
-   | Path | `/` |
-   | Return code |  Success: 200 (OK) <br> Error: 400(Bad Request) or 500 (Internal server Error)  |
-
-    Response Data structure: <br>
-
-    ```
-       NOTE: Work in progress
-       {
-         "selectedData": Object (SelectionMethod)
-         "action": string,
-         "rootMenu": string
-         "name": string,
-         "description": string,
-         "version": string,
-         "parameters": [
-            Object (Parameter)
-         ]
-       }
-    ```
   
+
+
+
+
     Response: Data structure of **Parameter** that is stored under ``parameters`` in a list above: <br>
  
     ``` 
