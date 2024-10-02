@@ -188,7 +188,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
    - **cyWebAction**: The action that the app reacts to the return values (Service apps only). Supported values are:
 
      - `addNetworks`: Add the given networks to the current workspace. The `result` attribute in the response body from the server-side task should be a list of CX2 networks.
-     - `UpdateNetwork`: Update the current network in the workspace. The `result` attribute should be a single CX2 network.
+     - `updateNetwork`: Update the current network in the workspace. The `result` attribute should be a single CX2 network.
 
      - `addTables`: **TO BE ADDED IN FUTURE** Add new tables to the workspace. The `result` attribute should be a JSON object:
 
