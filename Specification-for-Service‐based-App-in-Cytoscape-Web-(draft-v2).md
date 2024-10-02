@@ -394,7 +394,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
    **Response:** Depends on the task's action and result.
 
-6. **Task Deletion**: Deletes the specified task.
+6. **Task Deletion**: Deletes the specified task. If a task is still running when a delete request is received, the server should stop the task and delete it.
 
    |          |                                                 |
    |----------|-------------------------------------------------|
