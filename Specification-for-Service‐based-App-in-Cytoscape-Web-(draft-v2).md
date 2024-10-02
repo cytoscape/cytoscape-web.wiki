@@ -93,9 +93,9 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
    ```json
    {
-     "selectedData": Object (SelectionMethod),
-     "action": string,
-     "rootMenu": Object (RootMenu),
+     "serviceInputDefinition": Object (SelectionMethod),
+     "cyWebAction": string,
+     "cyWebMenuItem": Object (RootMenu),
      "name": string,
      "description": string,
      "version": string,
@@ -107,13 +107,14 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
    **Definition of the Fields:**
 
-   - **selectedData** *(Optional)*: Data type that the app processes as input of the service (Service apps only). This attribute describes how to assemble the `data` attribute in the request body when creating a task on the backend service. It should have this JSON structure:
+   - **serviceInputDefinition**: Defines the input of the service (Service apps only). This attribute describes how to assemble the `data` attribute in the request body when creating a task on the backend service. It should have this JSON structure:
 
      ```json
      {
        "type": string,
        "scope": string,
-       "parameters": object
+       "inputColumns": object,
+       "inputNetwork": object
      }
      ```
 
@@ -129,11 +130,8 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
        - `selected`: Only send the selected elements to the service. If there is no selection, the menu item for this app will be grayed out.
        - `all`: Always send all elements to the service. 
 
-     - **parameters**: Additional parameters for each source type.
 
-       For `nodes` and `edges`, they are:
-
-       - **columns**: List of columns that need to be created. Each element in this list is an object like this:
+     - **inputColumns**: List of columns that need to be created. For `nodes` and `edges` only. Each element in this list is an object like this:
 
          ```json
          {
@@ -173,7 +171,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
       }
       ```
 
-       For `network`, they are:
+     -- **inputNetwork**: For `network` type only. It has these attributes in it:
 
        - **model**: One of these values:
          - `network`: Full CX2 network.
@@ -187,7 +185,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
            source_id    target_id    edge_id    interaction
            ```
 
-   - **action** *(Optional)*: The action that the app reacts to the return values (Service apps only). Supported values are:
+   - **cyWebAction**: The action that the app reacts to the return values (Service apps only). Supported values are:
 
      - `addNetworks`: Add the given networks to the current workspace. The `result` attribute in the response body from the server-side task should be a list of CX2 networks.
      - `UpdateNetwork`: Update the current network in the workspace. The `result` attribute should be a single CX2 network.
@@ -252,7 +250,25 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
        }
        ```
 
-   - **rootMenu**: Defines how to create the menu item for this service.  Default is under the App menu. User can use the dot notation to specify the submenu items. The top level root menu can only be one of these values: `Layout`, `Analysis`, `Tools` or `Apps`. Default value is `Apps`. For example, if the value is "My Wonderful App", Cytoscape Web will create a menu item "My Wonderful App" under `Apps` for this service. If the value is "Apps.CommunityDetection.HiDef", Cytoscape Web will create a MenuItem "CommunityDetection" under "Apps" if it doesn't exist, and then a sub menu item "HiDef" under "CommunityDetection" for this service. 
+   - **cyWebMenuItem**: An object that specifies how to create the menu item for this service. It has these attributes:
+
+      - **root** Defines what root menu this service is under. Supported values are `Layout` | `Analysis` | `Tools` | `Apps`. When this value is missing, the menu item will be added under the `Apps` menu.
+      - **path** A list of object that specifies the hierarchy of submenu and menu item for this service. Each object in the list has these attributes:
+         - **name**: Display name of the submenu or menu item. 
+         - **gravity**: The relative position of the menu item. Lower number put it higher in the menu.
+
+      Example:
+      ```json
+       "cyWebMenuItem": {
+           "root": "Apps",
+            "path": [
+                     {"name":"Example",
+                      "gravity":0}, 
+                     {"name":"Service",
+                      "gravity": 1}]
+        }
+       ``` 
+       This definition will put add a submenu "Example" under "Apps" menu if it doesn't exist, and then a menu item "Service" under "Example" submenu.         
 
    **Response:** Data structure of **Parameter** stored under `parameters`:
 
