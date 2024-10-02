@@ -153,33 +153,33 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
          - **defaultColumnName**: (Optional) The default selection in the column name dropdown. If the column specified in field doesn't exist in node or edge table, no selection will be make. 
          - **columnName**: Name of the column that should be automatically included. No UI control will be generated for this column. Treated like a preselected value for **name** attribute. The value can be a list if **allowMultipleSelection** is `true`. If this column doesn't exist in the network, when a use run the app, Cytoscape Web will give an error tell this column is missing from the network. When **columnName** is defined, **name**, **description**, **dataType** and **defaultColumnName** will be ignored by Cytoscape Web.
 
-       Based on the declaration in the `parameters` attribute, the node or edge table will be serialized to a JSON object in this format and used as the value of the `data` attribute in the request:
+         Based on the declaration in the `inputColumns` attribute, the node or edge table will be serialized to a JSON object in this format and used as the value of the `data` attribute in the request:
 
-       ```json
-       {
-         "columns": [{ "id": attribute_name, "type": attribute_datatype }],
-         "rows": { "node_id": node_record }
-       }
-       ```
-      Example columns and node_record
-      ```json
-      {
-        "columns": [{"id": "col1", "type": "integer" }],
-        "rows": {
-            "1": { "col1": 10}
-        }
-      }
-      ```
+         ```json
+           {
+             "columns": [{ "id": attribute_name, "type": attribute_datatype }],
+             "rows": { "node_id": node_record }
+           }
+         ```
+         Example columns and node_record
+          ```json
+           {
+             "columns": [{"id": "col1", "type": "integer" }],
+             "rows": {
+                       "1": { "col1": 10}
+                     }
+           }
+          ```
 
-     -- **inputNetwork**: For `network` type only. It has these attributes in it:
+       -- **inputNetwork**: For `network` type only. It has these attributes in it:
 
-       - **model**: One of these values:
-         - `network`: Full CX2 network.
-         - `graph`: Graph in CX2 format (IDs only).
+         - **model**: One of these values:
+           - `network`: Full CX2 network.
+           - `graph`: Graph in CX2 format (IDs only).
 
-       - **format**: One of these values:
-         - `cx2`
-         - `edge list`: The format of the edge list. Each element is a tab-delimited string in the format:
+         - **format**: One of these values:
+           - `cx2`
+           - `edge list`: The format of the edge list. Each element is a tab-delimited string in the format:
 
            ```
            source_id    target_id    edge_id    interaction
