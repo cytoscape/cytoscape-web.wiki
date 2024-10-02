@@ -179,7 +179,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
        - **format**: One of these values:
            - `cx2`
-           - `edge list`: The format of the edge list. Each element is a tab-delimited string in the format:
+           - `edgelist`: The format of the edge list. Each element is a tab-delimited string in the format:
 
            ```
            source_id    target_id    edge_id    interaction
