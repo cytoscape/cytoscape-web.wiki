@@ -189,10 +189,10 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
    - **action** *(Optional)*: The action that the app reacts to the return values (Service apps only). Supported values are:
 
-     - `AddNetworks`: Add the given networks to the current workspace. The `result` attribute in the response body from the server-side task should be a list of CX2 networks.
+     - `addNetworks`: Add the given networks to the current workspace. The `result` attribute in the response body from the server-side task should be a list of CX2 networks.
      - `UpdateNetwork`: Update the current network in the workspace. The `result` attribute should be a single CX2 network.
 
-     - `AddTables`: **TO BE ADDED IN FUTURE** Add new tables to the workspace. The `result` attribute should be a JSON object:
+     - `addTables`: **TO BE ADDED IN FUTURE** Add new tables to the workspace. The `result` attribute should be a JSON object:
 
        ```json
        {
@@ -202,7 +202,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
        }
        ```
 
-     - `UpdateTables`: Update existing tables in the workspace. The `result` attribute should be a list of JSON objects:
+     - `updateTables`: Update existing tables in the workspace. The `result` attribute should be a list of JSON objects:
 
        ```json
        [
@@ -214,7 +214,23 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
        ]
        ```
 
-     - `UpdateLayouts`: Update the layouts of the networks in the workspace. The `result` attribute should be a JSON list:
+       Example:
+
+       ```json
+        {
+          "id": "nodes",
+          "columns": [{"id": "count", "type": "integer", "notes": "string" }],
+           "rows": {
+                     "1": { "count": 10, "notes": "lowerest"}
+                     "2": { "count": 24} 
+                     }
+        }
+       ```
+      
+       When Cytoscape Web receive this result, it will add or update attribute **count** and **notes** on nodes 1 and 2 with values specified in "rows". 1 and 2 are the cxid of the node.
+
+
+     - `updateLayouts`: Update the layouts of the networks in the workspace. The `result` attribute should be a JSON list:
 
        ```json
        [
@@ -227,7 +243,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
        ]
        ```
 
-     - `UpdateSelection`: Update the selection states of nodes and edges. The `result` attribute should be a JSON object:
+     - `updateSelection`: Update the selection states of nodes and edges. The `result` attribute should be a JSON object:
 
        ```json
        {
@@ -247,7 +263,9 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
      "type": "text", // Other values: "dropDown", "radio", "checkBox", "nodeColumn", "edgeColumn"
      "valueList": ["louvain", "leiden"], // Applicable when type="dropDown"
      "defaultValue": "louvain", // Default or selected value
-     "validationType": "string|number|digits", // Data type for text field or data type to filter node or edge columns                        
+     "validationType": "string|number|digits", // Data type is only used for text field or data type. It is ignored for other input types.
+     "columnTypeFilter": "number|list|<cx2 type>", //Only for node or edge column type.
+                                     //Can be one of the cx2 supported datatype, number(for long or integer) or list(for any list type)                       
      "validationHelp": "Must be set to louvain or leiden",
      "validationRegex": "louvain|leiden", // Ignored for certain types
      "minValue": null, // Applies to numeric textBox
