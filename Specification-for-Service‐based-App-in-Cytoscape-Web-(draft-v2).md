@@ -95,7 +95,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
    {
      "selectedData": Object (SelectionMethod),
      "action": string,
-     "rootMenu": string,
+     "rootMenu": Object (RootMenu),
      "name": string,
      "description": string,
      "version": string,
