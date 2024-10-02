@@ -171,13 +171,13 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
            }
           ```
 
-       - **inputNetwork**: For `network` type only. It has these attributes in it:
+     - **inputNetwork**: For `network` type only. It has these attributes in it:
 
-         - **model**: One of these values:
+       - **model**: One of these values:
            - `network`: Full CX2 network.
            - `graph`: Graph in CX2 format (IDs only).
 
-         - **format**: One of these values:
+       - **format**: One of these values:
            - `cx2`
            - `edge list`: The format of the edge list. Each element is a tab-delimited string in the format:
 
