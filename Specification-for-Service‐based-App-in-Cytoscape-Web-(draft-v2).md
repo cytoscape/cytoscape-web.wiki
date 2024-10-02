@@ -71,7 +71,7 @@ The value of **apps** is a list of **AppDefinition** objects. Each `AppDefinitio
 
 **Definition of the Fields:**
 
-- **url**: The app's URL (service location or path to the client app bundle). For example: `"https://cd.ndexbio.org/cd/communitydetection/v1"`
+- **url**: The app's URL (service location or path to the client app bundle). For example: `"https://cd.ndexbio.org/cy/louvain"` with a swagger page showing usage at https://cd.ndexbio.org/cy/
 
 **Reference Interface:**  
 [AppDefinition.ts](https://github.com/cytoscape/cytoscape-web/blob/app-menu/src/components/ToolBar/AppMenu/AppDefinition.ts)
@@ -405,7 +405,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
 ---
 
-**Prototype service up at:** [http://cd.ndexbio.org/cd/](http://cd.ndexbio.org/cd/)
+**Prototype service up at:** [http://cd.ndexbio.org/cy/](http://cd.ndexbio.org/cy/) 
 
 ---
 
