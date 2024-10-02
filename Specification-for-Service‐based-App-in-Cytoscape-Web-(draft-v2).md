@@ -9,7 +9,7 @@ This specification outlines the necessary interface for implementing and registe
 
 Workflow diagram of a service-based app. Green bordered boxes are client-side functions in Cytoscape Web.
 
-![Cytoscape Web Application Overall Design](images/CyWebAppSpec.png)
+![Cytoscape Web Application Overall Design](images/cyWebServiceAppSpec2.png)
 
 When Cytoscape Web sends a task request to the backend service, the request body should have this data structure:
 
