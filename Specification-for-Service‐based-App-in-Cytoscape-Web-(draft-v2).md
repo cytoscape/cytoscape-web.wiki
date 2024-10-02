@@ -11,6 +11,8 @@ Workflow diagram of a service-based app. Green bordered boxes are client-side fu
 
 ![Cytoscape Web Application Overall Design](images/cyWebServiceAppSpec2.png)
 
+[Download the PowerPoint file](images/CyWebAppSpec.pptx)
+
 When Cytoscape Web sends a task request to the backend service, the request body should have this data structure:
 
 ```json
