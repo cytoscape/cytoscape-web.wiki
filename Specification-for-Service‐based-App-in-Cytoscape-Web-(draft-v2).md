@@ -282,7 +282,8 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
          ```json
          "parameters" : { "<Parameter display Name>": <value>, }
          ```
- 
+         **NOTE:** For flag only parameters such as ``checkBox`` just set value of parameter to empty string ``""``
+
          **Example:**
 
          ```json
