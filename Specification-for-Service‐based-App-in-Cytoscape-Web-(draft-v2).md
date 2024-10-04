@@ -360,7 +360,6 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
    ```json
    {
-     "algorithm": "louvain", // Name of the algorithm
      "parameters": { "param1": "value1", "param2": "value2" }, // Additional parameters
      "data": "cx2" // Data object constructed according to the selectedData attribute
    }
