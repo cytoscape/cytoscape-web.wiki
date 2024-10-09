@@ -100,6 +100,8 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
      "cyWebMenuItem": Object (RootMenu),
      "name": string,
      "description": string,
+     "author": string,
+     "citation": string,
      "version": string,
      "parameters": [
        Object (Parameter)
