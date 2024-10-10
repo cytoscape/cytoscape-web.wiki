@@ -225,7 +225,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
        [
          {
            "id": string, // Table name, e.g., "nodes", "edges", "enrichment"
-           "columns": [{ "id": attribute_name, "type": attribute_datatype }],
+           "columns": [{ "id": attribute_name, "type": attribute_datatype, "default": optional_default_value }],
            "rows": { "row_id": table_record } // `row_id` should be `node_id` for node table and `edge_id` for edge table
          }
        ]
