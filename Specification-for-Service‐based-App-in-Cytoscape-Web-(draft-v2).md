@@ -189,6 +189,14 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
            source_id    target_id    edge_id    interaction
            ```
 
+       Example:
+       ```json
+        "inputNetwork" : {
+          "model" : "network",
+          "format" : "cx2"
+        }
+       ```
+
    - **cyWebAction**: The action that the app reacts to the return values (Service apps only). Supported values are:
 
      - <a name="addNetworks"></a>`addNetworks`: Add the given networks to the current workspace. The `result` attribute in the response body from the server-side task should be a list of CX2 networks.
@@ -197,7 +205,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
        [ CX2Network object1, CX2Network object2 ]
        ```
 
-       **Example:**
+       Example:
 
        ```json
        [[{"CXVersion": "2.0", "hasFragments": false}, {"metaData": [{"elementCount": 1, "name": "attributeDeclarations"}, 
@@ -337,7 +345,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
          ```
          **NOTE:** For flag only parameters such as ``checkBox`` just set value of parameter to empty string ``""``
 
-         **Example:**
+         Example:
 
          ```json
          "parameters" : { "Configuration Model": "RBER", }
