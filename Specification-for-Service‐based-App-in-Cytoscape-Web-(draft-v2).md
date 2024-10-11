@@ -71,7 +71,7 @@ The value of **apps** is a list of **AppDefinition** objects. Each `AppDefinitio
 }
 ```
 
-**Definition of the Fields:**
+**Fields:**
 
 - **url**: The app's URL (service location or path to the client app bundle). For example: `"https://cd.ndexbio.org/cy/updatetablesexample"` with a swagger page showing usage at https://cd.ndexbio.org/cy/
 
@@ -109,7 +109,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
    }
    ```
 
-   **Definition of the Fields:**
+   **Fields:**
 
    - **serviceInputDefinition**: Defines the input of the service (Service apps only). This attribute describes how to assemble the `data` attribute in the request body when creating a task on the backend service. It should have this JSON structure:
 
@@ -148,7 +148,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
          }
          ```
 
-         **Attributes:**
+         **Fields:**
 
          - **name**: The label text of the dropdown list. It will also be used as the column name in the generated data block.
          - **description**: A short description of the column. Used as a hint in the UI.
@@ -175,7 +175,16 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
            }
           ```
 
-     - **inputNetwork**: For `network` type only. It has these attributes in it:
+     - **inputNetwork**: For `network` type only.
+
+       ```json
+        "inputNetwork" : {
+          "model" : string,
+          "format" : string
+        }
+       ```
+
+       **Fields:**
 
        - **model**: One of these values:
            - `network`: Full CX2 network.
@@ -188,14 +197,6 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
            ```
            source_id    target_id    edge_id    interaction
            ```
-
-       Example:
-       ```json
-        "inputNetwork" : {
-          "model" : "network",
-          "format" : "cx2"
-        }
-       ```
 
    - **cyWebAction**: The action that the app reacts to the return values (Service apps only). Supported values are:
 
@@ -279,23 +280,27 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
    - **cyWebMenuItem**: An object that specifies how to create the menu item for this service. It has these attributes:
 
-      - **root** Defines what root menu this service is under. Supported values are `Layout` | `Analysis` | `Tools` | `Apps`. When this value is missing, the menu item will be added under the `Apps` menu.
-      - **path** A list of object that specifies the hierarchy of submenu and menu item for this service. Each object in the list has these attributes:
-         - **name**: Display name of the submenu or menu item. 
-         - **gravity**: The relative position of the menu item. Lower number put it higher in the menu.
-
-      Example:
-      ```json
+     ```json
        "cyWebMenuItem": {
-           "root": "Apps",
-            "path": [
-                     {"name":"Example",
-                      "gravity":0}, 
-                     {"name":"Service",
-                      "gravity": 1}]
+           "root": string,
+            "path": [ { Object (MenuItemPath) } ]
         }
        ``` 
-       This definition will put add a submenu "Example" under "Apps" menu if it doesn't exist, and then a menu item "Service" under "Example" submenu.         
+       The above example will put add a submenu "Example" under "Apps" menu if it doesn't exist, and then a menu item "Service" under "Example" submenu. 
+
+     **Fields**
+
+      - **root** Defines what root menu this service is under. Supported values are `Layout` | `Analysis` | `Tools` | `Apps`. When this value is missing, the menu item will be added under the `Apps` menu.
+      - **path** A list of **MenuItemPaths** that specifies the hierarchy of submenu and menu item for this service. Each object in the list has these attributes:
+        
+        ```json
+        { 
+          "name": string,
+          "gravity": int
+        }
+        ```
+         - **name**: Display name of the submenu or menu item. 
+         - **gravity**: The relative position of the menu item. Lower number means higher in the menu.
 
    **Response:** Data structure of **Parameter** stored under `parameters`:
 
