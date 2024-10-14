@@ -323,6 +323,13 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
       **Fields**
 
+      * **displayName**:
+      * **description**:
+      * **type**:
+      * **valueList**:
+      * **defaultValue**:
+
+    
       * **validationType**:
  
          * ``number`` Allow only floating point numbers or numbers with decimals (24.5, 12, -1234.23433). Can be limited by maxValue and minValue
@@ -339,25 +346,19 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
            "valueList": null,
            "defaultValue": "Default",
            "validationType": "string",
+           "columnTypeFilter": null,
            "validationHelp": "Must be one of following: RB, RBER, CPM, Suprise, Significance, Default",
            "validationRegex": "RB|RBER|CPM|Suprise|Significance|Default",
            "minValue": null,
            "maxValue": null
          }
          ```
-         
-         The client should pass parameters like so: 
 
-         ```json
-         "parameters" : { "<Parameter display Name>": <value>, }
-         ```
-         **NOTE:** For flag only parameters such as ``checkBox`` just set value of parameter to empty string ``""``
-
-         Example:
-
-         ```json
-         "parameters" : { "Configuration Model": "RBER", }
-         ```
+      * **columnTypeFilter**:
+      * **validationHelp**:
+      * **validationRegex**:
+      * **minValue**:
+      * **maxValue**:
 
 
 2. **Service Status**: Indicates service running status.
@@ -393,9 +394,17 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
    ```json
    {
-     "parameters": { "param1": "value1", "param2": "value2" }, // Additional parameters
+     "parameters": { "<Parameter display Name>": "value1", "param2": "value2" }, // Additional parameters
      "data": "cx2" // Data object constructed according to the selectedData attribute
    }
+   ```
+
+   **NOTE:** For flag only parameters such as ``checkBox`` just set value of parameter to empty string ``""``
+
+   Example:
+
+   ```json
+     "parameters" : { "Configuration Model": "RBER", }
    ```
 
    **Response:**
