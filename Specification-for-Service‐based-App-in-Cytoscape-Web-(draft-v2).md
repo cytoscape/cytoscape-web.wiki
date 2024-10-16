@@ -175,28 +175,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
            }
           ```
 
-     - **inputNetwork**: For `network` type only.
-
-       ```json
-        "inputNetwork" : {
-          "model" : string,
-          "format" : string
-        }
-       ```
-
-       **Fields:**
-
-       - **model**: One of these values:
-           - `network`: Full CX2 network.
-           - `graph`: Graph in CX2 format (IDs only).
-
-       - **format**: One of these values:
-           - `cx2`
-           - `edgelist`: The format of the edge list. Each element is a tab-delimited string in the format:
-
-           ```
-           source_id    target_id    edge_id    interaction
-           ```
+     - [inputNetwork](Service-Based-App-Attribute-inputNetwork)
 
    - **cyWebAction**: The action that the app reacts to the return values (Service apps only). Supported values are:
 
