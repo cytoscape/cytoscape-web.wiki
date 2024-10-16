@@ -1,4 +1,7 @@
 Format of response for [addNetworks cyWebAction](cyWebAction#addNetworks)
+
+The result should be a list of CX2 networks. 
+
 ```json
 [
   {
