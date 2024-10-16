@@ -1,6 +1,6 @@
 Denotes what the caller of the service should do with the resulting data. Since multiple actions are supported the results should be encapsulated in a list.
 
- - <a name="addNetworks"></a>`addNetworks`: Add the given networks to the current workspace. The `result` attribute in the response body from the server-side task should be a list of CX2 networks. [Click here for example](addNetworks-Example)
+ - <a name="addNetworks"></a>`addNetworks`: Add the given networks to the current workspace. The result should be a list of CX2 networks. [Click here for example](addNetworks-Example)
      
  - <a name="updateNetwork"></a>`updateNetwork`: Update the current network in the workspace. The `result` attribute should be a single CX2 network. [Click here for example](updateNetwork-Example)
     
