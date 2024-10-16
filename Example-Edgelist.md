@@ -1,6 +1,6 @@
 # Example Edgelist
 
-This page provides an example of the `edgelist` **format** that can be set in [inputNetwork](xxx) attribute.
+This page provides an example of the `edgelist` **format** that can be set in [inputNetwork](Service-Based-App-Attribute-inputNetwork) attribute.
 
 The edge list format is a tab-delimited string in the format:
 
