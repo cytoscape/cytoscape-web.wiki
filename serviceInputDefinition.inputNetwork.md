@@ -1,6 +1,5 @@
-# inputNetwork
+**inputNetwork** attribute is under [serviceInputDefinition](serviceInputDefinition) and denotes that a full network should be sent to the service. 
 
-This attribute is part of the Metadata returned by a a serivce based app service and denotes what data should be sent to the service. In this case the service is requesting a full network with all attributes or just the nodes and edges and no attributes.
 
 ```json
    "inputNetwork" : {
@@ -8,6 +7,8 @@ This attribute is part of the Metadata returned by a a serivce based app service
        "format" : string
    }
 ```
+
+**NOTE:** This attribute is only examined if [type](serviceInputDefinition#type) is set to `network`. 
 
 ## Fields
 
