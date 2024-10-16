@@ -1,4 +1,4 @@
-# InputNetwork
+# inputNetwork
 
 This attribute is part of the Metadata returned by a a serivce based app service and denotes what data should be sent to the service. In this case the service is requesting a full network with all attributes or just the nodes and edges and no attributes.
 
