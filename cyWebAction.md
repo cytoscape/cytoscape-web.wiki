@@ -28,7 +28,7 @@ Denotes what the caller of the service should do with the resulting data. Since 
     ]
     ```
      
- - <a name="updateNetwork"></a>`updateNetwork`: Update the current network in the workspace. The `result` attribute should be a single CX2 network.
+ - <a name="updateNetwork"></a>`updateNetwork`: Update the current network in the workspace. The `result` attribute should be a single CX2 network. [Click here for example](updateNetwork-Example)
 
    ```json
     [
@@ -38,7 +38,7 @@ Denotes what the caller of the service should do with the resulting data. Since 
       }
     ]
     ```
-    [updateNetwork Example](updateNetwork-Example)
+    
     
 
  - <a name="addTables"></a>`addTables`: **TO BE ADDED IN FUTURE** Add new tables to the workspace. The `result` attribute should be a JSON object:
