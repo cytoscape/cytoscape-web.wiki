@@ -135,47 +135,9 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
        - `all`: Always send all elements to the service. 
 
 
-     - [inputColumns](Service-Based-App-Attribute-inputColumns): List of columns that need to be created. For `nodes` and `edges` only. Each element in this list is an object like this:
-
-         ```json
-         {
-           "name": string,
-           "description": string,
-           "dataType": string,
-           "allowMultipleSelection": boolean,
-           "defaultColumnName": string,
-           "columnName": string
-         }
-         ```
-
-         **Fields:**
-
-         - **name**: The label text of the dropdown list. It will also be used as the column name in the generated data block.
-         - **description**: A short description of the column. Used as a hint in the UI.
-         - **dataType**: Data type of the attribute. When defined, Cytoscape Web uses it to filter the dropdown list. If omitted, the dropdown will contain all columns.
-         - **allowMultipleSelection**: Defaults to `false`, meaning only one column can be picked for each parameter. When set to `true`, all selected columns in the dropdown will be used to serialize the data.
-         - **defaultColumnName**: (Optional) The default selection in the column name dropdown. If the column specified in field doesn't exist in node or edge table, no selection will be make. 
-         - **columnName**: Name of the column that should be automatically included. No UI control will be generated for this column. Treated like a preselected value for **name** attribute. If this column doesn't exist in the network, when a use run the app, Cytoscape Web will give an error tell this column is missing from the network. When **columnName** is defined, **name**, **description**, **dataType** and **defaultColumnName** will be ignored by Cytoscape Web.
-
-         Based on the declaration in the `inputColumns` attribute, the node or edge table will be serialized to a JSON object in this format and used as the value of the `data` attribute in the request:
-
-         ```json
-           {
-             "columns": [{ "id": attribute_name, "type": attribute_datatype }],
-             "rows": { "node_id": node_record }
-           }
-         ```
-         Example columns and node_record
-          ```json
-           {
-             "columns": [{"id": "col1", "type": "integer" }],
-             "rows": {
-                       "1": { "col1": 10}
-                     }
-           }
-          ```
-
-     - [inputNetwork](Service-Based-App-Attribute-inputNetwork): Defines how network (if `type` is `network`) should be sent to service.
+     - [inputColumns](Service-Based-App-Attribute-inputColumns): Defines how node/edge columns (if **type** is `nodes` or `edges`) should be 
+       sent to service
+     - [inputNetwork](Service-Based-App-Attribute-inputNetwork): Defines how network (if **type** is `network`) should be sent to service.
 
    - **cyWebAction**: The action that the app reacts to the return values (Service apps only). Supported values are:
 
