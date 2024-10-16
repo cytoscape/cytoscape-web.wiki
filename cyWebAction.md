@@ -29,15 +29,6 @@ Denotes what the caller of the service should do with the resulting data. Since 
     ```
      
  - <a name="updateNetwork"></a>`updateNetwork`: Update the current network in the workspace. The `result` attribute should be a single CX2 network. [Click here for example](updateNetwork-Example)
-
-   ```json
-    [
-      {
-        "action": "addNetworks",
-        "data":  CX2Network
-      }
-    ]
-    ```
     
     
 
