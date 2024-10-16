@@ -28,7 +28,7 @@ Denotes what the caller of the service should do with the resulting data. Since 
     ]
     ```
      
- - `updateNetwork`: Update the current network in the workspace. The `result` attribute should be a single CX2 network.
+ - <a name="updateNetwork"></a>`updateNetwork`: Update the current network in the workspace. The `result` attribute should be a single CX2 network.
 
    ```json
     [
@@ -41,7 +41,7 @@ Denotes what the caller of the service should do with the resulting data. Since 
     [updateNetwork Example](updateNetwork-Example)
     
 
- - `addTables`: **TO BE ADDED IN FUTURE** Add new tables to the workspace. The `result` attribute should be a JSON object:
+ - <a name="addTables"></a>`addTables`: **TO BE ADDED IN FUTURE** Add new tables to the workspace. The `result` attribute should be a JSON object:
 
    ```json
    {
@@ -52,7 +52,7 @@ Denotes what the caller of the service should do with the resulting data. Since 
    ```
 
 
- - `updateTables`: Update existing tables in the workspace. The `result` attribute should be a list of JSON objects:
+ - <a name="updateTables"></a>`updateTables`: Update existing tables in the workspace. The `result` attribute should be a list of JSON objects:
 
     ```json
     [
@@ -80,7 +80,7 @@ Denotes what the caller of the service should do with the resulting data. Since 
     When Cytoscape Web receives this result, it will add or update attribute **count** and **notes** on nodes 1 and 2 with values specified in "rows". 1 and 2 are the cxid of the node.
 
 
- - `updateLayouts`: Update the layouts of the networks in the workspace. The `result` attribute should be a JSON list:
+ - <a name="updateLayouts"></a>`updateLayouts`: Update the layouts of the networks in the workspace. The `result` attribute should be a JSON list:
 
    ```json
     [
@@ -93,7 +93,7 @@ Denotes what the caller of the service should do with the resulting data. Since 
     ]
    ```
 
-- `updateSelection`: Update the selection states of nodes and edges. The `result` attribute should be a JSON object:
+- <a name="updateSelection"></a>`updateSelection`: Update the selection states of nodes and edges. The `result` attribute should be a JSON object:
 
     ```json
     {
