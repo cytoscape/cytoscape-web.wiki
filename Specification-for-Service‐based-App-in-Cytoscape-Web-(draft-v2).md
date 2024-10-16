@@ -135,9 +135,9 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
        - `all`: Always send all elements to the service. 
 
 
-     - [inputColumns](Service-Based-App-Attribute-inputColumns): Defines how node/edge columns (if **type** is `nodes` or `edges`) should be 
+     - [inputColumns](serviceInputDefinition.inputColumns): Defines how node/edge columns (if **type** is `nodes` or `edges`) should be 
        sent to service
-     - [inputNetwork](Service-Based-App-Attribute-inputNetwork): Defines how network (if **type** is `network`) should be sent to service.
+     - [inputNetwork](serviceInputDefinition.inputNetwork): Defines how network (if **type** is `network`) should be sent to service.
 
    - **cyWebAction**: The action that the app reacts to the return values (Service apps only). Supported values are:
 
