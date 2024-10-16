@@ -1,32 +1,6 @@
 Denotes what the caller of the service should do with the resulting data. Since multiple actions are supported the results should be encapsulated in a list.
 
- - <a name="addNetworks"></a>`addNetworks`: Add the given networks to the current workspace. The `result` attribute in the response body from the server-side task should be a list of CX2 networks.
-
-    ```json
-    [
-      {
-        "action": "addNetworks",
-        "data":  [ CX2Network object1, CX2Network object2 ]
-      }
-    ]
-    ```
-
-    Example:
-
-    ```json
-    [ 
-       { 
-         "action": "addNetworks",
-         "data": [[{"CXVersion": "2.0", "hasFragments": false}, {"metaData": [{"elementCount": 1, "name": "attributeDeclarations"}, 
-                   {"elementCount": 1, "name": "networkAttributes"}, {"elementCount": 2, "name": "nodes"}, 
-                   {"elementCount": 1, "name": "edges"}]}, 
-                   {"attributeDeclarations": [{"networkAttributes": {"name": {"d": "string"}}, "nodes": {"name": {"d": "string"}, 
-                   "age": {"d": "integer"}}, "edges": {"weight": {"d": "double"}}}]}, {"networkAttributes": [{"name": "network name"}]}, 
-                   {"nodes": [{"id": 0, "v": {"name": "node 1", "age": 5}}, {"id": 1, "v": {"name": "node 2", "age": 10}}]}, 
-                   {"edges": [{"id": 0, "s": 0, "t": 1, "v": {"weight": 0.3}}]}, {"status": [{"error": "", "success": true}]}]]
-       }
-    ]
-    ```
+ - <a name="addNetworks"></a>`addNetworks`: Add the given networks to the current workspace. The `result` attribute in the response body from the server-side task should be a list of CX2 networks. [Click here for example](addNetworks-Example)
      
  - <a name="updateNetwork"></a>`updateNetwork`: Update the current network in the workspace. The `result` attribute should be a single CX2 network. [Click here for example](updateNetwork-Example)
     
