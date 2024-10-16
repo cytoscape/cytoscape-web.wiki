@@ -1,4 +1,4 @@
-Example response for `updateNetwork` cyWebAction.
+Example response for [updateNetwork cyWebAction](cyWebAction#updateNetwork).
 
 ```json
 [ 
