@@ -175,7 +175,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
            }
           ```
 
-     - [inputNetwork](Service-Based-App-Attribute-inputNetwork)
+     - [inputNetwork](Service-Based-App-Attribute-inputNetwork): Defines how network (if `type` is `network`) should be sent to service.
 
    - **cyWebAction**: The action that the app reacts to the return values (Service apps only). Supported values are:
 
