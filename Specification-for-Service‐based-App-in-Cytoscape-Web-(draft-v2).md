@@ -135,7 +135,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
        - `all`: Always send all elements to the service. 
 
 
-     - **inputColumns**: List of columns that need to be created. For `nodes` and `edges` only. Each element in this list is an object like this:
+     - [inputColumns](Service-Based-App-Attribute-inputColumns): List of columns that need to be created. For `nodes` and `edges` only. Each element in this list is an object like this:
 
          ```json
          {
