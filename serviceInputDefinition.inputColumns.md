@@ -1,6 +1,5 @@
-# inputColumns
 
-Attribute under [serviceInputDefinition](xxx) that denotes what node and or edge columns should be sent to service app
+The **inputColumns** attribute under [serviceInputDefinition](serviceInputDefinition) denotes what node and or edge columns should be sent to service app
 
 List of columns that need to be created. For `nodes` and `edges` only. Each element in this list is an object like this:
 
