@@ -1,4 +1,14 @@
-Example response for [updateNetwork cyWebAction](cyWebAction#updateNetwork).
+Format of response for [updateNetwork cyWebAction](cyWebAction#updateNetwork). 
+```json
+[
+   {
+     "action": "addNetworks",
+     "data":  CX2Network
+   }
+]
+```
+
+Example:
 
 ```json
 [ 
