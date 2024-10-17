@@ -1,7 +1,8 @@
 Denotes what the caller of the service should do with the resulting data. Since multiple actions are supported the results should be encapsulated in a list.
 
 ```json
-[ {
+[ 
+  {
     "action": "addNetworks|updateNetwork|addTables|updateTables|updateLayouts|updateSelection",
     "data" : <response data for action>
   }
