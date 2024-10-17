@@ -219,7 +219,13 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
    **Response:**
 
-
+   ```json
+   {
+      "progress": number // 0 - 100 where 100 means complete
+      "status": string // One of the following: submitted, processing, complete, failed
+      "result": object (result)
+   }
+   ```
 
    See [Task Result Response](Task-Result-Response) for format of result
 
