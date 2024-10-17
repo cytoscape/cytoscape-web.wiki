@@ -117,28 +117,6 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
    - [cyWebMenuItem](cyWebMenuItem): An object that specifies how to create the menu item for this service. 
 
-     ```json
-       "cyWebMenuItem": {
-           "root": string,
-            "path": [ { Object (MenuItemPath) } ]
-        }
-       ``` 
-       The above example will put add a submenu "Example" under "Apps" menu if it doesn't exist, and then a menu item "Service" under "Example" submenu. 
-
-     **Fields**
-
-      - **root** Defines what root menu this service is under. Supported values are `Layout` | `Analysis` | `Tools` | `Apps`. When this value is missing, the menu item will be added under the `Apps` menu.
-      - **path** A list of **MenuItemPaths** that specifies the hierarchy of submenu and menu item for this service. Each object in the list has these attributes:
-        
-        ```json
-        { 
-          "name": string,
-          "gravity": int
-        }
-        ```
-         - **name**: Display name of the submenu or menu item. 
-         - **gravity**: The relative position of the menu item. Lower number means higher in the menu.
-
     - **Parameters**: List of Parameter objects that denote parameters to display to the user:
    
       ```json
