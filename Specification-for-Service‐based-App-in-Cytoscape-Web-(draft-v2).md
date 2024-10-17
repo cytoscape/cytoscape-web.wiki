@@ -24,7 +24,7 @@ When Cytoscape Web sends a task request to the backend service, the request body
 
 **Fields**
 
-- **data**: An object created using the instruction defined in the "selectedData" attribute in the app definition.
+- **data**: An object created using the instruction defined in the "serviceInputDefinition" attribute in the service metadata.
 - **parameters**: An object that stores the user input data from the UI. Its structure is derived from the service metadata declaration.
 
 The result of a request should have this data structure:
