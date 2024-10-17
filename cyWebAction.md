@@ -1,4 +1,4 @@
-Denotes what the caller of the service should do with the resulting data. Since multiple actions are supported the results should be encapsulated in a list.
+Denotes what the caller of the service should do with the resulting data. In the future multiple actions will be supported, hence the list of actions.
 
 ```json
 [ 
