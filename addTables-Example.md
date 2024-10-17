@@ -11,5 +11,5 @@ Format of response for [addTables cyWebAction](cyWebAction#addTables)
             }
   }
 ]
-```json
+```
 
