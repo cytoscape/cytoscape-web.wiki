@@ -7,13 +7,15 @@ For details on the format of values in `data` field, click the **Example** link 
 ```json
 {
  "progress": number // 0 - 100 where 100 means complete
- "status" string // One of the following: submitted, processing, complete, failed
-[ 
-  {
-    "action": "addNetworks|updateNetwork|addTables|updateTables|updateLayouts|updateSelection",
-    "data" : <response data for action>
-  }
-]
+ "status": string // One of the following: submitted, processing, complete, failed
+ "result":
+          [ 
+            {
+              "action": "addNetworks|updateNetwork|addTables|updateTables|updateLayouts|updateSelection",
+              "data" : <response data for action>
+            }
+          ]
+}
 ```
 
 ## action
