@@ -16,15 +16,6 @@ Denotes what the caller of the service should do with the resulting data. Since 
 
  - <a name="addTables"></a>`addTables`: **TO BE ADDED IN FUTURE** Add new tables to the workspace. The `result` attribute should be a JSON object. [Example](addTables-Example)
 
-   ```json
-   {
-      "id": string, // Table name, e.g., "enrichment"
-      "columns": [{ "id": attribute_name, "type": attribute_datatype }],
-      "rows": { "node_id": node_record }
-   }
-   ```
-
-
  - <a name="updateTables"></a>`updateTables`: Update existing tables in the workspace. The `result` attribute should be a list of JSON objects. [Example](updateTables-Example)
 
     ```json
