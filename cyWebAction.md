@@ -18,7 +18,7 @@ Denotes what the caller of the service should do with the resulting data. Since 
 
  - <a name="updateTables"></a>`updateTables`: Update existing tables in the workspace. [Example](updateTables-Example)
 
- - <a name="updateLayouts"></a>`updateLayouts`: Update the layouts of the networks in the workspace. The `result` attribute should be a JSON list. [Example](updateLayouts-Example)
+ - <a name="updateLayouts"></a>`updateLayouts`: Update the layouts of the networks in the workspace. [Example](updateLayouts-Example)
 
    ```json
     [
@@ -31,7 +31,7 @@ Denotes what the caller of the service should do with the resulting data. Since 
     ]
    ```
 
-- <a name="updateSelection"></a>`updateSelection`: Update the selection states of nodes and edges. The `result` attribute should be a JSON object. [Example](updateSelection-Example)
+- <a name="updateSelection"></a>`updateSelection`: Update the selection states of nodes and edges. [Example](updateSelection-Example)
 
     ```json
     {
