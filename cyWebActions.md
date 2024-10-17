@@ -2,4 +2,9 @@ The ordered list of actions that the caller should perform with the returned dat
 
 Actions can be following values: 
 
-``addNetworks|updateNetwork|addTables|updateTables|updateLayouts|updateSelection``
+* ``addNetworks``
+* ``updateNetwork``
+* ``addTables``
+* ``updateTables``
+* ``updateLayouts``
+* ``updateSelection``
