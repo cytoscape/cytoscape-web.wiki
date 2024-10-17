@@ -14,7 +14,7 @@ Denotes what the caller of the service should do with the resulting data. Since 
     
     
 
- - <a name="addTables"></a>`addTables`: **TO BE ADDED IN FUTURE** Add new tables to the workspace. The `result` attribute should be a JSON object:
+ - <a name="addTables"></a>`addTables`: **TO BE ADDED IN FUTURE** Add new tables to the workspace. The `result` attribute should be a JSON object. [Example](addTables-Example)
 
    ```json
    {
@@ -25,7 +25,7 @@ Denotes what the caller of the service should do with the resulting data. Since 
    ```
 
 
- - <a name="updateTables"></a>`updateTables`: Update existing tables in the workspace. The `result` attribute should be a list of JSON objects:
+ - <a name="updateTables"></a>`updateTables`: Update existing tables in the workspace. The `result` attribute should be a list of JSON objects. [Example](updateTables-Example)
 
     ```json
     [
@@ -53,7 +53,7 @@ Denotes what the caller of the service should do with the resulting data. Since 
     When Cytoscape Web receives this result, it will add or update attribute **count** and **notes** on nodes 1 and 2 with values specified in "rows". 1 and 2 are the cxid of the node.
 
 
- - <a name="updateLayouts"></a>`updateLayouts`: Update the layouts of the networks in the workspace. The `result` attribute should be a JSON list:
+ - <a name="updateLayouts"></a>`updateLayouts`: Update the layouts of the networks in the workspace. The `result` attribute should be a JSON list. [Example](updateLayouts-Example)
 
    ```json
     [
@@ -66,7 +66,7 @@ Denotes what the caller of the service should do with the resulting data. Since 
     ]
    ```
 
-- <a name="updateSelection"></a>`updateSelection`: Update the selection states of nodes and edges. The `result` attribute should be a JSON object:
+- <a name="updateSelection"></a>`updateSelection`: Update the selection states of nodes and edges. The `result` attribute should be a JSON object. [Example](updateSelection-Example)
 
     ```json
     {
