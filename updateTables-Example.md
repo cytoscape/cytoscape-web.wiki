@@ -34,3 +34,5 @@ Example:
   }
 ]
 ```
+
+When caller receives this result, it should add or update attribute **count** and **notes** on nodes 1 and 2 with values specified in "rows". 1 and 2 are the cxid of the node.
