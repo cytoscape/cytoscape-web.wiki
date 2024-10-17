@@ -172,7 +172,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
    }
    ```
 
-   Will be a [Task Result Response](Task-Result-Response) with **result** set to ``null``
+   See [Task Result Response](Task-Result-Response) for more information, just note **result** will be set to ``null`` for this endpoint
 
 5. **Task Result**: Provides status and result of a specific task.
 
@@ -195,7 +195,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
    }
    ```
 
-   See [Task Result Response](Task-Result-Response) for format of result
+   See [Task Result Response](Task-Result-Response) for more information.
 
 6. **Task Deletion**: Deletes the specified task. If a task is still running when a delete request is received, the server should stop the task and delete it.
 
