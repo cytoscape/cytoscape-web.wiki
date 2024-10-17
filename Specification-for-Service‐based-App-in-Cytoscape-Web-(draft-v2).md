@@ -117,7 +117,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
    - [cyWebMenuItem](cyWebMenuItem): An object that specifies how to create the menu item for this service. 
 
-   - [Parameters](parameters): List of Parameter objects that denote parameters to display to the user:
+   - [parameters](parameters): List of Parameter objects that denote parameters to display to the user:
 
 2. **Service Status**: Indicates service running status.
 
