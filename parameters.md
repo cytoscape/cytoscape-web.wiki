@@ -46,3 +46,21 @@ List of Parameter objects that denote parameters to display to the user.
 
 ## maxValue
 
+
+Original example:
+
+```json
+{
+  "displayName": "Configuration Model",
+  "description": "Configuration model which must be one of following:: RB, RBER, CPM, Suprise, Significance, Default",
+  "type": "text",
+  "valueList": null,
+  "defaultValue": "Default",
+  "validationType": "string",
+  "columnTypeFilter": null,
+  "validationHelp": "Must be one of following: RB, RBER, CPM, Suprise, Significance, Default",
+  "validationRegex": "RB|RBER|CPM|Suprise|Significance|Default",
+  "minValue": null,
+  "maxValue": null
+}
+```
