@@ -75,7 +75,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
    }
    ```
 
-   See (Service Metadata)[Service-Metadata] for more information.
+   See [Service Metadata](Service-Metadata) for more information.
 
 2. **Service Status**: Indicates service running status.
 
