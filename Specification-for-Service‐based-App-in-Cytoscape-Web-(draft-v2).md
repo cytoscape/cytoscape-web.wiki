@@ -115,7 +115,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
    - [cyWebAction](cyWebAction): The ordered list of actions that the caller should perform with the returned data (Service apps only).
 
-   - **cyWebMenuItem**: An object that specifies how to create the menu item for this service. It has these attributes:
+   - [cyWebMenuItem](cyWebMenuItem): An object that specifies how to create the menu item for this service. 
 
      ```json
        "cyWebMenuItem": {
