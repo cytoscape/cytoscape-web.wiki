@@ -96,7 +96,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
    ```json
    {
      "serviceInputDefinition": Object (SelectionMethod),
-     "cyWebAction": [string],
+     "cyWebActions": [string],
      "cyWebMenuItem": Object (RootMenu),
      "name": string,
      "description": string,
@@ -113,7 +113,8 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
    - [serviceInputDefinition](serviceInputDefinition): Defines the input of the service (Service apps only). This attribute describes how to assemble the `data` attribute in the request body when creating a task on the backend service.
 
-   - [cyWebAction](cyWebAction): The ordered list of actions that the caller should perform with the returned data (Service apps only).
+   - [cyWebActions](cyWebActions): The ordered list of actions that the caller should perform with the returned data.
+     Actions can be following values: `addNetworks|updateNetwork|addTables|updateTables|updateLayouts|updateSelection`
 
    - [cyWebMenuItem](cyWebMenuItem): An object that specifies how to create the menu item for this service. 
 
@@ -206,7 +207,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
    | **Return Code**  | Success: 200 (OK)  
                        Error: 404 (Not Found) or 500 (Internal Server Error) |
 
-   **Response:** Depends on the task's action and result.
+   -See [Task Result](Task-Result) for format of result
 
 6. **Task Deletion**: Deletes the specified task. If a task is still running when a delete request is received, the server should stop the task and delete it.
 
