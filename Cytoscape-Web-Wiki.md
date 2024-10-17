@@ -1,6 +1,3 @@
-# Welcome to the Cytoscape Web wiki
-
-
 ## Tutorials
 
 [Tutorial for Cytoscape Web](Tutorial-For-Cytoscape-Web)
