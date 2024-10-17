@@ -18,32 +18,6 @@ Denotes what the caller of the service should do with the resulting data. Since 
 
  - <a name="updateTables"></a>`updateTables`: Update existing tables in the workspace. [Example](updateTables-Example)
 
-    ```json
-    [
-      {
-        "id": string, // Table name, e.g., "nodes", "edges", "enrichment"
-        "columns": [{ "id": attribute_name, "type": attribute_datatype, "default": optional_default_value }],
-        "rows": { "row_id": table_record } // `row_id` should be `node_id` for node table and `edge_id` for edge table
-      }
-    ]
-    ```
-
-    Example:
-
-    ```json
-     {
-       "id": "nodes",
-       "columns": [{"id": "count", "type": "integer", "notes": "string" }],
-       "rows": {
-                  "1": { "count": 10, "notes": "lowerest"}
-                  "2": { "count": 24} 
-                  }
-     }
-    ```
-  
-    When Cytoscape Web receives this result, it will add or update attribute **count** and **notes** on nodes 1 and 2 with values specified in "rows". 1 and 2 are the cxid of the node.
-
-
  - <a name="updateLayouts"></a>`updateLayouts`: Update the layouts of the networks in the workspace. The `result` attribute should be a JSON list. [Example](updateLayouts-Example)
 
    ```json
