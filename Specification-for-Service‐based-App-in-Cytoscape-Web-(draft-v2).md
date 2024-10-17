@@ -13,43 +13,9 @@ Workflow diagram of a service-based app. Green bordered boxes are client-side fu
 
 [Download the PowerPoint file](images/CyWebAppSpec.pptx)
 
-When Cytoscape Web sends a task request to the backend service, the request body should have this data structure:
+When Cytoscape Web sends a task request to the backend service, the request body should have [this data structure](Task-Request)
 
-```json
-{
-  "data": object,
-  "parameters": Object (Parameter)
-}
-```
-
-**Fields**
-
-- **data**: An object created using the instruction defined in the [serviceInputDefinition](serviceInputDefinition) attribute in the service metadata.
-- **parameters**: An object that stores the user input data from the UI. Its structure is derived from the service metadata declaration.
-
-The result of a request should have this data structure:
-
-```json
-{
-  "id": string,
-  "status": string,
-  "message": string,
-  "progress": number,
-  "result": object
-}
-```
-
-**Fields**
-
-- **id**: Task identifier.
-- **status**: The current status of the specified task. Its value should be one of these:
-  - `submitted`
-  - `processing`
-  - `complete`
-  - `failed`
-- **message**: Holds the error message when the task has failed.
-- **progress**: A floating number between 0 and 100 denoting the progress of the task in percentage.
-- **result**: Result of the request. Its format varies depending on the action attribute defined in the app definition.
+The result of a request should have [this data structure](Task-Result-Response)
 
 ## Client Side
 
