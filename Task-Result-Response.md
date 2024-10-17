@@ -1,12 +1,11 @@
-The result returned by this service is an ordered list of objects that denote an action with **action** attribute along and result stored under **data** attribute. 
+The result returned by this service.
 
-The list allows for multiple actions to be returned.
-
-For details on the format of values in `data` field, click the **Example** link next to each action below.
 
 ```json
 {
+ "id": string // task identifier
  "progress": number // 0 - 100 where 100 means complete
+ "message": string
  "status": string // One of the following: submitted, processing, complete, failed
  "result": object (result)
 }
@@ -14,15 +13,29 @@ For details on the format of values in `data` field, click the **Example** link 
 
 ## progress
 
- Number denoting progress of task. ``100`` means complete any other value is not complete.
+ A number between 0 and 100 denoting the progress of the task. 0 means 0% and 100 means 100% complete
+
+## message
+
+ Holds the error message when the task has failed.
 
 ## status
 
- 
+ The current status of the specified task. Its value should be one of these:
 
+  - `submitted`
+  - `processing`
+  - `complete`
+  - `failed`
 
 ## [result](result)
  
- Holds the result from the service. See [result](result) for more information. If status endpoint is called this will be set to ``null``
+ Holds the result of the request. Its format varies depending on the action attribute defined in the app definition. 
+ See [result](result) for more information. 
  
+ **NOTE:** If status endpoint is called this will be set to ``null``
+ 
+
+
+
 
