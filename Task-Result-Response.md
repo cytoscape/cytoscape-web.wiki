@@ -23,6 +23,6 @@ For details on the format of values in `data` field, click the **Example** link 
 
 ## [result](result)
  
- Holds the result from the service. See [result](result) for more information.
+ Holds the result from the service. See [result](result) for more information. If status endpoint is called this will be set to ``null``
  
 
