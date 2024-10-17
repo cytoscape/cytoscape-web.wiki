@@ -5,7 +5,7 @@ The result returned by this service.
 {
  "id": string // task identifier
  "progress": number // 0 - 100 where 100 means complete
- "message": string
+ "message": string // Message if task failed
  "status": string // One of the following: submitted, processing, complete, failed
  "result": object (result)
 }
