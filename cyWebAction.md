@@ -1,6 +1,6 @@
 Denotes the ordered list of actions caller of the service should do with the resulting data. In the future multiple actions will be supported, hence the list of actions. 
 
-For details on the format of values in `data` field. Click the **Example** link next to each action below.
+For details on the format of values in `data` field, click the **Example** link next to each action below.
 
 ```json
 [ 
