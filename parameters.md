@@ -33,8 +33,12 @@ List of Parameter objects that denote parameters to display to the user.
  - ``dropDown`` - Dropdown box with values extracted from **valueList** and selected value set to **defaultValue**
  - ``radio`` - Radio button group with values set to **valueList** and **defaultValue** selected otherwise no selection
  - ``checkBox`` - checkbox with value checked if **defaultValue** is ``true``
- - ``nodeColumn``
- - ``edgeColumn``
+ - ``nodeColumn`` - Dropdown that provides a list of node columns from currently selected network. **defaultValue** value
+                    should be used to set the default selection. **columnTypeFilter** should be applied to limit what columns
+                    are in this list.
+ - ``edgeColumn`` Dropdown that provides a list of edge columns from currently selected network. **defaultValue** value
+                    should be used to set the default selection. **columnTypeFilter** should be applied to limit what columns
+                    are in this list.
 
 ## valueList
 
@@ -56,6 +60,17 @@ List of Parameter objects that denote parameters to display to the user.
  - `string` Allow ASCI characters. Can be limited by **validationRegex**.
 
 ## columnTypeFilter
+
+ Filters what node/edge columns should be displayed in UI component. 
+ Can be any [CX2 data type](https://cytoscape.org/cx/cx2/specification/cytoscape-exchange-format-specification-(version-2)/#attributedeclarations) as well as the the following:
+
+ - ``number`` - Any type of number ``long, integer, double``
+ - ``wholenumber`` - Any whole number ``list_of_long, list_of_integer``
+ - ``list`` - Any list type 
+ - ``list_of_number`` - Any list type of number ``list_of_long, list_of_integer, list_of_double``
+ - ``list_of_wholenumber`` - Any list of whole number ``list
+
+ Only used for UI component of **type** ``nodeColumn`` or ``edgeColumn``
 
 ## validationHelp
 
