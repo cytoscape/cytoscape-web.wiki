@@ -1,8 +1,5 @@
-# Cytoscape Web Wiki
+Welcome to the Cytoscape Web wiki
 
-(Under Construction!)
-
-## Introduction
 
 ## Tutorials
 
