@@ -196,6 +196,16 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
    | **Return Code**  | Success: 200 (OK)  
                        Error: 404 (Not Found) or 500 (Internal Server Error) |
 
+   **Response:**
+
+   ```json
+   {
+      "progress": number // 0 - 100 where 100 means complete
+      "status": string // One of the following: submitted, processing, complete, failed
+      "result": null
+   }
+   ```
+
    Will be a [Task Result Response](Task-Result-Response) with **result** set to ``null``
 
 5. **Task Result**: Provides status and result of a specific task.
@@ -206,6 +216,10 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
    | **Path**         | `/<taskID>`                                    |
    | **Return Code**  | Success: 200 (OK)  
                        Error: 404 (Not Found) or 500 (Internal Server Error) |
+
+   **Response:**
+
+
 
    See [Task Result Response](Task-Result-Response) for format of result
 
