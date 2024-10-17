@@ -24,7 +24,7 @@ When Cytoscape Web sends a task request to the backend service, the request body
 
 **Fields**
 
-- **data**: An object created using the instruction defined in the "serviceInputDefinition" attribute in the service metadata.
+- **data**: An object created using the instruction defined in the [serviceInputDefinition](serviceInputDefinition) attribute in the service metadata.
 - **parameters**: An object that stores the user input data from the UI. Its structure is derived from the service metadata declaration.
 
 The result of a request should have this data structure:
@@ -221,9 +221,11 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
    ```json
    {
-      "progress": number // 0 - 100 where 100 means complete
-      "status": string // One of the following: submitted, processing, complete, failed
-      "result": object (result)
+      "id": string,
+      "status": string,
+      "message": string,
+      "progress": number,
+      "result": object
    }
    ```
 
