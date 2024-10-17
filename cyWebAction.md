@@ -20,10 +20,3 @@ Denotes what the caller of the service should do with the resulting data. In the
  - <a name="updateLayouts"></a>`updateLayouts`: Update the layouts of the current network in the workspace. [Example](updateLayouts-Example)
 
  - <a name="updateSelection"></a>`updateSelection`: Update the current network selection states of nodes and edges. [Example](updateSelection-Example)
-
-    ```json
-    {
-      "nodes": [number], // Node IDs
-      "edges": [number]  // Edge IDs
-    }
-    ```
