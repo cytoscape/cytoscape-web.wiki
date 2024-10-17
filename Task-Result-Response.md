@@ -18,6 +18,12 @@ For details on the format of values in `data` field, click the **Example** link 
 }
 ```
 
+## progress
+
+## status
+
+## [result](result)
+
 ## action
 
  Must correspond to entry in [cyWebActions](cyWebActions) list and denotes what to perform. Information about these actions and examples can 
