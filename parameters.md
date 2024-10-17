@@ -62,13 +62,14 @@ List of Parameter objects that denote parameters to display to the user.
 ## columnTypeFilter
 
  Filters what node/edge columns should be displayed in UI component. 
- Can be any [CX2 data type](https://cytoscape.org/cx/cx2/specification/cytoscape-exchange-format-specification-(version-2)/#attributedeclarations) as well as the the following:
+ Can be the following:
 
- - ``number`` - Any type of number ``long, integer, double``
- - ``wholenumber`` - Any whole number ``list_of_long, list_of_integer``
- - ``list`` - Any list type 
- - ``list_of_number`` - Any list type of number ``list_of_long, list_of_integer, list_of_double``
- - ``list_of_wholenumber`` - Any list of whole number ``list
+ - Any [CX2 data type](https://cytoscape.org/cx/cx2/specification/cytoscape-exchange-format-specification-(version-2)/#attributedeclarations)
+ - ``number`` - Any type of number ``long``, ``integer``, or ``double``
+ - ``wholenumber`` - Any whole number ``long`` or ``integer``
+ - ``list`` - Any list type
+ - ``list_of_number`` - Any list type of number ``list_of_long``, ``list_of_integer``, or ``list_of_double``
+ - ``list_of_wholenumber`` - Any list of whole number ``list_of_long`` or ``list_of_integer``
 
  Only used for UI component of **type** ``nodeColumn`` or ``edgeColumn``
 
