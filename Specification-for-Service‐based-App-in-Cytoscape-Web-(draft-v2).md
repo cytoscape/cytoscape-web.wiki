@@ -207,7 +207,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
    | **Return Code**  | Success: 200 (OK)  
                        Error: 404 (Not Found) or 500 (Internal Server Error) |
 
-   -See [Task Result](Task-Result) for format of result
+   -See [Task Result Response](Task-Result-Response) for format of result
 
 6. **Task Deletion**: Deletes the specified task. If a task is still running when a delete request is received, the server should stop the task and delete it.
 
