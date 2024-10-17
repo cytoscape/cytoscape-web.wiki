@@ -209,7 +209,10 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
    ```json
    {
-     "parameters": { "<Parameter display Name>": "value1", "param2": "value2" }, // Additional parameters
+     "parameters": { 
+                     "<Parameter display Name>": "value1", 
+                     "param2": "value2" // Additional parameters
+                   }, 
      "data": "cx2" // Data object constructed according to the selectedData attribute
    }
    ```
