@@ -1,4 +1,4 @@
-Welcome to the Cytoscape Web wiki
+# Welcome to the Cytoscape Web wiki
 
 
 ## Tutorials
