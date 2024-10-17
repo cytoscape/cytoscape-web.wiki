@@ -113,7 +113,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
    - [serviceInputDefinition](serviceInputDefinition): Defines the input of the service (Service apps only). This attribute describes how to assemble the `data` attribute in the request body when creating a task on the backend service.
 
-   - [cyWebAction](cyWebAction): The actions that the caller should perform with the returned data (Service apps only).
+   - [cyWebAction](cyWebAction): The ordered list of actions that the caller should perform with the returned data (Service apps only).
 
    - **cyWebMenuItem**: An object that specifies how to create the menu item for this service. It has these attributes:
 
