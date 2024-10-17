@@ -1,5 +1,5 @@
 
-# Cytoscape Web Wiki**
+# Cytoscape Web Wiki
 
 ## Tutorials
 
