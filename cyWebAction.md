@@ -8,15 +8,15 @@ Denotes what the caller of the service should do with the resulting data. Since 
 ]
 ```
 
- - <a name="addNetworks"></a>`addNetworks`: Add the given networks to the current workspace. The result should be a list of CX2 networks. [Example](addNetworks-Example)
+ - <a name="addNetworks"></a>`addNetworks`: Add the given networks to the current workspace. [Example](addNetworks-Example)
      
- - <a name="updateNetwork"></a>`updateNetwork`: Update the current network in the workspace. The `result` attribute should be a single CX2 network. [Example](updateNetwork-Example)
+ - <a name="updateNetwork"></a>`updateNetwork`: Update the current network in the workspace. [Example](updateNetwork-Example)
     
     
 
- - <a name="addTables"></a>`addTables`: **TO BE ADDED IN FUTURE** Add new tables to the workspace. The `result` attribute should be a JSON object. [Example](addTables-Example)
+ - <a name="addTables"></a>`addTables`: **TO BE ADDED IN FUTURE** Add new tables to the workspace. [Example](addTables-Example)
 
- - <a name="updateTables"></a>`updateTables`: Update existing tables in the workspace. The `result` attribute should be a list of JSON objects. [Example](updateTables-Example)
+ - <a name="updateTables"></a>`updateTables`: Update existing tables in the workspace. [Example](updateTables-Example)
 
     ```json
     [
