@@ -3,12 +3,16 @@ When caller sends a request to the backend service, the request body should have
 ```json
 {
   "data": object,
-  "parameters": Object (Parameter)
+  "parameters": { 
+                  "string": "string",   // parameter display name for key
+                  "param2": "param2 value"
+                }
 }
 ```
 
 **Fields:**
 
- * **data**: An object created using the instruction defined in the [serviceInputDefinition](https://github.com/cytoscape/cytoscape-web/wiki/serviceInputDefinition) attribute in the service metadata.
+ * **data**: An object created using the instruction defined in the [serviceInputDefinition](serviceInputDefinition) attribute in the service metadata.
 
- * **parameters**: An object that stores the user input data from the UI. Its structure is derived from the service metadata declaration.
+ * **parameters**: key value pairs containing parameters for request. The parameters should match [serviceInputDefinition](serviceInputDefinition)
+
