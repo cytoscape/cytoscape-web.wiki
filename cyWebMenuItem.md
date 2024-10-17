@@ -1,4 +1,4 @@
-Specifies how caller should create the menu for this service
+Specifies how caller should create the menu that is part of [Specification for Service based App in Cytoscape Web](Specification-for-Service‐based-App-in-Cytoscape-Web-(draft-v2)#service-side)
 
 ```json
 "cyWebMenuItem": {
