@@ -1,4 +1,4 @@
-Format of response for [updateNetwork cyWebAction](cyWebAction#updateNetwork). 
+Format of response for [updateNetwork results](result#action). 
 ```json
 [
    {
