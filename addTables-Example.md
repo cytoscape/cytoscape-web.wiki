@@ -1,4 +1,6 @@
-Format of response for [addTables cyWebAction](cyWebAction#addTables)
+Format of response for [addTables results](result#action).
+
+**TO BE IMPLEMENTED IN THE FUTURE**
 
 ```json
 [
