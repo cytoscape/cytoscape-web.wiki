@@ -13,8 +13,8 @@ Defines the input of the service-based app. This attribute describes how to asse
  
  Denoting the source of the data. Valid values are:
  
- - `nodes`: The service-based app wants the node table as input data.
- - `edges`: The service-based app wants the edge table as input data.
+ - `node`: The service-based app wants the node table as input data.
+ - `edge`: The service-based app wants the edge table as input data.
  - `network`: The service-based app wants the entire network (current network) as input data.
 
 ## scope 
@@ -29,7 +29,7 @@ Defines the input of the service-based app. This attribute describes how to asse
 
  Defines how node/edge columns should be sent to service. 
 
- **NOTE:** Should only be set if **type** is ``nodes`` or ``edges``
+ **NOTE:** Should only be set if **type** is ``node`` or ``edge``
    
 ## [inputNetwork](serviceInputDefinition.inputNetwork) 
 
