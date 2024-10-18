@@ -1,5 +1,4 @@
-Format of response for [updateTables cyWebAction](cyWebAction#updateTables)
-
+Format of response for [updateTables results](result#action)
 ```json
 [
   {
@@ -14,6 +13,8 @@ Format of response for [updateTables cyWebAction](cyWebAction#updateTables)
   }
 ]
 ```
+
+**NOTE:** **id** set to ``node`` for **node** table and ``edge`` for **edge** table
 
 Example:
 
