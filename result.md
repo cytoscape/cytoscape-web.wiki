@@ -32,4 +32,17 @@ For details on the format of values in `data` field, click the **Example** link 
 
 ## data
 
- The data to return with each action. See action section above for more information
+ The data to return with each action. 
+
+ - ``addNetworks`` and ``updateNetwork``: Is a list of [CX2 networks](https://cytoscape.org/cx/cx2/specification/cytoscape-exchange-format-specification-(version-2)/) or a single [CX2 network](https://cytoscape.org/cx/cx2/specification/cytoscape-exchange-format-specification-(version-2)/) respectively
+ - ``updateTables`` and ``addTables``: Is a JSON of this format:
+  
+   ```json
+   todo
+   ```
+
+ - ``updateLayouts``: 
+
+ - ``updateSelection``:
+
+ See [action](#action) section above for examples
