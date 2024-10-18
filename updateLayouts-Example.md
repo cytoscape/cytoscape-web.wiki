@@ -1,4 +1,4 @@
-Format of response for [updateLayouts cyWebAction](cyWebAction#updateLayouts)
+Format of response for [updateLayouts results](result#action).
 
 ```json
 [
