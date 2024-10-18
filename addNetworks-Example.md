@@ -1,4 +1,4 @@
-Format of response for [addNetworks cyWebAction](cyWebAction#addNetworks)
+Format of response for [addNetworks results](result#action)
 
 The result should be a list of CX2 networks. 
 
