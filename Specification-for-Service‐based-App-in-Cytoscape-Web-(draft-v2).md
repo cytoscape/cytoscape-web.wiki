@@ -189,7 +189,7 @@ A service-based app may have any number of endpoints. To register with Cytoscape
 
 ---
 
-**Prototype service up at:** [http://cd.ndexbio.org/cy/v1/updatetablesexample](http://cd.ndexbio.org/cy/v1/updatetablesexample) 
+**Prototype service up at:** https://cd.ndexbio.org/cy/cytocontainer/v1/updatetablesexample
 
 ---
 
