@@ -1,4 +1,4 @@
-Format of response for [updateSelection cyWebAction](cyWebAction#updateSelection)
+Format of response for [updateSelection results](result#action)
 
 ```json
 [
