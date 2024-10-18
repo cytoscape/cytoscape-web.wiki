@@ -46,7 +46,7 @@ The value of **apps** is a list of **AppDefinition** objects. Each `AppDefinitio
 
 ## Service Side
 
-A service may have any number of endpoints. To register with Cytoscape Web, it must implement the endpoints outlined in this spec. Each endpoint must include the specified data field in its response, with additional attributes permissible but ignored by Cytoscape Web.
+A service-based app may have any number of endpoints. To register with Cytoscape Web, it must implement the endpoints outlined in this spec. Each endpoint must include the specified data field in its response, with additional attributes permissible but ignored by Cytoscape Web.
 
 1. **Metadata**: Provides service name, description, parameters, and validation methods.
 
@@ -189,7 +189,7 @@ A service may have any number of endpoints. To register with Cytoscape Web, it m
 
 ---
 
-**Prototype service up at:** [http://cd.ndexbio.org/cy/](http://cd.ndexbio.org/cy/) 
+**Prototype service up at:** [http://cd.ndexbio.org/cy/updatetablesexample](http://cd.ndexbio.org/cy/updatetablesexample) 
 
 ---
 
