@@ -1,4 +1,4 @@
-Defines the input of the service-based app. This attribute describes how to assemble the data attribute in the request body when creating a task on the backend service. It should have this [JSON](https://www.json.org) structure:
+Defines the input of the service-based app. This attribute describes how to assemble the data attribute in the request body to send to the service-based app. It should have this [JSON](https://www.json.org) structure:
 
 ```json
 {
@@ -13,13 +13,13 @@ Defines the input of the service-based app. This attribute describes how to asse
  
  Denoting the source of the data. Valid values are:
  
- - `nodes`: The app uses the node table as input data.
- - `edges`: The app uses the edge table as input data.
- - `network`: The app processes the entire network (current network) as input data.
+ - `nodes`: The service-based app wants the node table as input data.
+ - `edges`: The service-based app wants the edge table as input data.
+ - `network`: The service-based app wants the entire network (current network) as input data.
 
 ## scope 
 
- Set to one of these values and it only applies to the current network:
+ Provides a way to filter the data sent to the service-based app. This only applies to the current network:
  
  - `dynamic` *(default)*: If there are selected elements, use selected elements. Otherwise, use all elements.
  - `selected`: Only send the selected elements to the service. If there is no selection, the menu item for this app will be grayed out.
