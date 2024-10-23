@@ -32,7 +32,7 @@ List of Parameter objects that denote parameters to display to the user.
  - ``text`` - Text box
  - ``dropDown`` - Dropdown box with values extracted from **valueList** and selected value set to **defaultValue**
  - ``radio`` - Radio button group with values set to **valueList** and **defaultValue** selected otherwise no selection
- - ``checkBox`` - checkbox with value checked if **defaultValue** is ``true``
+ - ``checkBox`` - checkbox with value checked if **defaultValue** is ``true`` When sending the result back, set value to ``true`` if checked or ``false``|``null`` if not checked
  - ``nodeColumn`` - Dropdown that provides a list of node columns from currently selected network. **defaultValue** value
                     should be used to set the default selection. **columnTypeFilter** should be applied to limit what columns
                     are in this list.
