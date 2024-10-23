@@ -47,7 +47,15 @@ List of Parameter objects that denote parameters to display to the user.
 
 ## defaultValue
 
- Default value to set for UI components
+ Default value to set for UI components and what they mean differs depending on **type** value
+
+ - ``text`` - Set the value of the text box to this
+ - ``checkBox`` - If this value is ``true`` it means the UI should check the box, otherwise leave box unchecked
+ - ``dropDown`` - If possible, UI should set the the selected value to this
+ - ``radio`` - If possible, UI should set radio value to this
+ - ``nodeColumn`` or ``edgeColumn`` - If possible, UI should set this as selected column
+
+
 
 ## validationType
 
