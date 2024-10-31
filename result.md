@@ -47,4 +47,6 @@ For details on the format of values in `data` field, click the **Example** link 
 
  - ``updateSelection``:
 
+ - ``openURL``: 
+
  See [action](#action) section above for examples
