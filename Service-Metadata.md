@@ -22,7 +22,7 @@ Service Metadata has this structure and is returned by **GET** endpoint of [Get 
    assemble the `data` attribute in the request body when creating a task on the backend service.
 
  - [cyWebActions](cyWebActions): (Optional) The ordered list of actions that the caller should perform with the returned data.
-   Actions can be following values: `addNetworks|updateNetwork|addTables|updateTables|updateLayouts|updateSelection` This is optional
+   Actions can be following values: `addNetworks|updateNetwork|addTables|updateTables|updateLayouts|updateSelection|openURL` This is optional
    since the result is bundled with one or more actions, but this may be used in the future to filter apps by operations they provide.
 
  - [cyWebMenuItem](cyWebMenuItem): An object that specifies how to create the menu item for this service. 
