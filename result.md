@@ -7,7 +7,7 @@ For details on the format of values in `data` field, click the **Example** link 
 ```json
 [ 
    {
-      "action": "addNetworks|updateNetwork|addTables|updateTables|updateLayouts|updateSelection",
+      "action": "addNetworks|updateNetwork|addTables|updateTables|updateLayouts|updateSelection|openURL",
       "data" : <response data for action>
    }
 ]
