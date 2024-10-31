@@ -29,6 +29,8 @@ For details on the format of values in `data` field, click the **Example** link 
  - <a name="updateLayouts"></a>`updateLayouts`: Update the layouts of the current network in the workspace. [Example](updateLayouts-Example)
 
  - <a name="updateSelection"></a>`updateSelection`: Update the current network selection states of nodes and edges. [Example](updateSelection-Example)
+ 
+ - <a name="openURL"></a>`openURL`: Open URL in a new tab in the browser [Example](openURL-Example)
 
 ## data
 
