@@ -8,5 +8,6 @@ Actions can be following values:
 * ``updateTables``
 * ``updateLayouts``
 * ``updateSelection``
+* ``openURL`` -- NOT IMPLEMENTED YET
 
 For definitions of the above actions [see action section of result](result#action)
