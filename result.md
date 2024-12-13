@@ -43,9 +43,17 @@ For details on the format of values in `data` field, click the **Example** link 
    todo
    ```
 
- - ``updateLayouts``: 
+ - ``updateLayouts``: Is a JSON of this format:
+  
+   ```json
+   todo
+   ```
 
- - ``updateSelection``:
+ - ``updateSelection``: Is a JSON of this format:
+  
+   ```json
+   todo
+   ```
 
  - ``openURL``: 
 
