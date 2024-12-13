@@ -36,7 +36,7 @@ For details on the format of values in `data` field, click the **Example** link 
 
  The data to return with each action. 
 
- - ``addNetworks`` and ``updateNetwork``: Is a list of [CX2 networks](https://cytoscape.org/cx/cx2/specification/cytoscape-exchange-format-specification-(version-2)/) or a single [CX2 network](https://cytoscape.org/cx/cx2/specification/cytoscape-exchange-format-specification-(version-2)/) respectively. See [Example](addNetworks-Example) and [Example](updateNetwork-Example)
+ - ``addNetworks`` and ``updateNetwork``: See [Example](addNetworks-Example) and [Example](updateNetwork-Example)
  - ``updateTables`` and ``addTables``: See [Example](addTables-Example) and [Example](updateTables-Example)
  - ``updateLayouts``: See [Example](updateLayouts-Example)
  - ``updateSelection``: See [Example](updateSelection-Example)
