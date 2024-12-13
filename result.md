@@ -40,7 +40,11 @@ For details on the format of values in `data` field, click the **Example** link 
  - ``updateTables`` and ``addTables``: Is a JSON of this format:
   
    ```json
-   todo
+   {
+       "id": string, // Table name, e.g., "node", "edge", "enrichment"
+       "columns": [{ "id": attribute_name, "type": attribute_datatype, "default": optional_default_value }],
+       "rows": { "row_id": table_record } // `row_id` should be `node_id` for node table and `edge_id` for edge table
+   }
    ```
 
  - ``updateLayouts``: Is a JSON of this format:
