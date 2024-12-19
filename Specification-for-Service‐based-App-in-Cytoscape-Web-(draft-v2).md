@@ -50,7 +50,7 @@ The value of **apps** is a list of **AppDefinition** objects. Each `AppDefinitio
 
 A service-based app may have any number of endpoints. To register with Cytoscape Web, it must implement the endpoints outlined in this spec. Each endpoint must include the specified data field in its response, with additional attributes permissible but ignored by Cytoscape Web.
 
-A prototype (This may have issues) [Open API yaml file](files/openapi.yaml)
+A prototype (This may have issues) [Open API yaml file](files/service-app.yaml)
 
 1. **Metadata**: Provides service name, description, parameters, and validation methods.
 
