@@ -322,15 +322,6 @@ components:
           description: "If set and parameter is of type 'number' or 'digits',  values\
             \ above this should NOT be allowed"
       description: Parameter that can be passed to Algorithm
-    Algorithms:
-      type: object
-      properties:
-        algorithms:
-          type: object
-          additionalProperties:
-            $ref: '#/components/schemas/Algorithm'
-          description: List of algorithms
-      description: Contains list of Algorithms offered by all services on this server
     CyWebMenuItem:
       type: object
       properties:
