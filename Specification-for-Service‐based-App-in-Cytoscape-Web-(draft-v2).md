@@ -56,8 +56,7 @@ A prototype [Open API yaml file](files/openapi.yaml)
    |----------|---------------------------------------------------------|
    | **Method**      | GET                                                     |
    | **Path**        | `/`                                                     |
-   | **Return Code** | Success: 200 (OK)  
-                      Error: 400 (Bad Request) or 500 (Internal Server Error)  |
+   | **Return Code** | Success: 200 (OK)<br/>Error: 400 (Bad Request) or 500 (Internal Server Error)  |
 
    **Response Data Structure:**
 
@@ -85,8 +84,7 @@ A prototype [Open API yaml file](files/openapi.yaml)
    |----------|---------------------------------------------------------|
    | **Method**      | GET                                                     |
    | **Path**        | `/status`                                               |
-   | **Return Code** | Success: 200 (OK)  
-                      Error: 503 (Service Unavailable) or 500 (Internal Server Error) |
+   | **Return Code** | Success: 200 (OK)<br/>Error: 503 (Service Unavailable) or 500 (Internal Server Error) |
 
    **Response:**
 
@@ -105,8 +103,7 @@ A prototype [Open API yaml file](files/openapi.yaml)
    | **Method**       | POST                                            |
    | **Path**         | `/`                                             |
    | **Request Header** | `Content-Type: application/json`               |
-   | **Return Code**  | Success: 202 (Accepted)  
-                       Error: 400 (Bad Request) or 500 (Internal Server Error) |
+   | **Return Code**  | Success: 202 (Accepted)<br/>Error: 400 (Bad Request) or 500 (Internal Server Error) |
 
    **Request Body:**
 
@@ -142,8 +139,7 @@ A prototype [Open API yaml file](files/openapi.yaml)
    |----------|-------------------------------------------------|
    | **Method**       | GET                                            |
    | **Path**         | `/<taskID>/status`                             |
-   | **Return Code**  | Success: 200 (OK)  
-                       Error: 404 (Not Found) or 500 (Internal Server Error) |
+   | **Return Code**  | Success: 200 (OK)<br/>Error: 404 (Not Found) or 500 (Internal Server Error) |
 
    **Response:**
 
@@ -163,8 +159,7 @@ A prototype [Open API yaml file](files/openapi.yaml)
    |----------|-------------------------------------------------|
    | **Method**       | GET                                            |
    | **Path**         | `/<taskID>`                                    |
-   | **Return Code**  | Success: 200 (OK)  
-                       Error: 404 (Not Found) or 500 (Internal Server Error) |
+   | **Return Code**  | Success: 200 (OK)<br/>Error: 404 (Not Found) or 500 (Internal Server Error) |
 
    **Response:**
 
@@ -186,8 +181,7 @@ A prototype [Open API yaml file](files/openapi.yaml)
    |----------|-------------------------------------------------|
    | **Method**       | DELETE                                         |
    | **Path**         | `/<taskID>`                                    |
-   | **Return Code**  | Success: 204 (No Content)  
-                       Error: 404 (Not Found) or 500 (Internal Server Error) |
+   | **Return Code**  | Success: 204 (No Content)<br/>Error: 404 (Not Found) or 500 (Internal Server Error) |
 
 ---
 
