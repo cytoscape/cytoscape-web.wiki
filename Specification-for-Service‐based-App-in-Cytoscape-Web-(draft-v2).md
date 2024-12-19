@@ -1,6 +1,8 @@
 
 September 30, 2024
 
+Version 1
+
 # Motivation
 
 This specification outlines the necessary interface for implementing and registering a Service-App within Cytoscape Web. It enables users to integrate new functions, such as new layout methods, into the Cytoscape ecosystem and activate these services in Cytoscape Web.
