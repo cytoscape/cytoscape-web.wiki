@@ -11,7 +11,7 @@ info:
     document reader that displays this OpenAPI document is copyrighted by *Smartbear Software*. Its open-source software license is found 
     [here](https://github.com/swagger-api/swagger-ui/blob/master/LICENSE).
 
-  version: 0.1.0-SNAPSHOT
+  version: 1.0.0
 servers:
 - url: /cytoserviceapp
   description: Cytoscape Service Based App REST API
