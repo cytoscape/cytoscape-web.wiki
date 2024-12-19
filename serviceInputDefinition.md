@@ -13,8 +13,9 @@ Defines the input of the service-based app. This attribute describes how to asse
  
  Denoting the source of the data. Valid values are:
  
- - `node`: The service-based app wants the node table as input data.
- - `edge`: The service-based app wants the edge table as input data.
+ - `none`: The Service-App does not want any data
+ - `node`: The Service-App wants the node table as input data.
+ - `edge`: The service-App wants the edge table as input data.
  - `network`: The service-based app wants the entire network (current network) as input data.
 
 ## scope 
