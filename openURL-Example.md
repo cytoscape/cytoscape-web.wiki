@@ -13,6 +13,8 @@ Format of response for [openURL results](result#action)
 ]
 ```
 
+`target` of `null` or empty string tells Cytoscape Web to open URL in a new tab of the browser
+
 Example:
 
 ```json
