@@ -4,10 +4,10 @@ Actions can be following values:
 
 * ``addNetworks``
 * ``updateNetwork``
-* ``addTables``
+* ``addTables`` -- NOT IMPLEMENTED YET
 * ``updateTables``
 * ``updateLayouts``
 * ``updateSelection``
-* ``openURL`` -- NOT IMPLEMENTED YET
+* ``openURL``
 
 For definitions of the above actions [see action section of result](result#action)
