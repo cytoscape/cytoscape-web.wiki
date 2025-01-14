@@ -7,6 +7,10 @@ Version 1
 
 This specification outlines the necessary interface for implementing and registering a Service-App within Cytoscape Web. It enables users to integrate new functions, such as new layout methods, into the Cytoscape ecosystem and activate these services in Cytoscape Web.
 
+# Disclaimer
+
+This Service-App Framework is still a work in progress and may change. This documentation may contain errors and omissions. You have been warned 
+
 # Design Overview
 
 Workflow diagram of a service-based app. Green bordered boxes are client-side functions in Cytoscape Web.
