@@ -41,6 +41,8 @@ List of Parameter objects that denote parameters to display to the user.
                     should be used to set the default selection. **columnTypeFilter** should be applied to limit what columns
                     are in this list.
 
+ - ``file`` Provide a button allowing user to specify path to a file. **-- EXPERIMENTAL, MAY CHANGE NOT SUPPORTED**
+
 ## valueList
 
  Values are used to populate UI components of **type** ``dropDown`` or ``radio``
