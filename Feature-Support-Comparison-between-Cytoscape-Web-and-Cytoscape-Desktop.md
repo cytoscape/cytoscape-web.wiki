@@ -1,9 +1,11 @@
+## Table 1: Support Level Annotations
 | Annotation | Meaning |
 | :--------: | ------- | 
 | ✅ | Fully Supported|
 | ☑️ | Partially Supported |
 | ❌ | Not Supported |
 
+## Table 2: Functionality Support Matrix
 | Functionality Category | Cytoscape Web | Cytoscape Desktop |
 | ---------------------- | :-----------: | :---------------: |
 | Analysis Tools | ☑️ | ✅ |
