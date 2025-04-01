@@ -11,11 +11,11 @@
 | Edit | ☑️ | ✅ |
 | Export | ☑️ | ✅ |
 | Filters | ❌ | ✅ |
-| Group | | ✅ |
+| Group | ❌ | ✅ |
 | Import | ☑️ | ✅ |
 | Layout | ☑️ | ✅ |
 | Layout Tools | ❌ | ✅ |
-| Network Operation | | | 
+| Network Operation | ✅ | ✅ |
 | Network Visualization | ✅ | ✅ |
 | Select | ✅ | ✅ |
 | Sessions | ✅<sup>1</sup> | ✅ |
