@@ -7,11 +7,11 @@
 | Functionality Category | Cytoscape Web | Cytoscape Desktop |
 | ---------------------- | :-----------: | :---------------: |
 | Network Visualization | ✅ | ✅  | 
-| Visual Styles | | |
+| Visual Styles | ✅ | ✅ |
 | Analysis tools| | | 
 | Network operation | | |
-| Sessions | | |
-| Import | | ✅ |
-| Export | | ✅ |
+| Sessions | ✅ | ✅ |
+| Import | ☑️ | ✅ |
+| Export | ☑️ | ✅ |
 
 
