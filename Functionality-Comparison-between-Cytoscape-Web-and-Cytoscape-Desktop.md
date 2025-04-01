@@ -24,6 +24,6 @@
 
 
 ### Footnotes:
-1. 
+1. In Cytoscape Web this concept is called 'Workspace' instead of 'Session'
 
 
