@@ -1,32 +1,33 @@
-## Table 1: Support Level Annotations
+## Table 1: Annotations
 | Annotation | Meaning |
 | :--------: | ------- | 
 | ✅ | Fully Supported|
 | ☑️ | Partially Supported |
 | ❌ | Not Supported |
+| 🌐 | Link to Cytoscape Web Manual |
+| 🖥️ | Link to Cytoscape Desktop Manual |
 
 ## Table 2: Functionality Support Matrix
-| Functionality Category | Cytoscape Web | Cytoscape Desktop |
-| ---------------------- | :-----------: | :---------------: |
-| Analysis Tools | ❌ | ✅ |
-| Annotations | ☑️ | ✅ |
+| Functionality Category | Cytoscape Web | Cytoscape Desktop | Manul Link |
+| ---------------------- | :-----------: | :---------------: | :---------------: |
+| Analysis Tools | ❌ | ✅ | [🖥️](https://manual.cytoscape.org/en/stable/Quick_Tour_of_Cytoscape.html#tools) |
+| Annotations  | ☑️ | ✅ | [🖥️](https://manual.cytoscape.org/en/stable/Annotations.html) |
 | Element Group | ❌ | ✅ |
 | Element Selection | ☑️ | ✅ |
-| Export | ☑️ | ✅ |
-| External Apps | ✅<sup>1</sup> | ✅ |
-| Filters | ❌ | ✅ |
+| Export | ☑️ | ✅ | [🌐](https://cytoscape-web.readthedocs.io/en/latest/Export_Your_Data.html) [🖥️](https://manual.cytoscape.org/en/stable/Export_Your_Data.html) |
+| External Apps | ✅<sup>1</sup> | ✅ | [🌐](https://cytoscape-web.readthedocs.io/en/latest/Extending.html) [🖥️](https://manual.cytoscape.org/en/stable/App_Store.html)|
+| Filters | ☑️ | ✅ | [🖥️](https://manual.cytoscape.org/en/stable/Finding_and_Filtering_Nodes_and_Edges.html)|
 | Hierarchical Network & Cell View | ✅ | ❌ |
-| Import | ☑️ | ✅ |
-| Layout | ☑️ | ✅ |
-| Layout Tools | ☑️ | ✅ |
-| Network Editing | ✅ | ✅ |
-| Network Operation | ☑️ | ✅ |
-| Network Visualization | ✅ | ✅ |
-| Session | ✅<sup>2</sup> | ✅ |
-| Table Editing | ✅ | ✅ |
-| Tools | ☑️ | ✅ |
-| Undo/Redo | ❌<sup>3</sup> | ✅ |
-| Visual Styles | ✅ | ✅ |
+| Import | ☑️ | ✅ | [🌐](https://cytoscape-web.readthedocs.io/en/latest/Creating_Networks.html#) [🖥️](https://manual.cytoscape.org/en/stable/Creating_Networks.html)|
+| Layout | ☑️ | ✅ | [🖥️](https://manual.cytoscape.org/en/stable/Navigation_and_Layout.html#automatic-layout-algorithms)|
+| Layout Tools | ☑️ | ✅ | [🖥️](https://manual.cytoscape.org/en/stable/Navigation_and_Layout.html#node-layout-tools) |
+| Network Editing | ✅ | ✅ | |
+| Network Operation | ☑️ | ✅ | |
+| Network Visualization | ✅ | ✅ | |
+| Session | ✅<sup>2</sup> | ✅ | [🌐](https://cytoscape-web.readthedocs.io/en/latest/Quick_Tour_of_Cytoscape.html#workspace) [🖥️](https://manual.cytoscape.org/en/stable/Quick_Tour_of_Cytoscape.html#starter-panel) |
+| Table Editing | ✅ | ✅ | [🌐](https://cytoscape-web.readthedocs.io/en/latest/Node_and_Edge_Column_Data.html#table-panel) [🖥️](https://manual.cytoscape.org/en/stable/Panels.html)
+| Undo/Redo | ❌<sup>3</sup> | ✅ | [🖥️](https://manual.cytoscape.org/en/stable/Quick_Tour_of_Cytoscape.html#edit)|
+| Visual Styles | ✅ | ✅ | [🌐](https://cytoscape-web.readthedocs.io/en/latest/Styles.html) [🖥️](https://manual.cytoscape.org/en/stable/Styles.html)| 
 
 
 ### Footnotes:
