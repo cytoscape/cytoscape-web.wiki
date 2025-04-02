@@ -8,7 +8,7 @@
 | 🖥️ | Link to Cytoscape Desktop Manual |
 
 ## Table 2: Functionality Support Matrix
-| Functionality Category | Cytoscape Web | Cytoscape Desktop | Manul Link |
+| Functionality Category | Cytoscape Web | Cytoscape Desktop | Manual Link |
 | ---------------------- | :-----------: | :---------------: | :---------------: |
 | Analysis Tools | ❌ | ✅ | [🖥️](https://manual.cytoscape.org/en/stable/Quick_Tour_of_Cytoscape.html#tools) |
 | Annotations  | ☑️ | ✅ | [🖥️](https://manual.cytoscape.org/en/stable/Annotations.html) |
