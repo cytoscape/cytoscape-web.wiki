@@ -6,7 +6,7 @@ High Priority
 
 * Network analysis tools: Supporting tools such as network analyzer, clustering.
 
-* Support customized column separator in network importer: Allow users to set column separator in the advanced setting. 
+* Support customized column and decimal separator in network importer: Allow users to set column and decimal separator in the advanced setting. 
 
 * Import of SIF format: Implement support for importing SIF (Simple Interaction Format) files in Cytoscape Web.
 
