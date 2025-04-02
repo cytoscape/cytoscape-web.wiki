@@ -8,17 +8,17 @@
 ## Table 2: Functionality Support Matrix
 | Functionality Category | Cytoscape Web | Cytoscape Desktop |
 | ---------------------- | :-----------: | :---------------: |
-| Analysis Tools | ☑️ | ✅ |
+| Analysis Tools | ❌ | ✅ |
 | Annotations | ☑️ | ✅ |
-| Element Selection | ✅ | ✅ |
+| Element Selection | ☑️ | ✅ |
+| Element Group | ❌ | ✅ |
 | External Apps | ✅<sup>1</sup> | ✅ |
 | Export | ☑️ | ✅ |
 | Filters | ❌ | ✅ |
-| Group | ❌ | ✅ |
 | Import | ☑️ | ✅ |
 | Layout | ☑️ | ✅ |
 | Layout Tools | ☑️ | ✅ |
-| Network Operation | ✅ | ✅ |
+| Network Operation | ☑️ | ✅ |
 | Network Editing | ✅ | ✅ |
 | Network Visualization | ✅ | ✅ |
 | Sessions | ✅<sup>2</sup> | ✅ |
@@ -29,8 +29,10 @@
 
 
 ### Footnotes:
-1. Both web and desktop app support external apps, but they have different app stores.
-2. In Cytoscape Web this concept is called 'Workspace' instead of 'Session'.
-3. This feature is under development.
+1. Both the web and desktop versions support external apps, but they use different app frameworks and stores.
+2. In Cytoscape Web, the concept of a "Session" is referred to as a "Workspace."
+3. This feature is currently under development.
+
+
 
 
