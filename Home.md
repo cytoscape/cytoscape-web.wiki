@@ -5,7 +5,7 @@
 
 ## Tutorials
 
-[Tutorial for Cytoscape Web](Tutorial-For-Cytoscape-Web)
+[Cytoscape Web Developer Tutorial](Cytoscape-Web-Developer-Tutorial)
 
 ## App Developer's Guide
 
