@@ -1,6 +1,8 @@
 
 # Cytoscape Web Wiki
 
+[Cytoscape Platforms Compared: Web vs. Desktop Features](Cytoscape-Platforms-Compared:-Web-vs.-Desktop-Features)
+
 ## Tutorials
 
 [Tutorial for Cytoscape Web](Tutorial-For-Cytoscape-Web)
