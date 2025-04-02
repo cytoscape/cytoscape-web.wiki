@@ -18,6 +18,8 @@ This document outlines the prioritized list of features and enhancements planned
 
 * Table View Persistence: Saves user-defined column arrangements and sorting preferences in the table browser directly to the back-end server or CX2 file, ensuring your customized data organization remains intact between sessions.
 
+* External Interaction Database Access: Direct integration with additional interaction databases beyond [NDEx](https://www.ndexbio.org), providing similar database connectivity features as available in Cytoscape Desktop.
+
 ### Medium Priority
 
 * Publish App API v1.0: Stabilize and publicly release the Cytoscape Web API documentation to enable broader community development and integration, transitioning from the preliminary version currently shared with early adopters to a robust, well-documented public release.
