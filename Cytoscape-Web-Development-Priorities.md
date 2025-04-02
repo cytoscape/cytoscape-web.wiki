@@ -1,6 +1,6 @@
 This document outlines the prioritized list of features and enhancements planned for implementation in Cytoscape Web within the next year. Features are listed in order of priority. 
 
-High Priority
+### High Priority
 
 * Undo/Redo: Allows users to easily reverse or reapply recent actions in Cytoscape
 
@@ -18,7 +18,7 @@ High Priority
 
 * Table View Persistence: Saves user-defined column arrangements and sorting preferences in the table browser directly to the back-end server or CX2 file, ensuring your customized data organization remains intact between sessions.
 
-Medium Priority
+### Medium Priority
 
 * Publish App API v1.0: Stabilize and publicly release the Cytoscape Web API documentation to enable broader community development and integration, transitioning from the preliminary version currently shared with early adopters to a robust, well-documented public release.
 
@@ -34,7 +34,7 @@ Medium Priority
 
 * Cytoscape Web Embed: Enables integration of the Cytoscape Web functionality as an embeddable widget within external websites, allowing partners to incorporate interactive network visualization and analysis capabilities directly into their own platforms.
 
-Low Priority
+### Low Priority
 
 * Reusable style: Allow users to extract and save a style and reuse it in other networks.  
 
