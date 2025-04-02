@@ -10,18 +10,19 @@
 | ---------------------- | :-----------: | :---------------: |
 | Analysis Tools | ❌ | ✅ |
 | Annotations | ☑️ | ✅ |
-| Element Selection | ☑️ | ✅ |
 | Element Group | ❌ | ✅ |
-| External Apps | ✅<sup>1</sup> | ✅ |
+| Element Selection | ☑️ | ✅ |
 | Export | ☑️ | ✅ |
+| External Apps | ✅<sup>1</sup> | ✅ |
 | Filters | ❌ | ✅ |
+| Hierarchical Network & Cell View | ✅ | ❌ |
 | Import | ☑️ | ✅ |
 | Layout | ☑️ | ✅ |
 | Layout Tools | ☑️ | ✅ |
-| Network Operation | ☑️ | ✅ |
 | Network Editing | ✅ | ✅ |
+| Network Operation | ☑️ | ✅ |
 | Network Visualization | ✅ | ✅ |
-| Sessions | ✅<sup>2</sup> | ✅ |
+| Session | ✅<sup>2</sup> | ✅ |
 | Table Editing | ✅ | ✅ |
 | Tools | ☑️ | ✅ |
 | Undo/Redo | ❌<sup>3</sup> | ✅ |
