@@ -30,7 +30,7 @@
 
 
 ### Footnotes:
-1. Both the web and desktop versions support external apps, but they use different app frameworks and stores.
+1. Both the web and desktop versions support external apps, but they use different app frameworks.
 2. In Cytoscape Web, the concept of a "Session" is referred to as a "Workspace."
 3. This feature is currently under development.
 
