@@ -9,3 +9,5 @@
 
 [Specification-for-Service-App-in-Cytoscape-Web-(draft-v2)](Specification-for-Service-App-in-Cytoscape-Web-(draft-v2))
 
+## Future Development Plan
+[Cytoscape-Web-Development-Priorities](Cytoscape-Web-Development-Priorities)
