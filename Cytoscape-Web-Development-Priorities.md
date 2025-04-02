@@ -16,7 +16,7 @@ Medium Priority
 
 * Publish App API v1.0: Stabilize and publicly release the Cytoscape Web API documentation to enable broader community development and integration, transitioning from the preliminary version currently shared with early adopters to a robust, well-documented public release.
 
-*  
+* Automatic sync to cloud storage (NDEx): Updates user's networks to NDEx at regual intervals, maintaining current versions of network online while allowing users to disable this functionality through settings if preferred. 
 
 
 Low Priority
