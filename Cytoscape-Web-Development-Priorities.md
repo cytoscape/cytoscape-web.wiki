@@ -26,11 +26,15 @@ Medium Priority
 
 * Setting images as nodes or network background.
 
-* Filtering function: enables users to selectively display network elements based on specified criteria, allowing for focused analysis of relevant nodes and edges within complex biological networks.
+* Filtering function: Enables users to selectively display network elements based on specified criteria, allowing for focused analysis of relevant nodes and edges within complex biological networks.
 
 * App Store integration with the desktop: The integrated App Store will provide a unified marketplace for both Cytoscape Web and Desktop users to discover, install, and manage extensions that enhance network visualization and analysis capabilities across platforms.
 
-* Cytoscape Web Embed: enables integration of the Cytoscape Web functionality as an embeddable widget within external websites, allowing partners to incorporate interactive network visualization and analysis capabilities directly into their own platforms.
+* Cytoscape Web Embed: Enables integration of the Cytoscape Web functionality as an embeddable widget within external websites, allowing partners to incorporate interactive network visualization and analysis capabilities directly into their own platforms.
 
 Low Priority
+
+* Reusable style: Allow users to extract and save a style and reuse it in other networks.  
+
+* Independent Tab Workspaces: Open different Cytoscape workspaces in separate browser tabs, overcoming the current limitation where all tabs display the same workspace.
 
