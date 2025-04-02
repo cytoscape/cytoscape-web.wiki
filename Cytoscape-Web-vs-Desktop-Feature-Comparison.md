@@ -23,7 +23,7 @@
 | Layout Tools | ☑️ | ✅ | [🖥️](https://manual.cytoscape.org/en/stable/Navigation_and_Layout.html#node-layout-tools) |
 | Network Editing | ✅ | ✅ | |
 | Network Operation | ☑️ | ✅ | |
-| Network Visualization | ✅ | ✅ | |
+| Network Visualization | ✅ | ✅ | [🖥️](https://manual.cytoscape.org/en/stable/Rendering_Engine.html)|
 | Session | ✅<sup>2</sup> | ✅ | [🌐](https://cytoscape-web.readthedocs.io/en/latest/Quick_Tour_of_Cytoscape.html#workspace) [🖥️](https://manual.cytoscape.org/en/stable/Quick_Tour_of_Cytoscape.html#starter-panel) |
 | Table Editing | ✅ | ✅ | [🌐](https://cytoscape-web.readthedocs.io/en/latest/Node_and_Edge_Column_Data.html#table-panel) [🖥️](https://manual.cytoscape.org/en/stable/Panels.html)
 | Undo/Redo | ❌<sup>3</sup> | ✅ | [🖥️](https://manual.cytoscape.org/en/stable/Quick_Tour_of_Cytoscape.html#edit)|
