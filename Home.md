@@ -14,3 +14,7 @@
 ## Future Development Plan
 
 [Cytoscape Web Development Priorities](Cytoscape-Web-Development-Priorities)
+
+## Tutorials for Users
+
+[Basic Data Visualization Web](https://cytoscape.org/cytoscape-tutorials/protocols/basic-data-visualization-web/index.html#)
