@@ -24,16 +24,16 @@
 | Network Editing | ✅ | ✅ | |
 | Network Operation | ☑️ | ✅ | |
 | Network Visualization | ✅ | ✅ | [🖥️](https://manual.cytoscape.org/en/stable/Rendering_Engine.html)|
-| Session | ✅<sup>2</sup> | ✅ | [🌐](https://cytoscape-web.readthedocs.io/en/latest/Quick_Tour_of_Cytoscape.html#workspace) [🖥️](https://manual.cytoscape.org/en/stable/Quick_Tour_of_Cytoscape.html#starter-panel) |
+| Session | ❌ | ✅ | [🖥️](https://manual.cytoscape.org/en/stable/Quick_Tour_of_Cytoscape.html#starter-panel) |
 | Table Editing | ✅ | ✅ | [🌐](https://cytoscape-web.readthedocs.io/en/latest/Node_and_Edge_Column_Data.html#table-panel) [🖥️](https://manual.cytoscape.org/en/stable/Panels.html)
-| Undo/Redo | ❌<sup>3</sup> | ✅ | [🖥️](https://manual.cytoscape.org/en/stable/Quick_Tour_of_Cytoscape.html#edit)|
+| Undo/Redo | ❌<sup>2</sup> | ✅ | [🖥️](https://manual.cytoscape.org/en/stable/Quick_Tour_of_Cytoscape.html#edit)|
 | Visual Styles | ✅ | ✅ | [🌐](https://cytoscape-web.readthedocs.io/en/latest/Styles.html) [🖥️](https://manual.cytoscape.org/en/stable/Styles.html)| 
+| Workspace | ✅ | ❌ | [🌐](https://cytoscape-web.readthedocs.io/en/latest/Quick_Tour_of_Cytoscape.html#workspace)  |
 
 
 ### Footnotes:
 1. Both the web and desktop versions support external apps, but they use different app frameworks.
-2. In Cytoscape Web, the concept of a "Session" is referred to as a "Workspace."
-3. This feature is currently under development.
+2. This feature is currently under development.
 
 
 
