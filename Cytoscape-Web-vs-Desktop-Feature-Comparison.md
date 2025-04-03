@@ -10,7 +10,7 @@
 ## Table 2: Functionality Support Matrix
 | Functionality Category | Cytoscape Web | Cytoscape Desktop | Manual Link |
 | ---------------------- | :-----------: | :---------------: | :---------------: |
-| Access to external databases | ✅ | ✅ | |
+| Access to External Databases | ✅ | ✅ | |
 | Analysis Tools | ❌ | ✅ | [🖥️](https://manual.cytoscape.org/en/stable/Quick_Tour_of_Cytoscape.html#tools) |
 | Annotations  | ☑️ | ✅ | [🖥️](https://manual.cytoscape.org/en/stable/Annotations.html) |
 | Apps | ✅<sup>1</sup> | ✅ | [🌐](https://cytoscape-web.readthedocs.io/en/latest/Extending.html) [🖥️](https://manual.cytoscape.org/en/stable/App_Store.html)|
