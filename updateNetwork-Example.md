@@ -2,7 +2,7 @@ Format of response for [updateNetwork results](result#action).
 ```json
 [
    {
-     "action": "addNetworks",
+     "action": "updateNetwork",
      "data":  CX2Network
    }
 ]
@@ -13,7 +13,7 @@ Example:
 ```json
 [ 
    { 
-     "action": "addNetworks",
+     "action": "updateNetwork",
      "data": [{"CXVersion": "2.0", "hasFragments": false}, {"metaData": [{"elementCount": 1, "name": "attributeDeclarations"}, 
               {"elementCount": 1, "name": "networkAttributes"}, {"elementCount": 2, "name": "nodes"}, 
               {"elementCount": 1, "name": "edges"}]}, 
