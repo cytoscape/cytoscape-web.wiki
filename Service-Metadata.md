@@ -7,6 +7,7 @@ Service Metadata has this structure and is returned by **GET** endpoint of [Get 
      "cyWebMenuItem": Object (RootMenu),
      "name": string,
      "description": string,
+     "showDescriptionInDialog": boolean,
      "author": string,
      "citation": string,
      "version": string,
