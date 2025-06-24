@@ -32,6 +32,8 @@ Service Metadata has this structure and is returned by **GET** endpoint of [Get 
 
  - ``description``: Short description of service-based app
 
+ - ``showDescriptionInDialog``: If true, show description in dialog displayed to user when invoking service-based App
+
  - ``author``: Author(s) of service-based app
 
  - ``citation``: Citation or reference for service-based app
