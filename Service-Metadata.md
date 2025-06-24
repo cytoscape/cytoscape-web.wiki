@@ -32,7 +32,7 @@ Service Metadata has this structure and is returned by **GET** endpoint of [Get 
 
  - ``description``: Short description of service-based app
 
- - ``showDescriptionInDialog``: If true, show description in dialog displayed to user when invoking service-based App
+ - ``showDescriptionInDialog``: If true, show description in dialog displayed to user when invoking service-based App otherwise do not
 
  - ``author``: Author(s) of service-based app
 
