@@ -73,6 +73,7 @@ An [Open API yaml file](files/service-app.yaml) that could be fed to [openapi-ge
      "cyWebMenuItem": Object (RootMenu),
      "name": string,
      "description": string,
+     "showDescriptionInDialog": boolean,
      "author": string,
      "citation": string,
      "version": string,
