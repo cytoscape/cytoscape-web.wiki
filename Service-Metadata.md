@@ -1,4 +1,4 @@
-Service Metadata has this structure and is returned by **GET** endpoint of [Get Meta Data endpoint](Specification-for-Service‐based-App-in-Cytoscape-Web-(draft-v2)#service-side)
+Service Metadata has this structure and is returned by **GET** endpoint of [Get Meta Data endpoint](Specification-for-Service-App-in-Cytoscape-Web-(draft-v2)#service-side)
 
 ```json
    {
