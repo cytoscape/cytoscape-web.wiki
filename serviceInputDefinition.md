@@ -14,8 +14,9 @@ Defines the input of the service-based app. This attribute describes how to asse
  Denoting the source of the data. Valid values are:
  
  - `node`: The Service-App wants the node table as input data.
- - `edge`: The service-App wants the edge table as input data.
- - `network`: The service-based app wants the entire network (current network) as input data.
+ - `edge`: The Service-App wants the edge table as input data.
+ - `network`: The Service-App wants the entire network (current network) as input data.
+ - `none`: The Service-App does not want any data
 
 ## scope 
 
@@ -24,6 +25,8 @@ Defines the input of the service-based app. This attribute describes how to asse
  - `dynamic` *(default)*: If there are selected elements, use selected elements. Otherwise, use all elements.
  - `selected`: Only send the selected elements to the service. If there is no selection, the menu item for this app will be grayed out.
  - `all`: Always send all elements to the service.
+
+ **NOTE:** Should only be set if **type** is ``node``, ``edge``, or ``network``
 
 ## [inputColumns](serviceInputDefinition.inputColumns)
 
