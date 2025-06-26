@@ -41,7 +41,7 @@ List of Parameter objects that denote parameters to display to the user.
                     should be used to set the default selection. **columnTypeFilter** should be applied to limit what columns
                     are in this list.
 
- - ``file`` Provide a button allowing user to specify path to a file. Limited to smaller files since data will be base64 encoded before being sent to service. **-- DO NOT USE. EXPERIMENTAL NOT IMPLEMENTED AND MAY CHANGE**
+ - ``file`` Provide a button allowing user to specify path to a file. **-- DO NOT USE. EXPERIMENTAL NOT IMPLEMENTED AND MAY CHANGE**
 
 ## valueList
 
