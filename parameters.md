@@ -104,6 +104,10 @@ List of Parameter objects that denote parameters to display to the user.
  Maximum value allowed in text field. If exceeded, then **validationHelp** should be displayed to user.
  Only used for UI component of **type** ``text`` when **validationType** is set to ``number`` or ``digits``
 
+## supportedFileExtensions
+
+ Denotes allowed file extensions for file input parameter. If null or empty list then files of any type are
+ allowed. Only used for UI component of **type** ``file``.
 
 Original example:
 
