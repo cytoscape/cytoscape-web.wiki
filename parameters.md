@@ -13,7 +13,8 @@ List of Parameter objects that denote parameters to display to the user.
    "validationHelp": "Must be set to louvain or leiden",
    "validationRegex": "louvain|leiden", // Ignored for certain types
    "minValue": null, // Applies to numeric textBox
-   "maxValue": null  // Applies to numeric textBox
+   "maxValue": null,  // Applies to numeric textBox
+   "fileExtensions": null | ["csv","tsv"] // Applies to file only set to [] or null to allow files of any type otherwise list
 }
 ```
 
