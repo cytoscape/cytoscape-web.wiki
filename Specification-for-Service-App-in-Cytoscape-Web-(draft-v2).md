@@ -103,7 +103,9 @@ An [Open API yaml file](files/service-app.yaml) that could be fed to [openapi-ge
    }
    ```
 
-3. **Task Submission**: For client request submission.
+3. **Task Submission**: For client request submission, there are two modes one using `Content-Type: application/json` and one using `Content-Type: multipart/form-data` 
+
+   **Submission using** `Content-Type: application/json`:
 
    |                  |                                                 |
    |------------------|-------------------------------------------------|
@@ -114,7 +116,7 @@ An [Open API yaml file](files/service-app.yaml) that could be fed to [openapi-ge
 
    **Request Body:**
 
-   ```json
+   ```
    {
      "parameters": { 
                      "<Parameter display Name>": "value1", 
@@ -128,7 +130,7 @@ An [Open API yaml file](files/service-app.yaml) that could be fed to [openapi-ge
 
    Example:
 
-   ```json
+   ```
      "parameters" : { "Configuration Model": "RBER", }
    ```
 
