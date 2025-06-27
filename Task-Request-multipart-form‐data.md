@@ -37,5 +37,7 @@ item2	0.34	0.76
 
 **Structure of POST content**
 
-There should be a file with name **metadata** that contains the JSON in format matching [serviceInputDefinition](serviceInputDefinition) attribute in the service metadata. Any parameters that take a file as input should have the value set to the name of the file within the content. In example above the file ``foo.tsv`` has name ``fileid`` and is set as the value for ``param2``
+There should be a file with name **metadata** that contains the JSON in format matching [Task Request metadata](Task-Request-metadata). 
+
+**NOTE:** Any parameters that take a file as input should have the value set to the name of the file within the content. In example above the file ``foo.tsv`` has name ``fileid`` and is set as the value for ``param2``
 
