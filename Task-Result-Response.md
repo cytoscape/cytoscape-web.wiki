@@ -5,8 +5,8 @@ The result returned by this service.
 {
  "id": string // task identifier
  "progress": number // 0 - 100 where 100 means complete
- "message": string // Message if task failed
- "status": string // One of the following: submitted, processing, complete, failed
+ "message": string // information about progress of processing or description if failed
+ "status": string // one of the following: submitted, processing, complete, failed
  "result": object (result)
 }
 ```
@@ -17,7 +17,7 @@ The result returned by this service.
 
 ## message
 
- Holds the error message when the task has failed.
+ Information about progress of processing or description if failed
 
 ## status
 
