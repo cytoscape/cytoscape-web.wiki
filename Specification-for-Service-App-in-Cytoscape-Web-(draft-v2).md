@@ -155,7 +155,7 @@ An [Open API yaml file](files/service-app.yaml) that could be fed to [openapi-ge
    ```json
    {
       "progress": number // 0 - 100 where 100 means complete
-      "message": string // information about progress of processing 
+      "message": string // information about progress of processing or description if failed
       "status": string // One of the following: submitted, processing, complete, failed
       "result": null
    }
