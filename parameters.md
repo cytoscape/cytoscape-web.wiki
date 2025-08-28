@@ -45,6 +45,7 @@ List of Parameter objects that denote parameters to display to the user.
  - ``file`` - Provide a button allowing user to specify path to a file. **-- DO NOT USE. EXPERIMENTAL NOT IMPLEMENTED AND MAY CHANGE**
 
  - ``accessToken`` Special parameter not displayed to user that lets application pass URL of NDEx server and token the app can use to perform operations on the NDEx account on behalf of the user. If set, only display name needs to be set. **-- DO NOT USE. EXPERIMENTAL NOT IMPLEMENTED AND MAY CHANGE**
+ - ``ndexUUID`` - NDEx UUID of currently selected network(s) if they exist otherwise empty list or null. **-- DO NOT USE. EXPERIMENTAL NOT IMPLEMENTED AND MAY CHANGE**
 
 ## valueList
 
