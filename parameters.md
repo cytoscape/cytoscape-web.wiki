@@ -4,7 +4,7 @@ List of Parameter objects that denote parameters to display to the user.
 {
    "displayName": "Algorithm", // Key of the parameter, used as the label
    "description": "Choose to use Louvain or newer Leiden algorithm", // Tooltip or hint
-   "type": "text", // Other values: "dropDown", "radio", "checkBox", "nodeColumn", "edgeColumn"
+   "type": "text", // Other values: "dropDown", "radio", "checkBox", "nodeColumn", "edgeColumn", "file"
    "valueList": ["louvain", "leiden"], // Applicable when type="dropDown"
    "defaultValue": "louvain", // Default or selected value
    "validationType": "string|number|digits", // Data type is only used for text field or data type. It is ignored for other input types.
