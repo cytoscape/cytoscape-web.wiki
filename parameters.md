@@ -4,7 +4,7 @@ List of Parameter objects that denote parameters to display to the user.
 {
    "displayName": "Algorithm", // Key of the parameter, used as the label
    "description": "Choose to use Louvain or newer Leiden algorithm", // Tooltip or hint
-   "type": "text", // Other values: "dropDown", "radio", "checkBox", "nodeColumn", "edgeColumn", "file"
+   "type": "text", // Other values: "dropDown", "radio", "checkBox", "nodeColumn", "edgeColumn", "file", "accessToken"
    "valueList": ["louvain", "leiden"], // Applicable when type="dropDown"
    "defaultValue": "louvain", // Default or selected value
    "validationType": "string|number|digits", // Data type is only used for text field or data type. It is ignored for other input types.
@@ -44,7 +44,7 @@ List of Parameter objects that denote parameters to display to the user.
 
  - ``file`` - Provide a button allowing user to specify path to a file. **-- DO NOT USE. EXPERIMENTAL NOT IMPLEMENTED AND MAY CHANGE**
 
- - ``accessToken`` Special parameter not displayed to user that lets application pass URL of NDEx server and token the app can use to perform operations on the NDEx account on behalf of the user. **-- DO NOT USE. EXPERIMENTAL NOT IMPLEMENTED AND MAY CHANGE**
+ - ``accessToken`` Special parameter not displayed to user that lets application pass URL of NDEx server and token the app can use to perform operations on the NDEx account on behalf of the user. If set, only display name needs to be set. **-- DO NOT USE. EXPERIMENTAL NOT IMPLEMENTED AND MAY CHANGE**
 
 ## valueList
 
