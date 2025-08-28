@@ -38,11 +38,13 @@ List of Parameter objects that denote parameters to display to the user.
  - ``nodeColumn`` - Dropdown that provides a list of node columns from currently selected network. **defaultValue** value
                     should be used to set the default selection. **columnTypeFilter** should be applied to limit what columns
                     are in this list.
- - ``edgeColumn`` Dropdown that provides a list of edge columns from currently selected network. **defaultValue** value
+ - ``edgeColumn`` - Dropdown that provides a list of edge columns from currently selected network. **defaultValue** value
                     should be used to set the default selection. **columnTypeFilter** should be applied to limit what columns
                     are in this list.
 
- - ``file`` Provide a button allowing user to specify path to a file. **-- DO NOT USE. EXPERIMENTAL NOT IMPLEMENTED AND MAY CHANGE**
+ - ``file`` - Provide a button allowing user to specify path to a file. **-- DO NOT USE. EXPERIMENTAL NOT IMPLEMENTED AND MAY CHANGE**
+
+ - ``accessToken`` Special parameter not displayed to user that lets application pass URL of NDEx server and token the app can use to perform operations on the NDEx account on behalf of the user. **-- DO NOT USE. EXPERIMENTAL NOT IMPLEMENTED AND MAY CHANGE**
 
 ## valueList
 
