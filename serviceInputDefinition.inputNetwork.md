@@ -24,7 +24,7 @@
  One of these values:
 
  * `cx2`: Network in CX2 format.
- * `edgelist`: The format of the edge list. [Example Edgelist](Example-Edgelist)
+ * `edgelist`: The format of the edge list. [Example Edgelist](Example-Edgelist) -- **NOT IMPLEMENTED YET**
 
 
 
