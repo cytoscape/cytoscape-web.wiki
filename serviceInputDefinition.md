@@ -16,7 +16,15 @@ Defines the input of the service-based app. This attribute describes how to asse
  - `node`: The Service-App wants the node table as input data.
  - `edge`: The Service-App wants the edge table as input data.
  - `network`: The Service-App wants the entire network (current network) as input data.
- - `none`: The Service-App does not want any data. (**NOTE:** Not implemented yet)
+ - `null`: The Service-App does not want any data.
+ 
+    Example:
+   
+    ```bash
+    { 
+      "type": null
+    }
+    ```
 
 ## scope 
 
