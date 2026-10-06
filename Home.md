@@ -11,11 +11,11 @@
 
 [Cytoscape Web Development Priorities](Cytoscape-Web-Development-Priorities)
 
-## Tutorials for Developers
+## For Developers
 
-[Cytoscape Web Developer Tutorial](Cytoscape-Web-Developer-Tutorial)
+[Developer's Guide](Cytoscape-Web-Developer-Tutorial): where to start, whether you are building an app or working on Cytoscape Web itself.
 
-## App Developer's Guide
-
-[Specification for Service App in Cytoscape Web (draft v2)](Specification-for-Service-App-in-Cytoscape-Web-(draft-v2))
+- [Developing Apps for Cytoscape Web](https://github.com/cytoscape/cytoscape-web-app-examples#readme) (Module Federation apps)
+- [Specification for Service App in Cytoscape Web (draft v2)](Specification-for-Service-App-in-Cytoscape-Web-(draft-v2))
+- [Core Developer's Guide](https://github.com/cytoscape/cytoscape-web/blob/development/docs/guides/README.md) (working on Cytoscape Web itself)
 

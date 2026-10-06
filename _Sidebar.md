@@ -1,4 +1,4 @@
 
-### [Tutorial for Cytoscape Web](Tutorial-For-Cytoscape-Web)
+### [Developer's Guide](Cytoscape-Web-Developer-Tutorial)
 
 ### [Specification-for-Service-App-in-Cytoscape-Web-(draft-v2)](Specification-for-Service-App-in-Cytoscape-Web-(draft-v2))
