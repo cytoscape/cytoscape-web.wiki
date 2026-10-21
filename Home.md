@@ -1,7 +1,7 @@
 
 # Cytoscape Web Wiki
 
-[Cytoscape Web vs Desktop Feature Comparison](Cytoscape-Web-vs-Desktop-Feature-Comparison)
+[Cytoscape Web vs Desktop Feature Comparison](https://github.com/cytoscape/cytoscape-home/blob/main/roadmap.md#comparison) (in the Cytoscape roadmap)
 
 ## Tutorials for Users
 
